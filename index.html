@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><meta name="theme-color" content="#080f20" />
+  <title>Cartographer · The AI Vector Universe</title
+  ><link rel="stylesheet" href="style.css" />
+  <header>
+    <div class="wrap bar">
+      <div class="brand">
+        <svg
+          width="43"
+          height="43"
+          viewBox="-24 -24 48 48"
+          fill="none"
+          stroke="#62e7ff"
+          stroke-width="1.6"
+        >
+          <circle r="16" />
+          <ellipse rx="23" ry="8" transform="rotate(-36)" />
+          <ellipse rx="7" ry="16" transform="rotate(32)" />
+          <circle cx="17" cy="-13" r="3" fill="#70ecff" />
+        </svg>
+        <div>Cartographer<small>AI ENGINEERING ACADEMY</small></div>
+      </div>
+      <nav>
+        <a href="#start">Explorer</a><a href="#python">Python</a
+        ><a href="#practice">Challenges</a><a href="#progress">Progress</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="start">
+    <div class="eyebrow">CASE 001 <span> / </span> COORDINATE EXPLORER</div>
+    <h1>Representing the real world</h1>
+    <p id="intro"></p>
+    <div class="lab">
+      <section class="plot">
+        <div class="row">
+          <h2 id="title"></h2>
+          <div class="switch">
+            <button id="one">1D</button><button id="two">2D</button>
+          </div>
+        </div>
+        <div id="sky">
+          <svg
+            id="chart"
+            role="img"
+            aria-label="Animal positions. Exact values and selection controls follow."
+          ></svg>
+        </div>
+        <div class="legend">
+          <span>● Selected</span><span>● Other animals</span
+          ><button id="reset">↺ Reset data</button>
+        </div>
+      </section>
+      <section class="inspect">
+        <div class="eyebrow">POINT INSPECTOR</div>
+        <div class="animal">
+          <svg id="portrait" viewBox="0 0 100 100" aria-hidden="true"></svg>
+          <div>
+            <select id="animal" aria-label="Select animal"></select>
+            <div id="description"></div>
+          </div>
+        </div>
+        <div id="fields">
+          <label
+            >Weight (kg)<input
+              id="weight"
+              type="number"
+              inputmode="numeric"
+              min="0"
+              max="60"
+              required /></label
+          ><label id="heightLabel"
+            >Height (cm)<input
+              id="height"
+              type="number"
+              inputmode="numeric"
+              min="0"
+              max="60"
+              required
+          /></label>
+        </div>
+        <div id="error" role="alert"></div>
+        <pre id="representation" aria-live="polite"></pre>
+        <a id="first" href="#python">Trace the first number ↓</a
+        ><button class="primary" id="advance"></button>
+      </section>
+    </div>
+    <p class="note">
+      Drag a dot or edit whole numbers from 0 to 60. All measurements are
+      fictional. This plot displays data. No model has been trained.
+    </p>
+    <details id="data">
+      <summary>Compare animals &amp; inspect data</summary>
+      <div id="table"></div>
+      <label
+        >Compare with
+        <select id="other"></select
+      ></label>
+      <p id="comparison"></p>
+      <button id="swap">Reverse selected values</button>
+      <p id="order"></p>
+      <details>
+        <summary>Experiment history</summary>
+        <pre id="history"></pre>
+      </details>
+    </details>
+    <section id="python">
+      <div class="eyebrow">PYTHON WORKSHOP · GUIDED SIMULATION</div>
+      <h2 id="lesson"></h2>
+      <p id="why"></p>
+      <a id="return" href="#start">Back to the plot ↑</a>
+      <div class="split">
+        <div>
+          <pre id="code"></pre>
+          <div class="controls">
+            <button id="restart" aria-label="Restart">↺</button
+            ><button id="back">Back</button><button id="play">Play</button
+            ><button id="next">Next</button
+            ><select id="speed" aria-label="Playback speed">
+              <option value="2400">1×</option>
+              <option value="1200">2×</option>
+              <option value="400">6×</option>
+            </select>
+          </div>
+        </div>
+        <div aria-live="polite">
+          <strong id="step"></strong>
+          <p id="comment"></p>
+          <div id="tracePlot"></div>
+          <pre id="memory"></pre>
+        </div>
+      </div>
+      <details>
+        <summary>Execution history &amp; previous values</summary>
+        <div id="log"></div>
+      </details>
+      <p>
+        JavaScript illustrates these fixed instructions. Check the original
+        examples against a <a href="reference.json">recorded Python trace</a>.
+        Editing a value restarts the illustration.
+      </p>
+    </section>
+    <details>
+      <summary>Knowledge library · Python foundations</summary>
+      <p>
+        Read from top to bottom. A variable gives a value a name. Use letters
+        and underscores like border_collie. A bare name looks up its value.
+        Quotes make text, so "30" is a string. 30 is an integer (int), a whole
+        number. 30.5 is a float, a number with a fractional part. This lab uses
+        integers.
+      </p>
+      <p>
+        Python evaluates the right side of = first, then assigns it to the name
+        on the left. Assignment replaces an old value. Remove the first
+        assignment and later lookups of that name fail. print(...) calls a
+        built-in function. The parentheses hold its input. Removing print hides
+        output but leaves variables intact.
+      </p>
+      <p>
+        Square brackets around comma-separated values build an ordered list.
+        After a name, brackets select an item. Count moves from the start. Zero
+        moves finds the first item, one finds the next. Index 2 needs a third
+        item or Python raises IndexError. Swapping indexes can run successfully
+        and still give the wrong units.
+      </p>
+      <p>
+        Preview · A third feature like age could add a depth axis. Two dots that
+        overlap here could separate in 3D. A photo, temperament and health are
+        still absent. Choosing numbers changes what a machine can compare.
+      </p>
+    </details>
+    <section id="practice">
+      <div class="eyebrow">INDEPENDENT CHALLENGES</div>
+      <h2>Try it yourself</h2>
+      <p>
+        Explore 1D, then 2D and step through the code before trying the tasks.
+        Choose a task yourself.
+      </p>
+      <select id="task" aria-label="Task"></select>
+      <p id="prompt"></p>
+      <textarea
+        id="answer"
+        rows="4"
+        autocapitalize="off"
+        spellcheck="false"
+        aria-label="Your answer"
+      ></textarea>
+      <p>
+        Local practice checker for whole numbers, simple assignments, list
+        literals, indexing and print. It checks these specific instructions in
+        JavaScript. No Python runtime or network submission.
+      </p>
+      <div class="controls">
+        <button id="check" class="primary">Check answer</button
+        ><button id="hint">Hint</button
+        ><button id="solution">Show solution</button>
+      </div>
+      <p id="feedback" role="status"></p>
+      <pre id="help"></pre>
+    </section>
+    <section id="progress">
+      <h2>Learning progress</h2>
+      <p id="status"></p>
+      <pre id="record"></pre>
+      <details>
+        <summary>Attempt history</summary>
+        <pre id="attempts"></pre>
+      </details>
+      <h3>Settings &amp; local data</h3>
+      <label><input id="motion" type="checkbox" /> Reduce motion</label>
+      <p>
+        Export includes answers and experiment history. Import replaces this
+        browser’s progress.
+      </p>
+      <button id="save">Export JSON</button
+      ><label>Import JSON <input type="file" id="load" accept=".json" /></label>
+      <p id="message" role="status"></p>
+    </section>
+    <footer>THE AI VECTOR UNIVERSE · BUILD 08 · CATALOGUE 19</footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</html>
