@@ -77,3 +77,9 @@ Checked reference examples, Node assertions and offline Chromium and WebKit emul
 Rotate a crater projection, centre Python lists and inspect covariance, retained variance and squared residuals. Validate against scikit-learn and reconstruct with both axes. Constant inputs have undefined retained fractions.
 
 Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.
+
+## M11 · Projection Observatory
+
+Compare four linked orbital maps from recorded PCA, t-SNE and UMAP fits. Use Python membership and loops to audit local recall. Nonlinear geometry depends on settings and seed.
+
+Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.

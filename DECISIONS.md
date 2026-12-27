@@ -30,3 +30,5 @@
 - M9 · Read nested sensor lists and vary dimensions from one to 100. Compare full and visible neighbours under seeded noise. This simulation illustrates distance contrast for a fixed sample.
 
 - M10 · Rotate a crater projection, centre Python lists and inspect covariance, retained variance and squared residuals. Validate against scikit-learn and reconstruct with both axes. Constant inputs have undefined retained fractions.
+
+- M11 · Compare four linked orbital maps from recorded PCA, t-SNE and UMAP fits. Use Python membership and loops to audit local recall. Nonlinear geometry depends on settings and seed.

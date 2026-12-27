@@ -1,0 +1,124 @@
+{
+ "examples": [
+  {
+   "title": "Check overlap",
+   "lines": [
+    "original = [2, 4]",
+    "visible = [4, 7]",
+    "hits = 0",
+    "for item in original:",
+    "    if item in visible:",
+    "        hits = hits + 1",
+    "print(hits / len(original))"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Two closest IDs in the full space.",
+     "values": "original · list = [2, 4]",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Two closest IDs after projection.",
+     "values": "original · list = [2, 4]\nvisible · list = [4, 7]",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Count common IDs.",
+     "values": "original · list = [2, 4]\nvisible · list = [4, 7]\nhits · int = 0",
+     "output": "",
+     "focus": "Line 3 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "Test one original neighbour at a time.",
+     "values": "original · list = [2, 4]\nvisible · list = [4, 7]\nhits · int = 0\nitem · int = 2",
+     "output": "",
+     "focus": "Line 4 · <module>"
+    },
+    {
+     "line": 4,
+     "comment": "Here in checks membership.",
+     "values": "original · list = [2, 4]\nvisible · list = [4, 7]\nhits · int = 0\nitem · int = 2",
+     "output": "",
+     "focus": "Line 5 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "Test one original neighbour at a time.",
+     "values": "original · list = [2, 4]\nvisible · list = [4, 7]\nhits · int = 0\nitem · int = 4",
+     "output": "",
+     "focus": "Line 4 · <module>"
+    },
+    {
+     "line": 4,
+     "comment": "Here in checks membership.",
+     "values": "original · list = [2, 4]\nvisible · list = [4, 7]\nhits · int = 0\nitem · int = 4",
+     "output": "",
+     "focus": "Line 5 · <module>"
+    },
+    {
+     "line": 5,
+     "comment": "Count a match only when the condition is true.",
+     "values": "original · list = [2, 4]\nvisible · list = [4, 7]\nhits · int = 1\nitem · int = 4",
+     "output": "",
+     "focus": "Line 6 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "Test one original neighbour at a time.",
+     "values": "original · list = [2, 4]\nvisible · list = [4, 7]\nhits · int = 1\nitem · int = 4",
+     "output": "",
+     "focus": "Line 4 · <module>"
+    },
+    {
+     "line": 6,
+     "comment": "Divide by the requested neighbour count.",
+     "values": "original · list = [2, 4]\nvisible · list = [4, 7]\nhits · int = 1\nitem · int = 4",
+     "output": "0.5",
+     "focus": "Line 7 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  }
+ ],
+ "tasks": [
+  [
+   "Predict",
+   "Two original neighbours survive out of four. Type the fraction as a decimal.",
+   "Divide hits by K.",
+   "2 divided by 4.",
+   "0.5",
+   "Half of the local set survived."
+  ],
+  [
+   "Debug",
+   "Fix the divisor to use len(ids).",
+   "Count neighbours.",
+   "Use the length.",
+   "ids = [1, 2]\nprint(1 / len(ids))",
+   "0.5 · Use K rather than all rows.",
+   "ids = [1, 2]\nprint(1 / 8)"
+  ],
+  [
+   "Independent Python",
+   "Store [5, 6] as visible. Print whether 5 is in visible.",
+   "Test membership.",
+   "Use in.",
+   "visible = [5, 6]\nprint(5 in visible)",
+   "True · The ID survived."
+  ],
+  [
+   "Transfer",
+   "Can a large t-SNE gap alone prove two breeds are unrelated?",
+   "Think about global gaps.",
+   "Answer yes or no.",
+   "no",
+   "Inspect original measurements and independent evidence."
+  ]
+ ]
+}
