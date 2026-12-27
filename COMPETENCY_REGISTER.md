@@ -16,3 +16,7 @@ Maintain independent tracks for Python programming, mathematics and linear algeb
 Mode visits, completed guided traces and task attempts are different records. Task IDs distinguish assignment, prediction, repair, independent list construction and planet transfer. Each attempt includes submitted text, correctness and assistance. Hints persist per task and solution access requires both hints. No automatic advancement or level promotion. Backups and unaided flags are self-reported local evidence.
 
 The index prediction gives limited mathematical evidence. A successful repair alone cannot prove diagnosis. Feature-choice explanation still requires review. Dedicated calculation, multiple-choice and independent explanation assessment types are reserved for later cases. Never convert recognition or multiple-choice success to coding proficiency.
+
+## Case 002
+
+The logbook separates guided playback, sign prediction, direct calculation, debugging, writing a grid function, transfer to football and selecting a metric for robot aisles. The last two supply data interpretation and engineering evidence. The calculation supplies mathematical evidence. The function task supplies programming evidence. Assistance reflects explicit hints and solutions. Feedback and retries are available, so an unaided flag alone cannot certify independence. Preserve original submissions for review.

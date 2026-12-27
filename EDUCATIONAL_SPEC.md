@@ -6,3 +6,10 @@
 4. Spend three minutes transferring the convention to planets. Ask which numbers were omitted and how they could change a comparison.
 
 Future cases should rotate among football statistics, robot sensors, physics, games, space and recruitment. Avoid implying that a score establishes ability or fairness. Review for accessible nonvisual explanations and meaningful independent work. The next lesson must still be understandable after a break.
+
+## Case 002 · Distance
+
+1. Spend three minutes comparing the two paths. Change one coordinate, swap both points and explain a negative change.
+2. Spend four minutes working from absolute moves to squared lengths and the positive root. Check a collapsed triangle.
+3. Spend five minutes stepping through plain arithmetic, built-ins, local function scope and the library version. Locate the return to the caller.
+4. Predict, calculate, repair cancellation and implement a function without help. Transfer the metric choice to a new context. Explain why a ranking can change even with the same coordinates.
