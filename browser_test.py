@@ -1,3 +1,4 @@
+from scaling_browser import verify_scaling
 from similarity_browser import verify_similarity
 from vector_browser import verify_vectors, verify_pinch
 from distance_browser import verify_distance
@@ -129,6 +130,9 @@ def verify(engine):
     touch.goto(page.url.split("#")[0]+"similarity.html")
     touch.tap("#unit")
     assert touch.locator("#unit").get_attribute("aria-pressed")=="true"
+    touch.goto(page.url.split("#")[0]+"scaling.html")
+    touch.tap("#methods button:nth-child(2)")
+    assert touch.locator("#winner0").inner_text()=="Tie"
     touch.close()
     server.shutdown()
     server.server_close()
@@ -140,6 +144,7 @@ def verify(engine):
     verify_distance(page,engine.name)
     verify_vectors(page,engine.name)
     verify_similarity(page,engine.name)
+    verify_scaling(page,engine.name)
     assert not errors,errors
     print(engine.name,'interaction and offline OK')
     browser.close()

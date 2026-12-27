@@ -19,3 +19,9 @@ Distinguish a position measured from the origin from a displacement between posi
 Use two nonzero displacements with the same axis order and units. For A = [3, 0] and B = [3, 4], matching products are 9 and 0 square metres. Their sum is 9. The lengths are 3 and 5 metres. Divide 9 by 15 to obtain a unitless cosine of 0.6. The smaller angle is about 53.13 degrees and the end gap is 4 metres. Independently check with unit directions [1, 0] and [0.6, 0.8].
 
 Positive stretching preserves heading. Negation reverses it. Zero dot product implies perpendicularity only when both vectors have nonzero length. Never substitute zero cosine for an absent direction. Compute with full precision and round display only. In this bounded integer domain detect exact parallelism by equal cross products, then clamp floating cosine into [−1, 1] before inverse cosine. Do not apply exact equality indiscriminately to measured floats.
+
+## Case 005
+
+For raw equal weights the metre scores are 1 and 2, while the mixed scores are 100 and 2. Mixed scores have no physical unit. A positive change of units multiplies a feature, its range and its standard deviation by the same factor. Subtract the minimum then divide by the range, or subtract the arithmetic mean then divide by the population standard deviation. Use the full displayed population size N when averaging squared deviations. Skip division and return zero for every observed entry of a constant column.
+
+On the starting data, both docks score 1 under min-max and approximately 2.1213 under standardisation. These ties erase the original physical preference. The weight multiplies the squared east gap before taking the square root of the sum. Weight zero deliberately ignores a feature, so distinct positions can have score zero. Compare full-precision values with an absolute tie tolerance of 1e-10. Display at most four decimals. A rounded label is never an input to a score.

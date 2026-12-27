@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><meta name="theme-color" content="#080f20" />
+  <title>Scaling Laboratory · Cartographer</title
+  ><link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="scaling.css" />
+  <header>
+    <div class="wrap bar">
+      <div class="brand">
+        <svg
+          width="43"
+          height="43"
+          viewBox="-24 -24 48 48"
+          fill="none"
+          stroke="#62e7ff"
+          stroke-width="1.6"
+        >
+          <circle r="16" />
+          <ellipse rx="23" ry="8" transform="rotate(-36)" />
+          <ellipse rx="7" ry="16" transform="rotate(32)" />
+          <circle cx="17" cy="-13" r="3" fill="#70ecff" />
+        </svg>
+        <div>Cartographer<small>AI ENGINEERING ACADEMY</small></div>
+      </div>
+      <nav>
+        <a href="similarity.html">Case 004</a><a href="#python">Python</a
+        ><a href="#practice">Practice</a><a href="#progress">Logbook</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="eyebrow">CASE 005 <span> / </span> SCALING LABORATORY</div>
+    <h1>Which dock is closer?</h1>
+    <p>
+      A robot at Q [0, 0] needs a charger. The shorter bar wins. Can changing
+      east from metres to centimetres make the software pick a different dock
+      without moving either one?
+    </p>
+    <div class="lab">
+      <section class="plot">
+        <div class="row">
+          <h2>Distance comparison</h2>
+          <button id="reset">↺ Reset</button>
+        </div>
+        <div class="controls" id="methods">
+          <button>Raw</button><button>Min-max</button
+          ><button>Standardise</button>
+        </div>
+        <div id="settings"></div>
+        <div id="charts" aria-live="polite"></div>
+        <p id="verdict"></p>
+      </section>
+      <section class="inspect">
+        <div class="eyebrow">PHYSICAL MAP · METRES</div>
+        <svg
+          id="map"
+          viewBox="0 0 310 208"
+          role="img"
+          aria-label="Robot and charging docks. Exact metre coordinates are editable below."
+        ></svg>
+        <div id="overlap"></div>
+        <table>
+          <caption>
+            Whole metres from 0 to 6
+          </caption>
+          <thead>
+            <tr>
+              <th>Dock</th>
+              <th>East (m)</th>
+              <th>North (m)</th>
+            </tr>
+          </thead>
+          <tbody id="docks"></tbody>
+        </table>
+        <p id="error" role="alert"></p>
+        <div class="controls">
+          <button id="constant">Constant east</button
+          ><button id="restore">Original docks</button>
+        </div>
+      </section>
+    </div>
+    <p class="note">
+      Shorter bars mean smaller scores. Each panel starts at zero and ends at
+      its own largest score. Compare bar lengths within a panel. Displayed
+      numbers use up to four decimal places. Only raw metres with equal weights
+      show physical distance. All positions are fictional.
+    </p>
+    <details id="advanced">
+      <summary>Try a feature weight or an outlier</summary>
+      <label for="weight"
+        >East weight · <output id="weightValue"></output
+      ></label>
+      <input id="weight" type="range" min="0" max="6" step="0.5" />
+      <p>
+        North stays at weight 1. The east weight multiplies the squared east
+        gap. At 0, the robot ignores east. At 4, one metre east contributes as
+        much to the score as two metres north. Try it on the original raw data.
+      </p>
+      <label
+        ><input id="outlier" type="checkbox" /> Include a distant reference at
+        [20, 0] m</label
+      >
+      <p>
+        This outlier joins the rows used to calculate the scale. It is not a
+        dock and lies outside the map. Try min-max with and without it. Watch
+        how the same east difference occupies less of the new range.
+      </p>
+      <p id="effect"></p>
+    </details>
+    <details id="inspect">
+      <summary>Inspect all rows and column statistics</summary>
+      <p>
+        Read each pair as [east, north]. The query Q is the robot. O is the
+        optional reference. The transformation uses every displayed row. Only A
+        and B compete.
+      </p>
+      <div id="tables"></div>
+    </details>
+    <section id="math">
+      <div class="eyebrow">01 / WORKED EXAMPLE</div>
+      <h2>When the numbers change the answer</h2>
+      <p>
+        A feature is one measured property, such as how far east a dock sits.
+        One metre equals 100 centimetres. Multiplying the east numbers by 100
+        leaves the actual map unchanged. Raw Euclidean arithmetic, however,
+        squares those numbers. This gives east 10,000 times its previous
+        contribution to the squared score.
+      </p>
+      <pre id="rawMath"></pre>
+      <p>
+        For a physical distance, first convert both axes to the same unit. The
+        mixed-unit panel deliberately shows what goes wrong when software skips
+        that step. Its score has no physical unit.
+      </p>
+      <h3>1 · Find the range</h3>
+      <p>
+        Take one column at a time. The minimum is the smallest value and the
+        maximum is the largest. Subtract them to find the range. Min-max scaling
+        subtracts the minimum from each entry, then divides by the range. The
+        smallest becomes 0 and the largest becomes 1 whenever the range is
+        positive.
+      </p>
+      <pre id="minMath"></pre>
+      <h3>2 · Find the centre and spread</h3>
+      <p>
+        The mean is the sum divided by the number of entries. To measure spread,
+        subtract the mean from each entry. Square those differences so opposite
+        signs cannot cancel. Their mean is the population variance. Its
+        nonnegative square root is the population standard deviation, written σ
+        (sigma).
+      </p>
+      <pre id="stdMath"></pre>
+      <p>
+        Standardisation subtracts the mean and divides by σ. A standardised
+        value of −1 means one standard deviation below the mean. This is a
+        different question from
+        <a href="similarity.html#math">normalising a single vector</a>. Here
+        each feature gets its own scale across rows.
+      </p>
+      <p>
+        When a feature is constant, its range and spread are zero. Every
+        observed entry is identical, so we map those entries to zero and skip
+        division. Try Constant east with the outlier off.
+      </p>
+      <h3>3 · Apply the engineering choice</h3>
+      <p>
+        Subtract the transformed robot coordinates from the transformed dock
+        coordinates. The east gap is dx and the north gap is dy. Compute √(w ×
+        dx² + dy²), where w is the east weight. Compare both docks using the
+        same rule.
+      </p>
+      <pre id="weighted"></pre>
+      <p>
+        Both scalers cancel a uniform change of units within a column because
+        the numerator and denominator change together. Neither guarantees a
+        useful ranking. Equalising the ranges of two physical axes can hide a
+        real difference in travel distance. Choose a weight only when you can
+        justify that trade-off.
+      </p>
+      <details>
+        <summary>How engineers check this with scikit-learn</summary>
+        <p>
+          MinMaxScaler and StandardScaler are reusable Python tools. Their
+          fit_transform method reads rows of numbers, learns one set of
+          statistics per column and returns transformed rows. The ordinary
+          Python examples below expose the arithmetic those tools automate. Both
+          methods respond to unusual observations.
+        </p>
+        <p>
+          Optional Python comparison · the starting east column in centimetres
+        </p>
+        <pre id="library">
+from sklearn.preprocessing import MinMaxScaler
+east = [[0], [100], [0]]
+scaler = MinMaxScaler()
+scaled = scaler.fit_transform(east)
+print(scaled[1][0])</pre>
+        <p>
+          Line 1 brings one tool from the library’s preprocessing module into
+          scope. Line 2 gives the tool a table. The outer brackets hold all
+          rows. Each inner pair holds one row with a single east measurement.
+        </p>
+        <p>
+          Line 3 creates a scaler. Line 4 calls its fit_transform method with
+          the table. Line 5 selects row 1 (dock A), then column 0 (east). The
+          recorded output is <code>1.0</code>. Replacing both occurrences of
+          MinMaxScaler with StandardScaler gives about 1.4142. The browser uses
+          its own arithmetic and requires no installation.
+        </p>
+        <p>
+          This experiment explores a fixed collection. No predictions are
+          evaluated. When evaluating a predictive model, fit the scaler only on
+          training rows. Use its transform method with those same statistics on
+          later rows. Learning from test rows would leak information into the
+          evaluation.
+        </p>
+      </details>
+    </section>
+    <details>
+      <summary>Python refresher · the symbols in this case</summary>
+      <p>
+        Read down the program. = stores a result under a name. Square brackets
+        around comma-separated integers build a list. After a name, [1] selects
+        the second item because indexes start at zero. Parentheses after a
+        function name supply inputs. A single * multiplies, / divides, ** 2
+        squares and ** 0.5 takes the square root.
+      </p>
+      <p>
+        After if, the comparison &gt; 0 asks whether a number is positive. The
+        colon introduces an indented block. If the answer is false, Python skips
+        that block. A for loop runs its indented instructions once per item.
+        Review the <a href="vector.html#python">Vector Workshop</a> to practise
+        loops.
+      </p>
+    </details>
+    <section id="python">
+      <div class="eyebrow">02 / PYTHON WORKSHOP</div>
+      <h2>Follow the calculation</h2>
+      <label
+        >Example
+        <select id="example">
+          <option>1 · Convert units</option>
+          <option>2 · Min-max scaling</option>
+          <option>3 · Mean and spread</option>
+          <option>4 · Weight a distance</option>
+        </select></label
+      >
+      <p id="intro"></p>
+      <div class="split">
+        <div>
+          <pre id="code"></pre>
+          <div class="controls">
+            <button id="restart">Restart</button><button id="back">Back</button
+            ><button id="play">Play</button><button id="next">Next</button
+            ><select id="speed" aria-label="Playback speed">
+              <option value="2400">1×</option>
+              <option value="1200">2×</option>
+              <option value="400">6×</option>
+            </select>
+          </div>
+        </div>
+        <div aria-live="polite">
+          <strong id="step"></strong>
+          <p id="comment"></p>
+          <pre id="mini"></pre>
+          <pre id="memory"></pre>
+        </div>
+      </div>
+      <details>
+        <summary>Previous values &amp; execution history</summary>
+        <pre id="history"></pre>
+      </details>
+      <p>
+        JavaScript illustrates these fixed instructions. Numbers are shown to at
+        most four decimal places. Changing the experiment restarts playback. See
+        the <a href="scaling_reference.json">recorded CPython results</a> for
+        the starting example.
+      </p>
+    </section>
+    <section id="practice">
+      <div class="eyebrow">03 / INDEPENDENT PRACTICE</div>
+      <h2>Your turn</h2>
+      <select id="task" aria-label="Choose task"></select>
+      <p id="prompt"></p>
+      <textarea
+        id="answer"
+        aria-label="Your answer"
+        maxlength="1500"
+        rows="4"
+        autocapitalize="off"
+        spellcheck="false"
+      ></textarea>
+      <p>
+        Local checks cover these specific numbers and Python instructions. Other
+        correct approaches may fall outside the checker. No submitted code runs
+        or leaves this device.
+      </p>
+      <div class="controls">
+        <button class="primary" id="check">Check answer</button
+        ><button id="hint">Hint</button
+        ><button id="solution">Show solution</button>
+      </div>
+      <p id="feedback" role="status"></p>
+      <pre id="help"></pre>
+    </section>
+    <section id="progress">
+      <h2>Case 005 logbook</h2>
+      <p id="status"></p>
+      <pre id="summary"></pre>
+      <details>
+        <summary>Before and after · experiment history</summary>
+        <pre id="changes"></pre>
+      </details>
+      <details>
+        <summary>Practice attempts</summary>
+        <pre id="attempts"></pre>
+      </details>
+      <p>
+        Backups contain this case only, including typed answers. Import replaces
+        its current progress. <a href="./#progress">Case 001 progress</a> stays
+        separate.
+      </p>
+      <button id="save">Export JSON</button
+      ><label>Import JSON <input type="file" id="load" accept=".json" /></label>
+      <p role="status" id="message"></p>
+    </section>
+    <footer>THE AI VECTOR UNIVERSE · BUILD 08 · CATALOGUE 19</footer>
+  </main>
+  <script type="module" src="scaling.js"></script>
+</html>

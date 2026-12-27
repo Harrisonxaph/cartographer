@@ -12,7 +12,7 @@
 
 Evaluate typed modules and React as tool state grows. Vite would add a build step. Node assertions and a standalone Python runner currently avoid Vitest and Pytest dependencies. IndexedDB and workers suit larger asynchronous jobs. Three.js and WebGL suit batched depth rendering after M2. Avoid the GPU cost for five points.
 
-Consider Pandas for table selection, SciPy for reference distances and scikit-learn for scaling, neighbours, clustering and PCA. Consider Matplotlib or Plotly only for a concrete Python chart comparison. UMAP, Sentence Transformers, PyTorch and FAISS remain gated by the roadmap. Before adopting any tool, document purpose, function, input, output, mathematics, ordinary Python equivalent, limitations, cost and engineering use. No models are bundled.
+Consider Pandas for table selection, SciPy for reference distances and scikit-learn for neighbours, clustering and PCA. Consider Matplotlib or Plotly only for a concrete Python chart comparison. UMAP, Sentence Transformers, PyTorch and FAISS remain gated by the roadmap. Before adopting any tool, document purpose, function, input, output, mathematics, ordinary Python equivalent, limitations, cost and engineering use. No models are bundled.
 
 ## M2 library comparison
 
@@ -29,3 +29,9 @@ SVG draws a grid and three displacements projected with sine, cosine and perspec
 NumPy 2.3.5 runs in the reference generator and comparison tests. np.array turns each list into a one-dimensional array. For the matching shapes here, a * b produces the two component products, np.dot(a, b) sums them into one scalar, and np.linalg.norm(a) returns the Euclidean length. Plain Python reads indexes and multiplies, adds and takes the root explicitly. NumPy lets engineers express the same operations on larger arrays efficiently. Shape compatibility, dtype and correct feature order still matter. Arrays can broadcast in other settings. This case requires exact paired shapes.
 
 The browser uses JavaScript arithmetic and Math.acos. NumPy checks all experimental pairs independently using a matrix of unit-vector dot products and arctan2 of absolute determinant and dot product for angles. Undefined directions are excluded from angle comparisons and checked as missing. No runtime library download reaches the learner.
+
+## M5 · scikit-learn
+
+Reference generation uses scikit-learn 1.8.0 and NumPy 2.3.5. MinMaxScaler().fit_transform reads a table and maps nonconstant training columns to [0, 1]. StandardScaler().fit_transform subtracts each column mean and divides by its population standard deviation. The returned array preserves row and column order. Both tools package the arithmetic traced in ordinary Python and retain fitted statistics for later transform calls. For this exploratory example all displayed rows are used. In predictive evaluation fit only on training data to prevent leakage.
+
+Neither tool chooses a meaningful feature set. Both respond to extreme observations and can remove useful absolute scale. Neither is required at runtime. JavaScript computes the live chart values and the test runner compares them against genuine library outputs.

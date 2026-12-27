@@ -27,3 +27,10 @@ Future cases should rotate among football statistics, robot sensors, physics, ga
 2. Spend five minutes finding the two component products and their sum. Calculate lengths and normalise each direction. Relate the smaller angle to its cosine. Try a pass with no displacement.
 3. Spend five minutes stepping through plain Python then NumPy. Find the first instruction that differs when the first pass has no direction.
 4. Calculate, explain a missing direction, repair a multiplication, implement a dot product and transfer the rule to a spacecraft. Discuss why a high cosine does not measure success.
+
+## Case 005 · Scaling
+
+1. Predict which charger is physically closer. Compare the two raw panels while holding positions fixed. Explain why centimetres can flip a software decision.
+2. Find minimum, maximum, range and mean by hand. Step through squared deviations and the population denominator. Compare min-max and standardisation on identical rows.
+3. Try a constant east column with no outlier. Restore the original docks. Add the reference separately and inspect what happens to the range. Restore the baseline before changing the weight to four.
+4. Debug a range calculation and implement a guarded scaler from scratch. Transfer the distinction between compatible physical units and independent feature scaling to football.

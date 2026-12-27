@@ -28,3 +28,7 @@ Collect separate evidence for predicting a signed tuple entry, calculating magni
 ## Case 004
 
 Record the sign and direction prediction, integer dot calculation, missing-direction response, array repair, independent ordinary Python implementation and spacecraft heading transfer separately. The first three provide prediction and mathematical evidence. The repair and implementation provide distinct programming evidence. Choosing a heading supplies limited engineering and interpretation evidence. Require further independent explanation before awarding transfer mastery. Neither a score nor the number of completed examples certifies competence.
+
+## Case 005
+
+Separate unit-change prediction, arithmetic mean, standardised reading, range repair, independent guarded min-max implementation and football transfer. The code check distinguishes grouping and indentation errors. A correct transfer choice alone cannot certify independent engineering judgement. Ask the learner to justify which distances still have physical meaning and how an outlier affects the fitted scale.

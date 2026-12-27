@@ -29,3 +29,9 @@ Return home replaces the active components of the second move with the negatives
 A and B are fictional straight-line displacements from one origin, originally [3, 0] and [3, 4]. Each pair holds east then north in integer metres from −6 through 6. Reject missing, unequal, fractional, nonfinite and out-of-range entries. No random seed, inferred metadata, terrain, athlete performance or model training applies.
 
 Same way sets B to twice A when it fits, otherwise to A. Right angle rotates A by 90 degrees. Opposite negates A. All three require nonzero A. Zero B remains available. Keep the immutable example, current metres, unit directions, score and screen positions distinct. If a length is zero, its unit vector, pair angle and cosine are undefined. Endpoint distance remains meaningful. Identical passes remain separately editable.
+
+## Robot docks v1
+
+The robot Q stays at [0, 0]. Dock A starts at [1, 0] and B at [0, 2]. The first feature is east and the second north, both in metres. Only the two dock pairs are editable. Each entry must be an integer from 0 to 6 inclusive. The optional fixed observation O at [20, 0] is a distant reference used in fitting only. It never competes as a dock. Repeated positions are distinct rows with their own weight in statistics.
+
+Convert every east value, including any reference, by the same factor of 100 for the mixed panel. North stays in metres. Fit each column on Q, A, B and O when present. Method IDs 0, 1 and 2 mean raw, min-max and population standardisation. The east weight is 0 through 6 in half-unit steps. North weight stays 1. This is deterministic exploration. No split, model or random seed is used.

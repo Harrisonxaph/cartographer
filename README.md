@@ -14,7 +14,7 @@ From this directory run `python -m http.server 8000 --bind 127.0.0.1` and visit 
 
 Wait for the first successful service worker installation before disconnecting. Use the same origin and path. Private mode, storage limits and eviction can remove progress or the offline cache. Export JSON before clearing site data. Exports contain typed answers. Import replaces local work. No sync or telemetry.
 
-See [the roadmap](ROADMAP.md), [testing guide](TESTING.md) and [current status](PROGRESS.md). M0 through M4 are included.
+See [the roadmap](ROADMAP.md), [testing guide](TESTING.md) and [current status](PROGRESS.md). M0 through M5 are included.
 
 ## [Case 002 · Distance Laboratory](distance.html)
 
@@ -33,3 +33,9 @@ Add height, then select the home, turn and finish markers. Drag to orbit and use
 Spend 10–20 minutes comparing football passes. Start with the two arrows in metres. Predict what happens to the score when you stretch A east from 3 to 6. Switch to Unit length and try Same way, Right angle, Opposite and Zero B. Compare the endpoint gap with the angle each time.
 
 Work through matching products before opening NumPy examples. Trace the zero guard, repair the array calculation, then write the ordinary Python version without help. Finish by choosing a spacecraft heading. Use the Case 004 logbook to export this lesson separately. No NumPy installation is needed on the learning device.
+
+## [Case 005 · Scaling Laboratory](scaling.html)
+
+Allow 10–20 minutes. Compare the same two robot docks in metres and mixed units. Read each panel separately. The shorter bar wins within that panel. Try Min-max and Standardise. Explain the new tie before inspecting the arithmetic. Then add the distant reference, change the east weight and test a constant column.
+
+Step through four Python programs and use the six practice tasks to check your understanding. Export the Case 005 logbook to retain answers and before-and-after experiments. Python, NumPy and scikit-learn are used for development checks only. The cached lesson needs no computer connection or external runtime.
