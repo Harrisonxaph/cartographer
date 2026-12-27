@@ -112,7 +112,7 @@ export const lesson = {
             [0, 10],
           ],
           tick: 1,
-          caption: "Cross = depot · line = assignment",
+          caption: "Square = depot · line = assignment",
         },
       ],
       legend: centers.map((_, i) => ["Team " + (i + 1), i]),

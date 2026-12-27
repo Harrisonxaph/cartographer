@@ -14,7 +14,7 @@ From this directory run `python -m http.server 8000 --bind 127.0.0.1` and visit 
 
 Wait for the first successful service worker installation before disconnecting. Use the same origin and path. Private mode, storage limits and eviction can remove progress or the offline cache. Export JSON before clearing site data. Exports contain typed answers. Import replaces local work. No sync or telemetry.
 
-See [the roadmap](ROADMAP.md), [testing guide](TESTING.md) and [current status](PROGRESS.md). M0 through M7 are included.
+See [the roadmap](ROADMAP.md), [testing guide](TESTING.md) and [current status](PROGRESS.md). M0 through M8 are included.
 
 ## [Case 002 · Distance Laboratory](distance.html)
 
@@ -46,3 +46,4 @@ Use the case selector to revisit earlier work. Each lesson has a recorded Python
 
 - [Case 006 · Nearest Neighbours](lab.html?case=6)
 - [Case 007 · Cluster Observatory](lab.html?case=7)
+- [Case 008 · Density Explorer](lab.html?case=8)
