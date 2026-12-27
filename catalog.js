@@ -5,5 +5,6 @@ export const catalog = [
   "Vectors",
   "Similarity",
   "Scaling",
-  "Nearest Neighbours"
+  "Nearest Neighbours",
+  "Cluster Observatory"
 ];

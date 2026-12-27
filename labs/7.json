@@ -1,0 +1,140 @@
+{
+ "examples": [
+  {
+   "title": "Move a depot",
+   "lines": [
+    "east = [1, 3]",
+    "total = sum(east)",
+    "centre = total / len(east)",
+    "print(centre)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Collect the x values in one group.",
+     "values": "east · list = [1, 3]",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Add both values before dividing.",
+     "values": "east · list = [1, 3]\ntotal · int = 4",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Divide by the number of sites. The slash produces a float.",
+     "values": "east · list = [1, 3]\ntotal · int = 4\ncentre · float = 2.0",
+     "output": "",
+     "focus": "Line 3 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "The new centre sits halfway between the sites.",
+     "values": "east · list = [1, 3]\ntotal · int = 4\ncentre · float = 2.0",
+     "output": "2.0",
+     "focus": "Line 4 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  },
+  {
+   "title": "Measure spread",
+   "lines": [
+    "cost = 0",
+    "for gap in [2, 1]:",
+    "    cost = cost + gap ** 2",
+    "print(cost)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Initialise once. Inside the loop this would erase earlier costs.",
+     "values": "cost · int = 0",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Visit each distance in the team.",
+     "values": "cost · int = 0\ngap · int = 2",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Square the gap first and add it to the previous total.",
+     "values": "cost · int = 4\ngap · int = 2",
+     "output": "",
+     "focus": "Line 3 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Visit each distance in the team.",
+     "values": "cost · int = 4\ngap · int = 1",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Square the gap first and add it to the previous total.",
+     "values": "cost · int = 5\ngap · int = 1",
+     "output": "",
+     "focus": "Line 3 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Visit each distance in the team.",
+     "values": "cost · int = 5\ngap · int = 1",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "The unindented line runs after the loop.",
+     "values": "cost · int = 5\ngap · int = 1",
+     "output": "5",
+     "focus": "Line 4 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  }
+ ],
+ "tasks": [
+  [
+   "Predict",
+   "Mean of 2 and 8?",
+   "Add both.",
+   "Divide 10 by two.",
+   "5",
+   "The centre need not be a site."
+  ],
+  [
+   "Debug",
+   "Fix the divisor using len.",
+   "Count sites.",
+   "Use len(x).",
+   "x = [1, 3]\nprint(sum(x) / len(x))",
+   "2.0 · Each row counts once.",
+   "x = [1, 3]\nprint(sum(x) / 3)"
+  ],
+  [
+   "Independent Python",
+   "Store [2, 4, 6] in y and print its mean using sum and len.",
+   "Divide the total.",
+   "Use len(y).",
+   "y = [2, 4, 6]\nprint(sum(y) / len(y))",
+   "4.0 · This is the north coordinate."
+  ],
+  [
+   "Transfer",
+   "Do position clusters prove footballers share a playing role?",
+   "Only position was measured.",
+   "Answer yes or no.",
+   "no",
+   "A role needs independent evidence."
+  ]
+ ]
+}

@@ -22,3 +22,5 @@
 - Keep the reference observation outside the candidate set. Log the full settings of each experiment so an outlier effect can be separated from a weight change. No K-nearest-neighbour model is introduced.
 
 - M6 · Rank robot distances, vote on a role and average battery hours using Python dictionaries, loops and sorting. Compare K on four held-out checks. The nearest single estimate agrees with scikit-learn. Ties depend on row order.
+
+- M7 · Move rover depots by column means and inspect assignments, seed and inertia with Python loops. Replay can converge to different local solutions.

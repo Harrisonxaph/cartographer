@@ -53,3 +53,9 @@ Close and identical points can obscure each other. Select through labels, the in
 Rank robot distances, vote on a role and average battery hours using Python dictionaries, loops and sorting. Compare K on four held-out checks. The nearest single estimate agrees with scikit-learn. Ties depend on row order.
 
 Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.
+
+## M7 · Cluster Observatory
+
+Move rover depots by column means and inspect assignments, seed and inertia with Python loops. Replay can converge to different local solutions.
+
+Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.
