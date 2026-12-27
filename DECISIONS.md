@@ -34,3 +34,5 @@
 - M11 · Compare four linked orbital maps from recorded PCA, t-SNE and UMAP fits. Use Python membership and loops to audit local recall. Nonlinear geometry depends on settings and seed.
 
 - M12 · Explore 202 recorded potion-base-2M texts in 3D. Step through pooling and unit length, compare full cosine rankings with PCA, inspect clusters and tokens. Static averaging loses order. All coordinates checked against recorded basis.
+
+- M13 · Compare exact cosine ranking and a 12-bucket index with five labelled intents. Practice Python sorting and slicing. Compare recall and live timing. Single-run browser timings are noisy and queries are recorded.
