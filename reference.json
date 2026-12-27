@@ -1,0 +1,527 @@
+{
+  "indie": [
+    [
+      {
+        "line": "weight = 30",
+        "values": {
+          "weight": 30
+        },
+        "types": {
+          "weight": "int"
+        },
+        "output": ""
+      },
+      {
+        "line": "print(weight)",
+        "values": {
+          "weight": 30
+        },
+        "types": {
+          "weight": "int"
+        },
+        "output": "30"
+      }
+    ],
+    [
+      {
+        "line": "indie = [30, 55]",
+        "values": {
+          "indie": [
+            30,
+            55
+          ]
+        },
+        "types": {
+          "indie": "list"
+        },
+        "output": ""
+      },
+      {
+        "line": "weight = indie[0]",
+        "values": {
+          "indie": [
+            30,
+            55
+          ],
+          "weight": 30
+        },
+        "types": {
+          "indie": "list",
+          "weight": "int"
+        },
+        "output": ""
+      },
+      {
+        "line": "height = indie[1]",
+        "values": {
+          "indie": [
+            30,
+            55
+          ],
+          "weight": 30,
+          "height": 55
+        },
+        "types": {
+          "indie": "list",
+          "weight": "int",
+          "height": "int"
+        },
+        "output": ""
+      },
+      {
+        "line": "print(weight)",
+        "values": {
+          "indie": [
+            30,
+            55
+          ],
+          "weight": 30,
+          "height": 55
+        },
+        "types": {
+          "indie": "list",
+          "weight": "int",
+          "height": "int"
+        },
+        "output": "30"
+      },
+      {
+        "line": "print(height)",
+        "values": {
+          "indie": [
+            30,
+            55
+          ],
+          "weight": 30,
+          "height": 55
+        },
+        "types": {
+          "indie": "list",
+          "weight": "int",
+          "height": "int"
+        },
+        "output": "30\n55"
+      }
+    ]
+  ],
+  "labrador": [
+    [
+      {
+        "line": "weight = 32",
+        "values": {
+          "weight": 32
+        },
+        "types": {
+          "weight": "int"
+        },
+        "output": ""
+      },
+      {
+        "line": "print(weight)",
+        "values": {
+          "weight": 32
+        },
+        "types": {
+          "weight": "int"
+        },
+        "output": "32"
+      }
+    ],
+    [
+      {
+        "line": "labrador = [32, 57]",
+        "values": {
+          "labrador": [
+            32,
+            57
+          ]
+        },
+        "types": {
+          "labrador": "list"
+        },
+        "output": ""
+      },
+      {
+        "line": "weight = labrador[0]",
+        "values": {
+          "labrador": [
+            32,
+            57
+          ],
+          "weight": 32
+        },
+        "types": {
+          "labrador": "list",
+          "weight": "int"
+        },
+        "output": ""
+      },
+      {
+        "line": "height = labrador[1]",
+        "values": {
+          "labrador": [
+            32,
+            57
+          ],
+          "weight": 32,
+          "height": 57
+        },
+        "types": {
+          "labrador": "list",
+          "weight": "int",
+          "height": "int"
+        },
+        "output": ""
+      },
+      {
+        "line": "print(weight)",
+        "values": {
+          "labrador": [
+            32,
+            57
+          ],
+          "weight": 32,
+          "height": 57
+        },
+        "types": {
+          "labrador": "list",
+          "weight": "int",
+          "height": "int"
+        },
+        "output": "32"
+      },
+      {
+        "line": "print(height)",
+        "values": {
+          "labrador": [
+            32,
+            57
+          ],
+          "weight": 32,
+          "height": 57
+        },
+        "types": {
+          "labrador": "list",
+          "weight": "int",
+          "height": "int"
+        },
+        "output": "32\n57"
+      }
+    ]
+  ],
+  "cat": [
+    [
+      {
+        "line": "weight = 5",
+        "values": {
+          "weight": 5
+        },
+        "types": {
+          "weight": "int"
+        },
+        "output": ""
+      },
+      {
+        "line": "print(weight)",
+        "values": {
+          "weight": 5
+        },
+        "types": {
+          "weight": "int"
+        },
+        "output": "5"
+      }
+    ],
+    [
+      {
+        "line": "cat = [5, 25]",
+        "values": {
+          "cat": [
+            5,
+            25
+          ]
+        },
+        "types": {
+          "cat": "list"
+        },
+        "output": ""
+      },
+      {
+        "line": "weight = cat[0]",
+        "values": {
+          "cat": [
+            5,
+            25
+          ],
+          "weight": 5
+        },
+        "types": {
+          "cat": "list",
+          "weight": "int"
+        },
+        "output": ""
+      },
+      {
+        "line": "height = cat[1]",
+        "values": {
+          "cat": [
+            5,
+            25
+          ],
+          "weight": 5,
+          "height": 25
+        },
+        "types": {
+          "cat": "list",
+          "weight": "int",
+          "height": "int"
+        },
+        "output": ""
+      },
+      {
+        "line": "print(weight)",
+        "values": {
+          "cat": [
+            5,
+            25
+          ],
+          "weight": 5,
+          "height": 25
+        },
+        "types": {
+          "cat": "list",
+          "weight": "int",
+          "height": "int"
+        },
+        "output": "5"
+      },
+      {
+        "line": "print(height)",
+        "values": {
+          "cat": [
+            5,
+            25
+          ],
+          "weight": 5,
+          "height": 25
+        },
+        "types": {
+          "cat": "list",
+          "weight": "int",
+          "height": "int"
+        },
+        "output": "5\n25"
+      }
+    ]
+  ],
+  "rabbit": [
+    [
+      {
+        "line": "weight = 2",
+        "values": {
+          "weight": 2
+        },
+        "types": {
+          "weight": "int"
+        },
+        "output": ""
+      },
+      {
+        "line": "print(weight)",
+        "values": {
+          "weight": 2
+        },
+        "types": {
+          "weight": "int"
+        },
+        "output": "2"
+      }
+    ],
+    [
+      {
+        "line": "rabbit = [2, 20]",
+        "values": {
+          "rabbit": [
+            2,
+            20
+          ]
+        },
+        "types": {
+          "rabbit": "list"
+        },
+        "output": ""
+      },
+      {
+        "line": "weight = rabbit[0]",
+        "values": {
+          "rabbit": [
+            2,
+            20
+          ],
+          "weight": 2
+        },
+        "types": {
+          "rabbit": "list",
+          "weight": "int"
+        },
+        "output": ""
+      },
+      {
+        "line": "height = rabbit[1]",
+        "values": {
+          "rabbit": [
+            2,
+            20
+          ],
+          "weight": 2,
+          "height": 20
+        },
+        "types": {
+          "rabbit": "list",
+          "weight": "int",
+          "height": "int"
+        },
+        "output": ""
+      },
+      {
+        "line": "print(weight)",
+        "values": {
+          "rabbit": [
+            2,
+            20
+          ],
+          "weight": 2,
+          "height": 20
+        },
+        "types": {
+          "rabbit": "list",
+          "weight": "int",
+          "height": "int"
+        },
+        "output": "2"
+      },
+      {
+        "line": "print(height)",
+        "values": {
+          "rabbit": [
+            2,
+            20
+          ],
+          "weight": 2,
+          "height": 20
+        },
+        "types": {
+          "rabbit": "list",
+          "weight": "int",
+          "height": "int"
+        },
+        "output": "2\n20"
+      }
+    ]
+  ],
+  "border_collie": [
+    [
+      {
+        "line": "weight = 20",
+        "values": {
+          "weight": 20
+        },
+        "types": {
+          "weight": "int"
+        },
+        "output": ""
+      },
+      {
+        "line": "print(weight)",
+        "values": {
+          "weight": 20
+        },
+        "types": {
+          "weight": "int"
+        },
+        "output": "20"
+      }
+    ],
+    [
+      {
+        "line": "border_collie = [20, 50]",
+        "values": {
+          "border_collie": [
+            20,
+            50
+          ]
+        },
+        "types": {
+          "border_collie": "list"
+        },
+        "output": ""
+      },
+      {
+        "line": "weight = border_collie[0]",
+        "values": {
+          "border_collie": [
+            20,
+            50
+          ],
+          "weight": 20
+        },
+        "types": {
+          "border_collie": "list",
+          "weight": "int"
+        },
+        "output": ""
+      },
+      {
+        "line": "height = border_collie[1]",
+        "values": {
+          "border_collie": [
+            20,
+            50
+          ],
+          "weight": 20,
+          "height": 50
+        },
+        "types": {
+          "border_collie": "list",
+          "weight": "int",
+          "height": "int"
+        },
+        "output": ""
+      },
+      {
+        "line": "print(weight)",
+        "values": {
+          "border_collie": [
+            20,
+            50
+          ],
+          "weight": 20,
+          "height": 50
+        },
+        "types": {
+          "border_collie": "list",
+          "weight": "int",
+          "height": "int"
+        },
+        "output": "20"
+      },
+      {
+        "line": "print(height)",
+        "values": {
+          "border_collie": [
+            20,
+            50
+          ],
+          "weight": 20,
+          "height": 50
+        },
+        "types": {
+          "border_collie": "list",
+          "weight": "int",
+          "height": "int"
+        },
+        "output": "20\n50"
+      }
+    ]
+  ]
+}
