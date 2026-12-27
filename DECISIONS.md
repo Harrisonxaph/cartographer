@@ -28,3 +28,5 @@
 - M8 · Compare DBSCAN circles with seeded K-means on chains, arcs and unequal densities. Python conditions include exact boundaries and self. Border ties depend on encounter order. Correct the depot symbol caption.
 
 - M9 · Read nested sensor lists and vary dimensions from one to 100. Compare full and visible neighbours under seeded noise. This simulation illustrates distance contrast for a fixed sample.
+
+- M10 · Rotate a crater projection, centre Python lists and inspect covariance, retained variance and squared residuals. Validate against scikit-learn and reconstruct with both axes. Constant inputs have undefined retained fractions.
