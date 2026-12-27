@@ -47,3 +47,19 @@ The numerical test covers 2,401 ordered dock configurations × 2 reference state
 Run `python -B browser_test.py` for the five-case suite. For Case 005 verify the raw and min-max bars at seven widths, standardised ties, constant features, zero bars, outlier and weight effects, numeric bounds, all four traces, assisted repair, invalid import rejection, resume and navigation with the origin stopped. The connected touch context checks method switching. Inspect /tmp/{engine}-scaling-{mode}-{width}.png. Mode 0 is raw and 1 is min-max. Physical iOS and VoiceOver still require separate testing.
 
 For each field lab N run python -B labs/record.py N, check that N.json is unchanged, node labs/testN.mjs and python labs/verify.py N with Playwright, system Chromium and Playwright WebKit. The browser test awaits worker readiness, reloads, stops the server and exercises the cached route. Inspect /tmp/chromium-N-375.png and the 1440 counterpart. Use real hardware before release.
+
+## Final integration
+
+From the repository root run the following in a development environment with the scientific and browser test dependencies above.
+
+```sh
+python -B labs/record.py 6 7 8 9 10 11 12 13 14 15
+git diff --exit-code -- 'labs/[0-9]*.json'
+for f in labs/test*.mjs; do node "$f" || exit 1; done
+python -B labs/audit.py
+python -B labs/verify.py 6 7 8 9 10 11 12 13 14 15
+```
+
+The cross-check uses scikit-learn and NumPy as independent references. M12 tests reconstruct all recorded map coordinates, allowing sign conventions in independent PCA checks. M14 and M15 exercise a valid import, failed replacement, absence of outbound requests, deletion and local-storage marker checks. The final case requires a five-run controlled report before export. Synthetic form values exercise controls only.
+
+Performance targets for release review are a sub-250 ms calculation for a 300-row density scan and a sub-100 ms response for a typical camera gesture on target devices. Check memory pressure with a full-width table and the maximum permitted file. The Node timing measures calculation only. Check both phones and tablets with screen readers, large type, external keyboard, reduced motion, pinch, interrupted touches, stale caches and browser back/forward navigation. Record results before distribution.

@@ -143,6 +143,7 @@ export const lesson = {
     if (!Number.isInteger(p.mask) || p.mask < 1 || p.mask > 4095) throw Error();
   },
   compute(p) {
+    p.k = Math.min(p.k, data.X.length);
     if (!data.X[p.id]) p.id = 0;
     if (data.names.filter((_, i) => p.mask & (1 << i)).length < 2)
       p.mask = 4095;

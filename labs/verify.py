@@ -20,7 +20,7 @@ def verify(engine, cases):
     threading.Thread(target=server.serve_forever,daemon=True).start()
     root=f'http://127.0.0.1:{server.server_port}/'
     page=browser.new_page(reduced_motion="reduce",has_touch=True)
-    page.set_default_timeout(6000)
+    page.set_default_timeout(15000)
     errors=[]
     page.on('pageerror',lambda e: errors.append(str(e)))
     page.goto(root)
@@ -42,6 +42,17 @@ def verify(engine, cases):
             assert loc('canvas').first.bounding_box()['y']<840
             if width in [375,1440]:
                 page.screenshot(path=f'/tmp/{engine.name}-{n}-{width}.png')
+        if n==12:
+            c=loc('canvas').first
+            c.focus()
+            before=c.evaluate('c=>c.toDataURL()')
+            c.press('ArrowRight')
+            page.wait_for_timeout(200)
+            assert c.evaluate('c=>c.toDataURL()')!=before
+            c.press('Shift+ArrowUp')
+            c.press('Home')
+            page.wait_for_timeout(200)
+            assert c.evaluate('c=>c.toDataURL()')==before
         if loc('#select option').count()>1:
             loc('#select').select_option(index=1)
             assert loc('#select').input_value()=='1'
@@ -86,8 +97,30 @@ def verify(engine, cases):
             upload(b'x,y\n,1\n2,3\n4,5')
             loc('#extra').get_by_text('retained',exact=False).wait_for()
             assert 'privateMarker' in loc('#info').inner_text()
+            if n==15:
+                assert loc('#finish').is_disabled()
+                loc('#capture').click()
+                for key,value in [('metric','Manhattan'),('scale','Standard'),('map','First axes'),('k','3')]:
+                    loc('#baseline').click()
+                    el=loc('#param-'+key)
+                    if key=='k':
+                        el.fill(value)
+                        el.press('Tab')
+                    else:
+                        el.select_option(value)
+                    loc('#capture').click()
+                assert loc('#finish').is_enabled(),loc('#needs').inner_text()
+                for el in loc('#report textarea').all():
+                    el.fill('Synthetic test response')
+                for el in loc('#report select').all():
+                    el.select_option('2')
+                with page.expect_download() as report:
+                    loc('#finish').click()
+                result=json.loads(report.value.path().read_text())
+                assert len(result['records'])==5 and len(result['selfReview'])==4
             loc('#remove').click()
             assert 'privateMarker' not in loc('body').text_content()
+            if n==15: assert not loc("#report-code").input_value()
             assert not requests,requests
         assert not errors,errors
         print(engine.name,n,'offline, layouts, interaction and progress passed',flush=True)

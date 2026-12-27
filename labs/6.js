@@ -58,6 +58,7 @@ export const lesson = {
     metric: ["Distance", ["Euclidean", "Manhattan"]],
   },
   compute(p) {
+    if (p.id > X.length) p.id = 0;
     const q = [p.speed, p.lift],
       labels = ["Q", ...X.map((_, i) => "R" + (i + 1))],
       points = [q, ...X];

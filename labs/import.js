@@ -120,7 +120,9 @@ const dot = (a, b) => sum(a.map((x, j) => x * b[j]));
 export function reduce(X, mode) {
   const d = X[0].length,
     cols = X[0].map((_, j) => X.map((v) => v[j])),
-    means = cols.map(mean),
+    means = cols.map((col) =>
+      col.every((x) => x === col[0]) ? col[0] : mean(col),
+    ),
     Z = X.map((v) => v.map((x, j) => x - means[j]));
   const A = cols.map((_, j) =>
     cols.map((_, k) => sum(Z.map((z) => z[j] * z[k]))),

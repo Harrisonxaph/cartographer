@@ -1,4 +1,4 @@
-const cache = "cartographer-014-v1";
+const cache = "cartographer-015-v2";
 const files = [
   "./",
   "index.html",
@@ -57,6 +57,8 @@ const files = [
   "labs/14.js",
   "labs/14.json",
   "labs/import.js",
+  "labs/15.js",
+  "labs/15.json",
 ];
 self.oninstall = (e) =>
   e.waitUntil(caches.open(cache).then((c) => c.addAll(files)));

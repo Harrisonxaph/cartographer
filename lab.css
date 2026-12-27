@@ -189,3 +189,32 @@ figcaption,
 #select {
   max-width: 100%;
 }
+#report label {
+  display: grid;
+  gap: 8px;
+  margin: 18px 0;
+  line-height: 1.55;
+}
+#report textarea,
+#report select {
+  width: 100%;
+  min-width: 0;
+  font-size: 16px;
+}
+#runs {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#extension {
+  min-width: 0;
+}
+canvas:focus-visible {
+  outline: 3px solid #ffbf59;
+  outline-offset: -3px;
+}
+#table {
+  overflow: auto;
+}
+#table table {
+  min-width: 520px;
+}

@@ -1,0 +1,119 @@
+{
+ "examples": [
+  {
+   "title": "Audit a comparison",
+   "lines": [
+    "import math",
+    "a = [2, 3]",
+    "b = [5, 7]",
+    "gap = math.dist(a, b)",
+    "print(gap)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Use a trusted reference for Euclidean distance.",
+     "values": "math · module = math",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "First fictional sensor row.",
+     "values": "math · module = math\na · list = [2, 3]",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Match the same columns and units.",
+     "values": "math · module = math\na · list = [2, 3]\nb · list = [5, 7]",
+     "output": "",
+     "focus": "Line 3 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "Combine the squared differences and take their square root.",
+     "values": "math · module = math\na · list = [2, 3]\nb · list = [5, 7]\ngap · float = 5.0",
+     "output": "",
+     "focus": "Line 4 · <module>"
+    },
+    {
+     "line": 4,
+     "comment": "Compare with an unscaled experiment.",
+     "values": "math · module = math\na · list = [2, 3]\nb · list = [5, 7]\ngap · float = 5.0",
+     "output": "5.0",
+     "focus": "Line 5 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  },
+  {
+   "title": "Record a decision",
+   "lines": [
+    "run = {\"metric\": \"Euclidean\", \"gap\": 5}",
+    "run[\"scale\"] = \"Raw\"",
+    "print(run[\"metric\"], run[\"scale\"])"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Associate the result with a method using named keys.",
+     "values": "run · dict = {'metric': 'Euclidean', 'gap': 5}",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Add the missing transformation choice.",
+     "values": "run · dict = {'metric': 'Euclidean', 'gap': 5, 'scale': 'Raw'}",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Read both decisions back by key.",
+     "values": "run · dict = {'metric': 'Euclidean', 'gap': 5, 'scale': 'Raw'}",
+     "output": "Euclidean Raw",
+     "focus": "Line 3 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  }
+ ],
+ "tasks": [
+  [
+   "Predict",
+   "Two of five neighbours survive. Give recall as a decimal.",
+   "Divide matches by five.",
+   "Use 2 / 5.",
+   "0.4",
+   "Most neighbours changed."
+  ],
+  [
+   "Debug",
+   "Print the recorded metric instead of the gap.",
+   "Choose the correct key.",
+   "Use \"metric\".",
+   "run = {\"metric\": \"Euclidean\", \"gap\": 5}\nprint(run[\"metric\"])",
+   "Euclidean · Preserve the method.",
+   "run = {\"metric\": \"Euclidean\", \"gap\": 5}\nprint(run[\"gap\"])"
+  ],
+  [
+   "Independent Python",
+   "Import math. Assign [1, 2] to a and [4, 6] to b. Print their distance with math.dist.",
+   "Use four lines.",
+   "Pass a then b.",
+   "import math\na = [1, 2]\nb = [4, 6]\nprint(math.dist(a, b))",
+   "5.0 · Check the units before drawing conclusions."
+  ],
+  [
+   "Transfer",
+   "Can role clusters alone justify a hiring decision?",
+   "What evidence is missing?",
+   "Answer yes or no.",
+   "no",
+   "Validate criteria and assess fairness separately."
+  ]
+ ]
+}

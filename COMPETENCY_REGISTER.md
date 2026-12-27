@@ -32,3 +32,14 @@ Record the sign and direction prediction, integer dot calculation, missing-direc
 ## Case 005
 
 Separate unit-change prediction, arithmetic mean, standardised reading, range repair, independent guarded min-max implementation and football transfer. The code check distinguishes grouping and indentation errors. A correct transfer choice alone cannot certify independent engineering judgement. Ask the learner to justify which distances still have physical meaning and how an outlier affects the fitted scale.
+
+## Independent investigation review
+
+Treat the four 0–7 ratings as the learner’s own reflection. Review report answers separately from fixed-form practice attempts. A successful answer after exposure to the solution remains assisted. An unaided practice label only means no recorded hint for that task. It cannot verify independence.
+
+- Python programming requires the submitted code, expected inputs, actual execution in a trusted learner-controlled environment and a line-by-line explanation. Never automatically execute a submitted report.
+- Mathematics requires reproduction of the distances, scale factors and variance fraction. Check how a zero span was treated.
+- AI engineering requires a controlled change, method justification and a failure diagnosis.
+- Interpretation requires a claim, evidence that could overturn it and a transfer to new data.
+
+Check the debugging narrative against the first differing value. Award independent implementation or transfer only after direct review. Keep the report, assistance declaration and case attempts as separate evidence.

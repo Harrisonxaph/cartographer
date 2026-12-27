@@ -1,6 +1,6 @@
 # Acceptance gates
 
-M0 through M14 are implemented. Each later gate inherits the teaching, scientific and accessibility standards. Require a reproducible fixture, explicit execution mode, reversible experiment, Python comparison, independent task and mobile and offline checks before closing a case.
+M0 through M15 are available for review. Physical release qualification remains open. Each later gate inherits the teaching, scientific and accessibility standards. Require a reproducible fixture, explicit execution mode, reversible experiment, Python comparison, independent task and mobile and offline checks before closing a case.
 
 ## M0 · Foundation
 

@@ -38,3 +38,5 @@
 - M13 · Compare exact cosine ranking and a 12-bucket index with five labelled intents. Practice Python sorting and slicing. Compare recall and live timing. Single-run browser timings are noisy and queries are recorded.
 
 - M14 · Import bounded CSV, JSON and text in page memory. Compare Python feature selection, scaling, PCA, clustering and ranking. Offline tests checked replacement errors, clearing, no requests and no marker in local storage. Exports include source data.
+
+- M15 · Capture an unfamiliar source and four controlled changes. Submit Python, distance arithmetic, debugging, projection loss and transfer evidence for human review across four tracks. Add numerical audits and 3D keyboard controls. Hold release for physical device and assistive checks.
