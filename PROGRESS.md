@@ -83,3 +83,9 @@ Checked reference examples, Node assertions and offline Chromium and WebKit emul
 Compare four linked orbital maps from recorded PCA, t-SNE and UMAP fits. Use Python membership and loops to audit local recall. Nonlinear geometry depends on settings and seed.
 
 Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.
+
+## M12 · Language Universe
+
+Explore 202 recorded potion-base-2M texts in 3D. Step through pooling and unit length, compare full cosine rankings with PCA, inspect clusters and tokens. Static averaging loses order. All coordinates checked against recorded basis.
+
+Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.

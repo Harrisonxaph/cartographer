@@ -1,0 +1,111 @@
+{
+ "examples": [
+  {
+   "title": "Pool one column",
+   "lines": [
+    "pieces = [2, 4]",
+    "average = sum(pieces) / len(pieces)",
+    "print(average)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Illustrative values for one component from two tokens.",
+     "values": "pieces · list = [2, 4]",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Pool just this column.",
+     "values": "pieces · list = [2, 4]\naverage · float = 3.0",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Repeat across all columns before normalising.",
+     "values": "pieces · list = [2, 4]\naverage · float = 3.0",
+     "output": "3.0",
+     "focus": "Line 3 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  },
+  {
+   "title": "Make a unit vector",
+   "lines": [
+    "import math",
+    "row = [3, 4]",
+    "length = math.hypot(row[0], row[1])",
+    "print(row[0] / length, row[1] / length)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Load standard numerical tools.",
+     "values": "math · module = math",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "A teaching pair, separate from the model.",
+     "values": "math · module = math\nrow · list = [3, 4]",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Take the square root of the sum of squares.",
+     "values": "math · module = math\nrow · list = [3, 4]\nlength · float = 5.0",
+     "output": "",
+     "focus": "Line 3 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "Divide both by the same nonzero length.",
+     "values": "math · module = math\nrow · list = [3, 4]\nlength · float = 5.0",
+     "output": "0.6 0.8",
+     "focus": "Line 4 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  }
+ ],
+ "tasks": [
+  [
+   "Predict",
+   "Mean of token values 2 and 4?",
+   "Add the entries.",
+   "Divide by two.",
+   "3",
+   "One pooled component."
+  ],
+  [
+   "Debug",
+   "Fix the divisor to average token values.",
+   "Count pieces.",
+   "Use len(v).",
+   "v = [2, 4]\nprint(sum(v) / len(v))",
+   "3.0 · Each token counts once.",
+   "v = [2, 4]\nprint(sum(v) / 3)"
+  ],
+  [
+   "Independent Python",
+   "Store [3, 4] as v. Print its first component divided by length 5.",
+   "Use index zero.",
+   "Divide with /.",
+   "v = [3, 4]\nprint(v[0] / 5)",
+   "0.6 · This component belongs to the unit vector."
+  ],
+  [
+   "Transfer",
+   "Does a near match between two candidate profiles verify qualifications?",
+   "Similarity measures learned patterns.",
+   "Answer yes or no.",
+   "no",
+   "Check source evidence."
+  ]
+ ]
+}
