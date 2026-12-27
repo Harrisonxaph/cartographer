@@ -65,3 +65,9 @@ Checked reference examples, Node assertions and offline Chromium and WebKit emul
 Compare DBSCAN circles with seeded K-means on chains, arcs and unequal densities. Python conditions include exact boundaries and self. Border ties depend on encounter order. Correct the depot symbol caption.
 
 Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.
+
+## M9 · Dimension Explorer
+
+Read nested sensor lists and vary dimensions from one to 100. Compare full and visible neighbours under seeded noise. This simulation illustrates distance contrast for a fixed sample.
+
+Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.
