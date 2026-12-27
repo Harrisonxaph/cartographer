@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><meta name="theme-color" content="#080f20" />
+  <title>Distance Laboratory · Cartographer</title
+  ><link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="distance.css" />
+  <header>
+    <div class="wrap bar">
+      <div class="brand">
+        <svg
+          width="43"
+          height="43"
+          viewBox="-24 -24 48 48"
+          fill="none"
+          stroke="#62e7ff"
+          stroke-width="1.6"
+        >
+          <circle r="16" />
+          <ellipse rx="23" ry="8" transform="rotate(-36)" />
+          <ellipse rx="7" ry="16" transform="rotate(32)" />
+          <circle cx="17" cy="-13" r="3" fill="#70ecff" />
+        </svg>
+        <div>Cartographer<small>AI ENGINEERING ACADEMY</small></div>
+      </div>
+      <nav>
+        <a href="./">Case 001</a><a href="#python">Python</a
+        ><a href="#practice">Practice</a><a href="#progress">Logbook</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="eyebrow">CASE 002 <span> / </span> DISTANCE LABORATORY</div>
+    <h1>How far is the rover?</h1>
+    <p>
+      On this fictional lunar map, the rover at A needs to reach base B. Imagine
+      driving across open ground. How much farther would you travel if you had
+      to follow the grid?
+    </p>
+    <div class="lab">
+      <section class="plot">
+        <div class="row">
+          <h2>Survey grid</h2>
+          <div class="switch">
+            <button id="direct">Direct</button><button id="grid">Grid</button>
+          </div>
+        </div>
+        <div id="map">
+          <svg
+            viewBox="0 0 360 264"
+            role="img"
+            aria-label="Rover route, one metre per square. Coordinates follow in the table."
+          >
+            <defs>
+              <pattern
+                id="cells"
+                width="30"
+                height="30"
+                patternUnits="userSpaceOnUse"
+                x="30"
+                y="12"
+              >
+                <path d="M30 0H0V30" stroke="#304563" fill="none" />
+              </pattern>
+            </defs>
+            <path d="M30 12H330V222H30Z" fill="url(#cells)" stroke="#38506b" />
+            <path d="M30 12V222H330" fill="none" stroke="#68e4fa" />
+            <g id="ticks"></g>
+            <path id="legs" />
+            <path id="corner" />
+            <path id="hyp" />
+            <g id="annotations"></g></svg
+          ><button class="pin" id="a">A</button
+          ><button class="pin" id="b">B</button>
+        </div>
+        <div class="routes" aria-live="polite">
+          <div>Euclidean · direct<strong id="e"></strong></div>
+          <div>Manhattan · grid<strong id="m"></strong></div>
+        </div>
+      </section>
+      <section class="inspect">
+        <div class="eyebrow">MISSION CONTROLS</div>
+        <table>
+          <caption>
+            Drag either point or edit its coordinates.
+          </caption>
+          <thead>
+            <tr>
+              <th>Point</th>
+              <th>East (m)</th>
+              <th>North (m)</th>
+            </tr>
+          </thead>
+          <tbody id="coords"></tbody>
+        </table>
+        <p id="error" role="alert"></p>
+        <div class="controls">
+          <button id="swap">Swap A &amp; B</button
+          ><button id="reset">↺ Reset</button>
+        </div>
+        <pre id="moves"></pre>
+        <p id="readout"></p>
+        <a href="#math">Work out the distance ↓</a>
+      </section>
+    </div>
+    <details>
+      <summary>Map basics &amp; experiments</summary>
+      <p>
+        Read [east, north]. Start at zero in the lower left. Each square spans
+        one metre in each direction. Use whole numbers from 0 to 10 east and 0
+        to 7 north. Tab to a marker and use arrow keys. If markers coincide, use
+        the table.
+      </p>
+      <p>
+        Try swapping A and B. Which signs change? Then put both points on one
+        row. Can the grid route still be longer? Finally give both points the
+        same coordinates. A distance of zero means the locations match, even
+        though a rover and a base are different things.
+      </p>
+    </details>
+    <section id="math">
+      <div class="eyebrow">01 / WORKED EXAMPLE</div>
+      <h2>Turn a trip into two moves</h2>
+      <p>
+        Subtract the starting coordinate from the finish. Call the eastward
+        change dx and the northward change dy. A minus sign before a result
+        means west or south. Zero means no movement on that axis.
+      </p>
+      <pre id="diff"></pre>
+      <h3>Driving along the grid</h3>
+      <p>
+        Direction changes the sign, but it never refunds metres. Absolute value,
+        written |x|, keeps the size and drops a negative sign. Add the two
+        lengths with + for Manhattan distance.
+      </p>
+      <pre id="taxi"></pre>
+      <h3>Crossing open ground</h3>
+      <p>
+        East and north meet at a right angle (90°). The two moves form the short
+        sides of a right triangle. The diagonal is its longest side. Pythagoras
+        tells us that its square equals the sum of the other two squares.
+      </p>
+      <p>
+        To square a number, multiply it by itself. The small raised ² means
+        square. Even (−3) × (−3) is positive 9. Squaring metres gives square
+        metres. The square root √ asks which nonnegative length multiplies by
+        itself to give that area.
+      </p>
+      <pre id="pyth"></pre>
+      <p>
+        Euclidean distance is the straight line. The symbol ≈ means
+        approximately. We round only for display. If either move is zero, both
+        routes have the same length and the triangle collapses.
+      </p>
+      <details>
+        <summary>Why does this matter to AI?</summary>
+        <p>
+          An engineer can treat two locations as similar when their distance is
+          small. A delivery robot limited to perpendicular streets might favour
+          grid distance. A flying robot might favour direct distance. Both
+          assume clear paths. Walls or slopes could change the trip.
+        </p>
+        <p>
+          Imagine two bases relative to a rover at [0, 0]. One at [3, 3] is
+          about 4.24 m directly but 6 m by grid. Another at [5, 0] is 5 m either
+          way. Try both on the map. The preferred base changes with the rule.
+          Distance measures separation under that rule, never the probability
+          that a base is safe. No model is trained here.
+        </p>
+      </details>
+    </section>
+    <section id="python">
+      <div class="eyebrow">02 / PYTHON WORKSHOP</div>
+      <h2>Follow the calculation</h2>
+      <label
+        >Example
+        <select id="example">
+          <option>1 · Plain arithmetic</option>
+          <option>2 · Grid distance</option>
+          <option>3 · Write a function</option>
+          <option>4 · Use math.dist</option>
+        </select></label
+      >
+      <p id="intro"></p>
+      <div class="split">
+        <div>
+          <pre id="code"></pre>
+          <div class="controls">
+            <button id="restart">Restart</button><button id="back">Back</button
+            ><button id="play">Play</button><button id="next">Next</button
+            ><select id="speed" aria-label="Playback speed">
+              <option value="2400">1×</option>
+              <option value="1200">2×</option>
+              <option value="400">6×</option>
+            </select>
+          </div>
+        </div>
+        <div aria-live="polite">
+          <strong id="step"></strong>
+          <p id="comment"></p>
+          <svg
+            id="mini"
+            viewBox="0 0 360 245"
+            role="img"
+            aria-label="Route drawn as the instructions run"
+          ></svg>
+          <pre id="memory"></pre>
+        </div>
+      </div>
+      <details>
+        <summary>Previous values &amp; execution history</summary>
+        <pre id="history"></pre>
+      </details>
+      <p>
+        This JavaScript illustration follows fixed examples with your
+        coordinates. Values are displayed to at most three decimal places.
+        Changing the map restarts playback. See
+        <a href="distance_reference.json">recorded CPython results</a> for the
+        original trip.
+      </p>
+    </section>
+    <section id="practice">
+      <div class="eyebrow">03 / INDEPENDENT PRACTICE</div>
+      <h2>Your turn</h2>
+      <select id="task" aria-label="Choose task"></select>
+      <p id="prompt"></p>
+      <textarea
+        id="answer"
+        aria-label="Your answer"
+        maxlength="1500"
+        rows="4"
+        autocapitalize="off"
+        spellcheck="false"
+      ></textarea>
+      <p>
+        Local checks cover these specific numbers and Python instructions. Other
+        correct approaches may fall outside the checker. No submitted code runs
+        or leaves this device.
+      </p>
+      <div class="controls">
+        <button class="primary" id="check">Check answer</button
+        ><button id="hint">Hint</button
+        ><button id="solution">Show solution</button>
+      </div>
+      <p id="feedback" role="status"></p>
+      <pre id="help"></pre>
+    </section>
+    <section id="progress">
+      <h2>Case 002 logbook</h2>
+      <p id="status"></p>
+      <pre id="summary"></pre>
+      <details>
+        <summary>Before and after · map history</summary>
+        <pre id="changes"></pre>
+      </details>
+      <details>
+        <summary>Practice attempts</summary>
+        <pre id="attempts"></pre>
+      </details>
+      <p>
+        Backups contain this case only, including typed answers. Import replaces
+        its current progress. <a href="./#progress">Case 001 progress</a> stays
+        separate.
+      </p>
+      <button id="save">Export JSON</button
+      ><label>Import JSON <input type="file" id="load" accept=".json" /></label>
+      <p role="status" id="message"></p>
+    </section>
+    <footer>THE AI VECTOR UNIVERSE · BUILD 08 · CATALOGUE 19</footer>
+  </main>
+  <script type="module" src="distance.js"></script>
+</html>

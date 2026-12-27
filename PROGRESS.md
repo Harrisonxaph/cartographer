@@ -1,6 +1,14 @@
 # Build 08 · Catalogue 19
 
-M0 foundation and M1 Case 001 implemented for review. M2–M15 remain planned. Next is M2 Distance Laboratory. No public deployment or model download.
+M0 and M1 merged in PR 1. M2 Distance Laboratory ready for review. M3–M15 remain planned. No deployment or model download.
+
+## Case 002 review
+
+The rover lesson uses the same physical unit on both axes. Signed changes, absolute moves and squared distance precede the function and library examples. All 7,744 ordered endpoint combinations, four illustrated programs and six practice contracts passed local checks. The M1 regressions passed. Chromium and Playwright WebKit passed the updated offline browser suite including both cases at seven widths. Inspected [desktop](screenshots/rover.jpg) and [375 px](screenshots/rover-mobile.jpg) renders. Added explicit side lengths and a trace diagram after the first visual review.
+
+The plot assumes a flat unobstructed domain. Close points can overlap and short segments omit annotations. Use numeric inputs for precise selection. Practice validates a narrow token sequence, which can reject equivalent solutions. Each case has a separate backup. Physical devices, VoiceOver and long-session behaviour still need qualification. Next is M3 Vector Workshop.
+
+## Case 001
 
 ## Verification record
 

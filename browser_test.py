@@ -1,3 +1,4 @@
+from distance_browser import verify_distance
 from playwright.sync_api import sync_playwright
 import json
 from pathlib import Path
@@ -114,6 +115,9 @@ def verify(engine):
     touch.set_viewport_size(dict(width=812,height=375))
     touch.tap('#one')
     assert touch.evaluate('document.documentElement.scrollWidth<=innerWidth')
+    touch.goto(page.url.split("#")[0]+"distance.html")
+    touch.tap("#grid")
+    assert touch.locator("#grid").get_attribute("aria-pressed")=="true"
     touch.close()
     server.shutdown()
     server.server_close()
@@ -122,6 +126,7 @@ def verify(engine):
     page.reload()
     click('#one')
     assert loc('#representation').inner_text()=='weight = 30'
+    verify_distance(page,engine.name)
     assert not errors,errors
     print(engine.name,'interaction and offline OK')
     browser.close()
