@@ -1,0 +1,161 @@
+{
+ "examples": [
+  {
+   "title": "Count neighbours",
+   "lines": [
+    "count = 0",
+    "for gap in [0, 1, 2]:",
+    "    if gap <= 1:",
+    "        count = count + 1",
+    "print(count)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Begin with no matches.",
+     "values": "count · int = 0",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Zero is the distance to the point itself.",
+     "values": "count · int = 0\ngap · int = 0",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Less than or equal includes the edge. A colon starts a condition.",
+     "values": "count · int = 0\ngap · int = 0",
+     "output": "",
+     "focus": "Line 3 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "Two indent levels mean both the loop and the test apply.",
+     "values": "count · int = 1\ngap · int = 0",
+     "output": "",
+     "focus": "Line 4 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Zero is the distance to the point itself.",
+     "values": "count · int = 1\ngap · int = 1",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Less than or equal includes the edge. A colon starts a condition.",
+     "values": "count · int = 1\ngap · int = 1",
+     "output": "",
+     "focus": "Line 3 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "Two indent levels mean both the loop and the test apply.",
+     "values": "count · int = 2\ngap · int = 1",
+     "output": "",
+     "focus": "Line 4 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Zero is the distance to the point itself.",
+     "values": "count · int = 2\ngap · int = 2",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Less than or equal includes the edge. A colon starts a condition.",
+     "values": "count · int = 2\ngap · int = 2",
+     "output": "",
+     "focus": "Line 3 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Zero is the distance to the point itself.",
+     "values": "count · int = 2\ngap · int = 2",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 4,
+     "comment": "Print once after the loop.",
+     "values": "count · int = 2\ngap · int = 2",
+     "output": "2",
+     "focus": "Line 5 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  },
+  {
+   "title": "Core test",
+   "lines": [
+    "size = 2",
+    "minimum = 3",
+    "print(size >= minimum)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Count includes the centre.",
+     "values": "size · int = 2",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Choose the threshold separately.",
+     "values": "size · int = 2\nminimum · int = 3",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Greater than or equal returns a Boolean. False still allows a border.",
+     "values": "size · int = 2\nminimum · int = 3",
+     "output": "False",
+     "focus": "Line 3 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  }
+ ],
+ "tasks": [
+  [
+   "Predict",
+   "At radius 1 how many gaps in [0, 1, 2] count?",
+   "Include zero.",
+   "Include the edge.",
+   "2",
+   "Both 0 and 1 count."
+  ],
+  [
+   "Debug",
+   "Include the exact boundary using <=.",
+   "Check the comparison.",
+   "Add equality.",
+   "gap = 1\nprint(gap <= 1)",
+   "True · The circle includes its edge.",
+   "gap = 1\nprint(gap < 1)"
+  ],
+  [
+   "Independent Python",
+   "Set count to 4. Print the test for at least 3.",
+   "Use a comparison.",
+   "Use >=.",
+   "count = 4\nprint(count >= 3)",
+   "True · This point is core."
+  ],
+  [
+   "Transfer",
+   "A quiet star lies outside every core radius and is not core. What label does it get?",
+   "It cannot be border.",
+   "Use the grey category.",
+   "noise",
+   "A different radius could change this."
+  ]
+ ]
+}

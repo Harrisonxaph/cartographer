@@ -59,3 +59,9 @@ Checked reference examples, Node assertions and offline Chromium and WebKit emul
 Move rover depots by column means and inspect assignments, seed and inertia with Python loops. Replay can converge to different local solutions.
 
 Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.
+
+## M8 · Density Explorer
+
+Compare DBSCAN circles with seeded K-means on chains, arcs and unequal densities. Python conditions include exact boundaries and self. Border ties depend on encounter order. Correct the depot symbol caption.
+
+Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.
