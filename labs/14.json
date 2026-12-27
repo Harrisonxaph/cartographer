@@ -1,0 +1,111 @@
+{
+ "examples": [
+  {
+   "title": "Select features",
+   "lines": [
+    "row = [2, 6, 40]",
+    "pair = [row[0], row[2]]",
+    "print(pair)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Speed, lift and battery in source order.",
+     "values": "row · list = [2, 6, 40]",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Keep the first and last by index.",
+     "values": "row · list = [2, 6, 40]\npair · list = [2, 40]",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Lift was omitted without changing the source.",
+     "values": "row · list = [2, 6, 40]\npair · list = [2, 40]",
+     "output": "[2, 40]",
+     "focus": "Line 3 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  },
+  {
+   "title": "Scale a column",
+   "lines": [
+    "values = [2, 4, 6]",
+    "span = max(values) - min(values)",
+    "if span > 0:",
+    "    print((values[1] - min(values)) / span)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Start with raw speeds.",
+     "values": "values · list = [2, 4, 6]",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Subtract smallest from largest.",
+     "values": "values · list = [2, 4, 6]\nspan · int = 4",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Skip division for a constant column.",
+     "values": "values · list = [2, 4, 6]\nspan · int = 4",
+     "output": "",
+     "focus": "Line 3 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "Centre at the minimum before dividing.",
+     "values": "values · list = [2, 4, 6]\nspan · int = 4",
+     "output": "0.5",
+     "focus": "Line 4 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  }
+ ],
+ "tasks": [
+  [
+   "Predict",
+   "Range score of 4 between 2 and 6?",
+   "Subtract 2.",
+   "Divide by 4.",
+   "0.5",
+   "Halfway through the span."
+  ],
+  [
+   "Debug",
+   "Keep speed and battery in that order.",
+   "Omit lift.",
+   "Battery has index 2.",
+   "row = [2, 6, 40]\nprint([row[0], row[2]])",
+   "[2, 40] · Use source order.",
+   "row = [2, 6, 40]\nprint([row[0], row[1]])"
+  ],
+  [
+   "Independent Python",
+   "Set values to [3, 8, 4]. Print the span with max and min.",
+   "Largest minus smallest.",
+   "Call both on values.",
+   "values = [3, 8, 4]\nprint(max(values) - min(values))",
+   "5 · The span is nonzero."
+  ],
+  [
+   "Transfer",
+   "Does equal word count guarantee equal document meaning?",
+   "Counts omit the words themselves.",
+   "Answer yes or no.",
+   "no",
+   "Choose features to suit the question."
+  ]
+ ]
+}

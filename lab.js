@@ -201,7 +201,7 @@ function historyView() {
 }
 $("changes").parentElement.ontoggle = historyView;
 function table() {
-  if (!$("table").parentElement.open) return;
+  if (!$("table").parentElement.open) return $("table").replaceChildren();
   const t = document.createElement("table");
   for (const [i, row] of [current.headers, ...current.rows].entries()) {
     const tr = t.insertRow();
@@ -311,7 +311,15 @@ $("export").onclick = () =>
     "experiment-" + n,
   );
 window.addEventListener("pageshow", () => graph?.draw());
-lesson.mount?.({ change, download, read: () => [state.p, current] });
+lesson.mount?.({
+  clearHistory: () => {
+    state.history = [];
+    put("changes", "");
+  },
+  change,
+  download,
+  read: () => [state.p, current],
+});
 render();
 show(-1);
 practice();

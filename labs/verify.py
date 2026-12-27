@@ -71,6 +71,24 @@ def verify(engine, cases):
         page.wait_for_function("document.querySelector('#message').textContent.includes('restored')")
         page.reload()
         page.wait_for_function("document.querySelector('#summary').textContent.includes('assisted')")
+        if n>=14:
+            requests=[]
+            page.on('request',lambda r: requests.append(r.url))
+            loc('#extra summary').click()
+            def upload(content):
+                loc('#file').set_input_files(dict(name='test.csv',mimeType='text/csv',buffer=content))
+            upload(b'label,x,y,z\nprivateMarker,1,2,4\nB,2,3,6\nC,8,2,1')
+            loc('#extra').get_by_text('Local csv',exact=False).wait_for()
+            loc('#fields input').last.uncheck()
+            loc('#param-map').select_option('PCA')
+            assert 'privateMarker' in loc('#info').inner_text()
+            assert 'privateMarker' not in page.evaluate('JSON.stringify(localStorage)')
+            upload(b'x,y\n,1\n2,3\n4,5')
+            loc('#extra').get_by_text('retained',exact=False).wait_for()
+            assert 'privateMarker' in loc('#info').inner_text()
+            loc('#remove').click()
+            assert 'privateMarker' not in loc('body').text_content()
+            assert not requests,requests
         assert not errors,errors
         print(engine.name,n,'offline, layouts, interaction and progress passed',flush=True)
     browser.close()

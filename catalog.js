@@ -12,5 +12,6 @@ export const catalog = [
   "Compression Laboratory",
   "Projection Observatory",
   "Language Universe",
-  "Semantic Search"
+  "Semantic Search",
+  "Personal Data Universe"
 ];
