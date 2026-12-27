@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><meta name="theme-color" content="#080f20" />
+  <title>Vector Workshop · Cartographer</title
+  ><link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="vector.css" />
+  <header>
+    <div class="wrap bar">
+      <div class="brand">
+        <svg
+          width="43"
+          height="43"
+          viewBox="-24 -24 48 48"
+          fill="none"
+          stroke="#62e7ff"
+          stroke-width="1.6"
+        >
+          <circle r="16" />
+          <ellipse rx="23" ry="8" transform="rotate(-36)" />
+          <ellipse rx="7" ry="16" transform="rotate(32)" />
+          <circle cx="17" cy="-13" r="3" fill="#70ecff" />
+        </svg>
+        <div>Cartographer<small>AI ENGINEERING ACADEMY</small></div>
+      </div>
+      <nav>
+        <a href="distance.html">Case 002</a><a href="#python">Python</a
+        ><a href="#practice">Practice</a><a href="#progress">Logbook</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="eyebrow">CASE 003 <span> / </span> VECTOR WORKSHOP</div>
+    <h1>Where does the drone finish?</h1>
+    <p>
+      Imagine a survey drone flying two moves from home. A vector describes a
+      move with ordered numbers called components. Read east first, then north.
+      Each square spans one metre. Select a marker to inspect its position.
+    </p>
+    <div class="lab">
+      <section class="plot">
+        <div class="row">
+          <h2>Flight path</h2>
+          <div class="switch">
+            <button id="flat">2D</button><button id="space">3D</button>
+          </div>
+        </div>
+        <div
+          id="scene"
+          tabindex="0"
+          role="group"
+          aria-label="Flight map. In 3D use arrows to orbit, Shift and arrows to pan, plus and minus to zoom, Home to reset."
+        >
+          <svg id="world" aria-hidden="true"></svg>
+          <button class="point" id="home">O</button
+          ><button class="point" id="turn">A</button
+          ><button class="point" id="finish">B</button>
+        </div>
+        <div class="key">
+          <span>→ First move</span><span>→ Second move</span
+          ><span>⇢ Net move</span>
+        </div>
+      </section>
+      <section class="inspect">
+        <div class="eyebrow">FLIGHT PLAN</div>
+        <table>
+          <caption>
+            Edit each move in metres, from −4 to 4.
+          </caption>
+          <thead>
+            <tr>
+              <th>Move</th>
+              <th>East</th>
+              <th>North</th>
+              <th id="up">Up</th>
+            </tr>
+          </thead>
+          <tbody id="moves"></tbody>
+        </table>
+        <div role="alert" id="error"></div>
+        <label
+          >Inspect
+          <select id="point">
+            <option>O · Home</option>
+            <option>A · Turn</option>
+            <option>B · Finish</option>
+          </select></label
+        >
+        <pre aria-live="polite" id="position"></pre>
+        <div class="controls">
+          <button id="cancel">Return home</button
+          ><button id="reset">Reset moves</button>
+        </div>
+        <button class="primary" id="expand"></button>
+      </section>
+    </div>
+    <div id="camera" hidden>
+      <p>
+        Up is the third component. It measures the change in height. The dotted
+        lines show how far above or below the ground plane each point sits.
+      </p>
+      <p>
+        Drag the map to orbit. Pinch to zoom or slide two fingers to pan. Scroll
+        outside the map. The camera changes the view only.
+      </p>
+      <div class="controls">
+        <button id="lens"></button><button id="closer">Zoom +</button
+        ><button id="farther">Zoom −</button
+        ><button id="restore">Reset camera</button>
+      </div>
+      <div id="directions"></div>
+      <p id="cameraStatus" role="status"></p>
+    </div>
+    <details>
+      <summary>Positions, axes &amp; view limits</summary>
+      <table>
+        <thead>
+          <tr>
+            <th>Position</th>
+            <th>Coordinates (m)</th>
+            <th>From home</th>
+          </tr>
+        </thead>
+        <tbody id="positions"></tbody>
+      </table>
+      <p>
+        O is the origin, where every coordinate is zero. Positive components
+        mean east, north and up. Negative ones mean west, south and down. Up is
+        measured relative to launch height. This fictional space has no terrain
+        or obstacles.
+      </p>
+      <p>
+        The 2D experiment uses east and north only. It keeps your third entries
+        for later. Switch to 3D to include them in the calculations. The dashed
+        vertical guides drop points to the horizontal plane. Orthographic view
+        keeps parallel grid lines parallel. Perspective makes distant objects
+        look smaller. Neither view preserves every length. Read the table when
+        points overlap.
+      </p>
+    </details>
+    <section id="math">
+      <div class="eyebrow">01 / WORKED EXAMPLE</div>
+      <h2>Two moves, one displacement</h2>
+      <p>
+        Start at O. Follow the violet arrow to A. From there, follow the cyan
+        arrow to B. The amber arrow shows displacement, the single move from
+        start to finish. Match the same axes and add their signed numbers.
+        Adding a negative moves you back.
+      </p>
+      <pre id="sum"></pre>
+      <p>
+        To recover the second move, subtract A’s position from B’s, one
+        component at a time. Subtracting a negative undoes a backwards move.
+      </p>
+      <pre id="difference"></pre>
+      <h3>How long is the net arrow?</h3>
+      <p>
+        Magnitude means length. Recall the right triangle from
+        <a href="distance.html#math">Case 002</a>. Square each net component,
+        add the squares, then take the nonnegative square root √. In 3D, the
+        horizontal diagonal and the height make another right triangle. That is
+        why we add a third square.
+      </p>
+      <pre id="length"></pre>
+      <p>
+        Lengths are in metres. ≈ marks a rounded display. To test zero
+        displacement, choose Return home. The drone can travel a long way and
+        still finish where it started.
+      </p>
+      <h3>Why engineers care</h3>
+      <p>
+        A robot can use target minus current position as a movement command.
+        Subtracting in the wrong order sends it away from its goal. Try two
+        flights with identical east and north but different heights. The flat
+        map cannot tell them apart. A program comparing only those features
+        loses the same information. This is arithmetic on fictional data. No
+        model is trained.
+      </p>
+    </section>
+    <section id="python">
+      <div class="eyebrow">02 / PYTHON WORKSHOP</div>
+      <h2>Follow the calculation</h2>
+      <label
+        >Example
+        <select id="example">
+          <option>1 · Lists and tuples</option>
+          <option>2 · Add in a loop</option>
+          <option>3 · Subtract in a loop</option>
+          <option>4 · Magnitude</option>
+        </select></label
+      >
+      <p id="intro"></p>
+      <div class="split">
+        <div>
+          <pre id="code"></pre>
+          <div class="controls">
+            <button id="restart">Restart</button><button id="back">Back</button
+            ><button id="play">Play</button><button id="next">Next</button
+            ><select id="speed" aria-label="Playback speed">
+              <option value="2400">1×</option>
+              <option value="1200">2×</option>
+              <option value="400">6×</option>
+            </select>
+          </div>
+        </div>
+        <div aria-live="polite">
+          <strong id="step"></strong>
+          <p id="comment"></p>
+          <svg
+            id="mini"
+            viewBox="0 0 360 245"
+            role="img"
+            aria-label="Current vector components"
+          ></svg>
+          <pre id="memory"></pre>
+        </div>
+      </div>
+      <details>
+        <summary>Previous values &amp; execution history</summary>
+        <pre id="history"></pre>
+      </details>
+      <p>
+        This JavaScript illustration follows fixed examples with your
+        coordinates. Values are displayed to at most three decimal places.
+        Changing the moves restarts playback. See
+        <a href="vector_reference.json">recorded CPython results</a> for the
+        original flight.
+      </p>
+    </section>
+    <section id="practice">
+      <div class="eyebrow">03 / INDEPENDENT PRACTICE</div>
+      <h2>Your turn</h2>
+      <select id="task" aria-label="Choose task"></select>
+      <p id="prompt"></p>
+      <textarea
+        id="answer"
+        aria-label="Your answer"
+        maxlength="1500"
+        rows="4"
+        autocapitalize="off"
+        spellcheck="false"
+      ></textarea>
+      <p>
+        Local checks cover these specific numbers and Python instructions. Other
+        correct approaches may fall outside the checker. No submitted code runs
+        or leaves this device.
+      </p>
+      <div class="controls">
+        <button class="primary" id="check">Check answer</button
+        ><button id="hint">Hint</button
+        ><button id="solution">Show solution</button>
+      </div>
+      <p id="feedback" role="status"></p>
+      <pre id="help"></pre>
+    </section>
+    <section id="progress">
+      <h2>Case 003 logbook</h2>
+      <p id="status"></p>
+      <pre id="summary"></pre>
+      <details>
+        <summary>Before and after · vector history</summary>
+        <pre id="changes"></pre>
+      </details>
+      <details>
+        <summary>Practice attempts</summary>
+        <pre id="attempts"></pre>
+      </details>
+      <p>
+        Backups contain this case only, including typed answers. Import replaces
+        its current progress. <a href="./#progress">Case 001 progress</a> stays
+        separate.
+      </p>
+      <button id="save">Export JSON</button
+      ><label>Import JSON <input type="file" id="load" accept=".json" /></label>
+      <p role="status" id="message"></p>
+    </section>
+    <footer>THE AI VECTOR UNIVERSE · BUILD 08 · CATALOGUE 19</footer>
+  </main>
+  <script type="module" src="vector.js"></script>
+</html>

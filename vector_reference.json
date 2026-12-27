@@ -1,0 +1,2163 @@
+{
+  "two": [
+    {
+      "lines": [
+        "first = [3, 1]",
+        "second = (-1, 3)",
+        "east = first[0] + second[0]",
+        "print(east)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "first": [
+              3,
+              1
+            ]
+          },
+          "types": {
+            "first": "list"
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "first": [
+              3,
+              1
+            ],
+            "second": [
+              -1,
+              3
+            ]
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "first": [
+              3,
+              1
+            ],
+            "second": [
+              -1,
+              3
+            ],
+            "east": 2
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "east": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "first": [
+              3,
+              1
+            ],
+            "second": [
+              -1,
+              3
+            ],
+            "east": 2
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "east": "int"
+          }
+        }
+      ],
+      "output": "2"
+    },
+    {
+      "lines": [
+        "first = [3, 1]",
+        "second = (-1, 3)",
+        "move = []",
+        "for i in range(2):",
+        "    value = first[i] + second[i]",
+        "    move.append(value)",
+        "print(move)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "first": [
+              3,
+              1
+            ]
+          },
+          "types": {
+            "first": "list"
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "first": [
+              3,
+              1
+            ],
+            "second": [
+              -1,
+              3
+            ]
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "first": [
+              3,
+              1
+            ],
+            "second": [
+              -1,
+              3
+            ],
+            "move": []
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "first": [
+              3,
+              1
+            ],
+            "second": [
+              -1,
+              3
+            ],
+            "move": [],
+            "i": 0
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int"
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "first": [
+              3,
+              1
+            ],
+            "second": [
+              -1,
+              3
+            ],
+            "move": [],
+            "i": 0,
+            "value": 2
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "first": [
+              3,
+              1
+            ],
+            "second": [
+              -1,
+              3
+            ],
+            "move": [
+              2
+            ],
+            "i": 0,
+            "value": 2
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "first": [
+              3,
+              1
+            ],
+            "second": [
+              -1,
+              3
+            ],
+            "move": [
+              2
+            ],
+            "i": 1,
+            "value": 2
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "first": [
+              3,
+              1
+            ],
+            "second": [
+              -1,
+              3
+            ],
+            "move": [
+              2
+            ],
+            "i": 1,
+            "value": 4
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "first": [
+              3,
+              1
+            ],
+            "second": [
+              -1,
+              3
+            ],
+            "move": [
+              2,
+              4
+            ],
+            "i": 1,
+            "value": 4
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "first": [
+              3,
+              1
+            ],
+            "second": [
+              -1,
+              3
+            ],
+            "move": [
+              2,
+              4
+            ],
+            "i": 1,
+            "value": 4
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 6,
+          "values": {
+            "first": [
+              3,
+              1
+            ],
+            "second": [
+              -1,
+              3
+            ],
+            "move": [
+              2,
+              4
+            ],
+            "i": 1,
+            "value": 4
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        }
+      ],
+      "output": "[2, 4]"
+    },
+    {
+      "lines": [
+        "end = [2, 4]",
+        "turn = (3, 1)",
+        "move = []",
+        "for i in range(2):",
+        "    value = end[i] - turn[i]",
+        "    move.append(value)",
+        "print(move)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "end": [
+              2,
+              4
+            ]
+          },
+          "types": {
+            "end": "list"
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "end": [
+              2,
+              4
+            ],
+            "turn": [
+              3,
+              1
+            ]
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "end": [
+              2,
+              4
+            ],
+            "turn": [
+              3,
+              1
+            ],
+            "move": []
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "end": [
+              2,
+              4
+            ],
+            "turn": [
+              3,
+              1
+            ],
+            "move": [],
+            "i": 0
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int"
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "end": [
+              2,
+              4
+            ],
+            "turn": [
+              3,
+              1
+            ],
+            "move": [],
+            "i": 0,
+            "value": -1
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "end": [
+              2,
+              4
+            ],
+            "turn": [
+              3,
+              1
+            ],
+            "move": [
+              -1
+            ],
+            "i": 0,
+            "value": -1
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "end": [
+              2,
+              4
+            ],
+            "turn": [
+              3,
+              1
+            ],
+            "move": [
+              -1
+            ],
+            "i": 1,
+            "value": -1
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "end": [
+              2,
+              4
+            ],
+            "turn": [
+              3,
+              1
+            ],
+            "move": [
+              -1
+            ],
+            "i": 1,
+            "value": 3
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "end": [
+              2,
+              4
+            ],
+            "turn": [
+              3,
+              1
+            ],
+            "move": [
+              -1,
+              3
+            ],
+            "i": 1,
+            "value": 3
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "end": [
+              2,
+              4
+            ],
+            "turn": [
+              3,
+              1
+            ],
+            "move": [
+              -1,
+              3
+            ],
+            "i": 1,
+            "value": 3
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 6,
+          "values": {
+            "end": [
+              2,
+              4
+            ],
+            "turn": [
+              3,
+              1
+            ],
+            "move": [
+              -1,
+              3
+            ],
+            "i": 1,
+            "value": 3
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        }
+      ],
+      "output": "[-1, 3]"
+    },
+    {
+      "lines": [
+        "move = [2, 4]",
+        "total = 0",
+        "for part in move:",
+        "    total = total + part ** 2",
+        "size = total ** 0.5",
+        "print(size)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "move": [
+              2,
+              4
+            ]
+          },
+          "types": {
+            "move": "list"
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "move": [
+              2,
+              4
+            ],
+            "total": 0
+          },
+          "types": {
+            "move": "list",
+            "total": "int"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "move": [
+              2,
+              4
+            ],
+            "total": 0,
+            "part": 2
+          },
+          "types": {
+            "move": "list",
+            "total": "int",
+            "part": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "move": [
+              2,
+              4
+            ],
+            "total": 4,
+            "part": 2
+          },
+          "types": {
+            "move": "list",
+            "total": "int",
+            "part": "int"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "move": [
+              2,
+              4
+            ],
+            "total": 4,
+            "part": 4
+          },
+          "types": {
+            "move": "list",
+            "total": "int",
+            "part": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "move": [
+              2,
+              4
+            ],
+            "total": 20,
+            "part": 4
+          },
+          "types": {
+            "move": "list",
+            "total": "int",
+            "part": "int"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "move": [
+              2,
+              4
+            ],
+            "total": 20,
+            "part": 4
+          },
+          "types": {
+            "move": "list",
+            "total": "int",
+            "part": "int"
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "move": [
+              2,
+              4
+            ],
+            "total": 20,
+            "part": 4,
+            "size": 4.47213595499958
+          },
+          "types": {
+            "move": "list",
+            "total": "int",
+            "part": "int",
+            "size": "float"
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "move": [
+              2,
+              4
+            ],
+            "total": 20,
+            "part": 4,
+            "size": 4.47213595499958
+          },
+          "types": {
+            "move": "list",
+            "total": "int",
+            "part": "int",
+            "size": "float"
+          }
+        }
+      ],
+      "output": "4.47213595499958"
+    }
+  ],
+  "three": [
+    {
+      "lines": [
+        "first = [3, 1, 2]",
+        "second = (-1, 3, 1)",
+        "east = first[0] + second[0]",
+        "print(east)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ]
+          },
+          "types": {
+            "first": "list"
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ],
+            "second": [
+              -1,
+              3,
+              1
+            ]
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ],
+            "second": [
+              -1,
+              3,
+              1
+            ],
+            "east": 2
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "east": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ],
+            "second": [
+              -1,
+              3,
+              1
+            ],
+            "east": 2
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "east": "int"
+          }
+        }
+      ],
+      "output": "2"
+    },
+    {
+      "lines": [
+        "first = [3, 1, 2]",
+        "second = (-1, 3, 1)",
+        "move = []",
+        "for i in range(3):",
+        "    value = first[i] + second[i]",
+        "    move.append(value)",
+        "print(move)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ]
+          },
+          "types": {
+            "first": "list"
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ],
+            "second": [
+              -1,
+              3,
+              1
+            ]
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ],
+            "second": [
+              -1,
+              3,
+              1
+            ],
+            "move": []
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ],
+            "second": [
+              -1,
+              3,
+              1
+            ],
+            "move": [],
+            "i": 0
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int"
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ],
+            "second": [
+              -1,
+              3,
+              1
+            ],
+            "move": [],
+            "i": 0,
+            "value": 2
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ],
+            "second": [
+              -1,
+              3,
+              1
+            ],
+            "move": [
+              2
+            ],
+            "i": 0,
+            "value": 2
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ],
+            "second": [
+              -1,
+              3,
+              1
+            ],
+            "move": [
+              2
+            ],
+            "i": 1,
+            "value": 2
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ],
+            "second": [
+              -1,
+              3,
+              1
+            ],
+            "move": [
+              2
+            ],
+            "i": 1,
+            "value": 4
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ],
+            "second": [
+              -1,
+              3,
+              1
+            ],
+            "move": [
+              2,
+              4
+            ],
+            "i": 1,
+            "value": 4
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ],
+            "second": [
+              -1,
+              3,
+              1
+            ],
+            "move": [
+              2,
+              4
+            ],
+            "i": 2,
+            "value": 4
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ],
+            "second": [
+              -1,
+              3,
+              1
+            ],
+            "move": [
+              2,
+              4
+            ],
+            "i": 2,
+            "value": 3
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ],
+            "second": [
+              -1,
+              3,
+              1
+            ],
+            "move": [
+              2,
+              4,
+              3
+            ],
+            "i": 2,
+            "value": 3
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ],
+            "second": [
+              -1,
+              3,
+              1
+            ],
+            "move": [
+              2,
+              4,
+              3
+            ],
+            "i": 2,
+            "value": 3
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 6,
+          "values": {
+            "first": [
+              3,
+              1,
+              2
+            ],
+            "second": [
+              -1,
+              3,
+              1
+            ],
+            "move": [
+              2,
+              4,
+              3
+            ],
+            "i": 2,
+            "value": 3
+          },
+          "types": {
+            "first": "list",
+            "second": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        }
+      ],
+      "output": "[2, 4, 3]"
+    },
+    {
+      "lines": [
+        "end = [2, 4, 3]",
+        "turn = (3, 1, 2)",
+        "move = []",
+        "for i in range(3):",
+        "    value = end[i] - turn[i]",
+        "    move.append(value)",
+        "print(move)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "end": [
+              2,
+              4,
+              3
+            ]
+          },
+          "types": {
+            "end": "list"
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "end": [
+              2,
+              4,
+              3
+            ],
+            "turn": [
+              3,
+              1,
+              2
+            ]
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "end": [
+              2,
+              4,
+              3
+            ],
+            "turn": [
+              3,
+              1,
+              2
+            ],
+            "move": []
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "end": [
+              2,
+              4,
+              3
+            ],
+            "turn": [
+              3,
+              1,
+              2
+            ],
+            "move": [],
+            "i": 0
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int"
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "end": [
+              2,
+              4,
+              3
+            ],
+            "turn": [
+              3,
+              1,
+              2
+            ],
+            "move": [],
+            "i": 0,
+            "value": -1
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "end": [
+              2,
+              4,
+              3
+            ],
+            "turn": [
+              3,
+              1,
+              2
+            ],
+            "move": [
+              -1
+            ],
+            "i": 0,
+            "value": -1
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "end": [
+              2,
+              4,
+              3
+            ],
+            "turn": [
+              3,
+              1,
+              2
+            ],
+            "move": [
+              -1
+            ],
+            "i": 1,
+            "value": -1
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "end": [
+              2,
+              4,
+              3
+            ],
+            "turn": [
+              3,
+              1,
+              2
+            ],
+            "move": [
+              -1
+            ],
+            "i": 1,
+            "value": 3
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "end": [
+              2,
+              4,
+              3
+            ],
+            "turn": [
+              3,
+              1,
+              2
+            ],
+            "move": [
+              -1,
+              3
+            ],
+            "i": 1,
+            "value": 3
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "end": [
+              2,
+              4,
+              3
+            ],
+            "turn": [
+              3,
+              1,
+              2
+            ],
+            "move": [
+              -1,
+              3
+            ],
+            "i": 2,
+            "value": 3
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "end": [
+              2,
+              4,
+              3
+            ],
+            "turn": [
+              3,
+              1,
+              2
+            ],
+            "move": [
+              -1,
+              3
+            ],
+            "i": 2,
+            "value": 1
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "end": [
+              2,
+              4,
+              3
+            ],
+            "turn": [
+              3,
+              1,
+              2
+            ],
+            "move": [
+              -1,
+              3,
+              1
+            ],
+            "i": 2,
+            "value": 1
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "end": [
+              2,
+              4,
+              3
+            ],
+            "turn": [
+              3,
+              1,
+              2
+            ],
+            "move": [
+              -1,
+              3,
+              1
+            ],
+            "i": 2,
+            "value": 1
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 6,
+          "values": {
+            "end": [
+              2,
+              4,
+              3
+            ],
+            "turn": [
+              3,
+              1,
+              2
+            ],
+            "move": [
+              -1,
+              3,
+              1
+            ],
+            "i": 2,
+            "value": 1
+          },
+          "types": {
+            "end": "list",
+            "turn": "tuple",
+            "move": "list",
+            "i": "int",
+            "value": "int"
+          }
+        }
+      ],
+      "output": "[-1, 3, 1]"
+    },
+    {
+      "lines": [
+        "move = [2, 4, 3]",
+        "total = 0",
+        "for part in move:",
+        "    total = total + part ** 2",
+        "size = total ** 0.5",
+        "print(size)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "move": [
+              2,
+              4,
+              3
+            ]
+          },
+          "types": {
+            "move": "list"
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "move": [
+              2,
+              4,
+              3
+            ],
+            "total": 0
+          },
+          "types": {
+            "move": "list",
+            "total": "int"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "move": [
+              2,
+              4,
+              3
+            ],
+            "total": 0,
+            "part": 2
+          },
+          "types": {
+            "move": "list",
+            "total": "int",
+            "part": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "move": [
+              2,
+              4,
+              3
+            ],
+            "total": 4,
+            "part": 2
+          },
+          "types": {
+            "move": "list",
+            "total": "int",
+            "part": "int"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "move": [
+              2,
+              4,
+              3
+            ],
+            "total": 4,
+            "part": 4
+          },
+          "types": {
+            "move": "list",
+            "total": "int",
+            "part": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "move": [
+              2,
+              4,
+              3
+            ],
+            "total": 20,
+            "part": 4
+          },
+          "types": {
+            "move": "list",
+            "total": "int",
+            "part": "int"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "move": [
+              2,
+              4,
+              3
+            ],
+            "total": 20,
+            "part": 3
+          },
+          "types": {
+            "move": "list",
+            "total": "int",
+            "part": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "move": [
+              2,
+              4,
+              3
+            ],
+            "total": 29,
+            "part": 3
+          },
+          "types": {
+            "move": "list",
+            "total": "int",
+            "part": "int"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "move": [
+              2,
+              4,
+              3
+            ],
+            "total": 29,
+            "part": 3
+          },
+          "types": {
+            "move": "list",
+            "total": "int",
+            "part": "int"
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "move": [
+              2,
+              4,
+              3
+            ],
+            "total": 29,
+            "part": 3,
+            "size": 5.385164807134504
+          },
+          "types": {
+            "move": "list",
+            "total": "int",
+            "part": "int",
+            "size": "float"
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "move": [
+              2,
+              4,
+              3
+            ],
+            "total": 29,
+            "part": 3,
+            "size": 5.385164807134504
+          },
+          "types": {
+            "move": "list",
+            "total": "int",
+            "part": "int",
+            "size": "float"
+          }
+        }
+      ],
+      "output": "5.385164807134504"
+    }
+  ],
+  "practice": [
+    {
+      "lines": [
+        "move = [2, 1, 4]",
+        "for i in range(3):",
+        "    print(move[i])"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "move": [
+              2,
+              1,
+              4
+            ]
+          },
+          "types": {
+            "move": "list"
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "move": [
+              2,
+              1,
+              4
+            ],
+            "i": 0
+          },
+          "types": {
+            "move": "list",
+            "i": "int"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "move": [
+              2,
+              1,
+              4
+            ],
+            "i": 0
+          },
+          "types": {
+            "move": "list",
+            "i": "int"
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "move": [
+              2,
+              1,
+              4
+            ],
+            "i": 1
+          },
+          "types": {
+            "move": "list",
+            "i": "int"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "move": [
+              2,
+              1,
+              4
+            ],
+            "i": 1
+          },
+          "types": {
+            "move": "list",
+            "i": "int"
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "move": [
+              2,
+              1,
+              4
+            ],
+            "i": 2
+          },
+          "types": {
+            "move": "list",
+            "i": "int"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "move": [
+              2,
+              1,
+              4
+            ],
+            "i": 2
+          },
+          "types": {
+            "move": "list",
+            "i": "int"
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "move": [
+              2,
+              1,
+              4
+            ],
+            "i": 2
+          },
+          "types": {
+            "move": "list",
+            "i": "int"
+          }
+        }
+      ],
+      "output": "2\n1\n4"
+    },
+    {
+      "lines": [
+        "a = [1, 2]",
+        "b = (3, -1)",
+        "net = []",
+        "for i in range(2):",
+        "    value = a[i] + b[i]",
+        "    net.append(value)",
+        "print(net)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "a": [
+              1,
+              2
+            ]
+          },
+          "types": {
+            "a": "list"
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              3,
+              -1
+            ]
+          },
+          "types": {
+            "a": "list",
+            "b": "tuple"
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              3,
+              -1
+            ],
+            "net": []
+          },
+          "types": {
+            "a": "list",
+            "b": "tuple",
+            "net": "list"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              3,
+              -1
+            ],
+            "net": [],
+            "i": 0
+          },
+          "types": {
+            "a": "list",
+            "b": "tuple",
+            "net": "list",
+            "i": "int"
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              3,
+              -1
+            ],
+            "net": [],
+            "i": 0,
+            "value": 4
+          },
+          "types": {
+            "a": "list",
+            "b": "tuple",
+            "net": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              3,
+              -1
+            ],
+            "net": [
+              4
+            ],
+            "i": 0,
+            "value": 4
+          },
+          "types": {
+            "a": "list",
+            "b": "tuple",
+            "net": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              3,
+              -1
+            ],
+            "net": [
+              4
+            ],
+            "i": 1,
+            "value": 4
+          },
+          "types": {
+            "a": "list",
+            "b": "tuple",
+            "net": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              3,
+              -1
+            ],
+            "net": [
+              4
+            ],
+            "i": 1,
+            "value": 1
+          },
+          "types": {
+            "a": "list",
+            "b": "tuple",
+            "net": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              3,
+              -1
+            ],
+            "net": [
+              4,
+              1
+            ],
+            "i": 1,
+            "value": 1
+          },
+          "types": {
+            "a": "list",
+            "b": "tuple",
+            "net": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              3,
+              -1
+            ],
+            "net": [
+              4,
+              1
+            ],
+            "i": 1,
+            "value": 1
+          },
+          "types": {
+            "a": "list",
+            "b": "tuple",
+            "net": "list",
+            "i": "int",
+            "value": "int"
+          }
+        },
+        {
+          "line": 6,
+          "values": {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              3,
+              -1
+            ],
+            "net": [
+              4,
+              1
+            ],
+            "i": 1,
+            "value": 1
+          },
+          "types": {
+            "a": "list",
+            "b": "tuple",
+            "net": "list",
+            "i": "int",
+            "value": "int"
+          }
+        }
+      ],
+      "output": "[4, 1]"
+    }
+  ]
+}

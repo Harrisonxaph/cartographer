@@ -20,3 +20,7 @@ The index prediction gives limited mathematical evidence. A successful repair al
 ## Case 002
 
 The logbook separates guided playback, sign prediction, direct calculation, debugging, writing a grid function, transfer to football and selecting a metric for robot aisles. The last two supply data interpretation and engineering evidence. The calculation supplies mathematical evidence. The function task supplies programming evidence. Assistance reflects explicit hints and solutions. Feedback and retries are available, so an unaided flag alone cannot certify independence. Preserve original submissions for review.
+
+## Case 003
+
+Collect separate evidence for predicting a signed tuple entry, calculating magnitude, diagnosing a skipped axis, implementing a list-building loop and transferring target subtraction to robot motion. Count guided playback independently from attempts. The small token checker verifies the requested form only. A correct command by itself does not establish that the learner can explain reference frames or independently write robot software.

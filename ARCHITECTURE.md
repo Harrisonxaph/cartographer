@@ -14,4 +14,12 @@ Future boundaries include an isolated trace provider, pure transformation stages
 
 distance.html uses the shared styles and service worker. routes.js owns the finite coordinate domain, pure measurement and trace functions and exercise grammar. distance.js maps inputs to a new four-number array, recomputes lengths, resets the conceptual trace on coordinate changes and renders SVG and a numeric table. It retains full precision until formatting. The immutable initial coordinates remain separate. Emphasis changes leave the two computed lengths intact.
 
-The cartographer-distance-v1 localStorage entry and export store ordered endpoints, emphasis, example and task indices, guided results, drafts, assistance, attempts and edit history. A separate schema prevents changing or overwriting Case 001 progress. The two small teaching pages share no learner state. Evaluate a common playback controller before another case needs these controls. The service worker precaches both entry points with version 002-v1.
+The cartographer-distance-v1 localStorage entry and export store ordered endpoints, emphasis, example and task indices, guided results, drafts, assistance, attempts and edit history. A separate schema prevents changing or overwriting Case 001 progress. The two small teaching pages share no learner state. Cases 002 and 003 share a playback controller. The shared service worker now precaches all three entry points with version 003-v1.
+
+## Vector page
+
+vector.js owns editing, selection and the cartographer-vector-v1 backup. It passes immutable experiment snapshots into vectors.js for validated component arithmetic and trace construction. Each history entry holds the operation and before and after moves with their dimension count. Camera state is ephemeral. Toggling dimensions retains hidden heights. Reset moves restores the flight data, while reset camera restores view parameters alone.
+
+workshop.js supplies both later cases with step history, playback, hint gates, attempts and completion evidence. Each page supplies its own trace, practice checker, state, save routine and frame drawing. Callbacks retain the same state object across imports. Case 001 keeps its own earlier trace format.
+
+camera.js projects world coordinates into one SVG and overlays three accessible buttons. Pointer updates are batched with requestAnimationFrame. Resize and page restoration rebuild the view from coordinates. No continuous animation, external textures, worker or GPU resource lifecycle is needed for this three-point experiment.

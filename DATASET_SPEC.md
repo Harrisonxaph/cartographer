@@ -17,3 +17,9 @@ Future datasets must declare schema, units, source licence, transformations and 
 ## Lunar survey v1
 
 The hypothetical flat survey uses [rover east, rover north, base east, base north] in metres, originally [2, 3, 5, 7]. East ranges from 0 to 10 and north from 0 to 7, inclusive integers. Reject other dimensions and invalid values. Coincident endpoints are meaningful. Distance zero preserves both labels. No randomness, projection, obstacle, terrain or learned feature is involved. Record before and after arrays on each changed position.
+
+## Survey drone v1
+
+The two fictional moves are [3, 1, 2] and [−1, 3, 1] metres in east, north, up order. Each input must be an integer from −4 through 4. Both arrays retain three entries in storage. Computation selects the first two or all three consistently. Reject missing, nonfinite and unequal-length operands. The derived finish can exceed the editable bounds. Home, turn and finish keep distinct identities at coincident positions. There is no random sampling or learned representation.
+
+Return home replaces the active components of the second move with the negatives of the first. In 2D this cancels horizontal motion only. A retained vertical component can reappear when switching to 3D.

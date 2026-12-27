@@ -14,10 +14,16 @@ From this directory run `python -m http.server 8000 --bind 127.0.0.1` and visit 
 
 Wait for the first successful service worker installation before disconnecting. Use the same origin and path. Private mode, storage limits and eviction can remove progress or the offline cache. Export JSON before clearing site data. Exports contain typed answers. Import replaces local work. No sync or telemetry.
 
-See [the roadmap](ROADMAP.md), [testing guide](TESTING.md) and [current status](PROGRESS.md). M0 through M2 are included.
+See [the roadmap](ROADMAP.md), [testing guide](TESTING.md) and [current status](PROGRESS.md). M0 through M3 are included.
 
 ## [Case 002 · Distance Laboratory](distance.html)
 
 Allow 10–20 minutes. Start with the fictional rover at [2, 3] and base at [5, 7]. Follow the grid and the direct line. Swap the endpoints, predict the signed moves and put both points on one axis. Work through the arithmetic before tracing the function and math.dist. Try writing your own grid function, then apply distance to football and robotics.
 
 Case 002 keeps its own logbook and JSON backup. Export each case separately. After updating from Case 001, connect once and close all old tabs so the new service worker can take over. Reopen before going offline.
+
+## [Case 003 · Vector Workshop](vector.html)
+
+Fly two moves from home. Spend 10–20 minutes tracing how a list and a tuple become a new list, one component at a time. Recover the second move with subtraction and compare the net arrow with the length of the route. Choose **Return home** to see how movement can sum to zero.
+
+Add height, then select the home, turn and finish markers. Drag to orbit and use two fingers for pan and zoom. With the map focused, use arrows to orbit, Shift and arrows to pan, plus and minus to zoom and Home to reset. The position table and 2D experiment work without camera gestures. Try the five tasks before exporting the separate Case 003 logbook. The 3D view uses browser geometry and SVG. No model or graphics library download is required.
