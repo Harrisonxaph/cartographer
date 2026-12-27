@@ -9,3 +9,7 @@ For later cases introduce signed differences, absolute values, powers, roots, ma
 ## Case 002
 
 Subtract start from finish on each axis. A signed move can be negative, a length cannot. For signed moves 3 and 4, absolute values sum to 7 m along perpendicular roads. The sum of squares is 25 square metres. Its nonnegative root gives 5 m across flat open ground. Reversing endpoints negates both changes and preserves both distances. Agreement occurs exactly when at least one move is zero. A smaller length means closer under the chosen rule. It establishes neither identity nor safety.
+
+## Case 003
+
+Distinguish a position measured from the origin from a displacement between positions. A component is a signed distance along one named axis. Add moves head to tail. Subtract the turn position from the finish to recover the second move. With the example inputs, [3, 1] + [−1, 3] gives [2, 4], length √20 m. Including the third component gives [2, 4, 3], length √29 m. Compute path length as the sum of individual magnitudes. Use equal units and explain why cancellation can give zero net length after a nonzero trip. Camera rotation and projection never change the measured components.

@@ -13,3 +13,10 @@ Future cases should rotate among football statistics, robot sensors, physics, ga
 2. Spend four minutes working from absolute moves to squared lengths and the positive root. Check a collapsed triangle.
 3. Spend five minutes stepping through plain arithmetic, built-ins, local function scope and the library version. Locate the return to the caller.
 4. Predict, calculate, repair cancellation and implement a function without help. Transfer the metric choice to a new context. Explain why a ranking can change even with the same coordinates.
+
+## Case 003 · Vector Workshop
+
+1. Trace the fictional drone’s two horizontal moves. Predict the final east component, then inspect O, A and B. Change one number and observe which positions change.
+2. Contrast a list and a tuple. Predict the next index before each loop pass. Inspect the partial output list. Recover the second leg by subtraction.
+3. Return home and distinguish displacement from travel. Add height. Compare what the flat experiment omits against what an angled camera hides.
+4. Calculate a magnitude, fix the loop stop, write a fresh addition loop and transfer subtraction to a robot arm. Keep a separate log of assisted attempts.

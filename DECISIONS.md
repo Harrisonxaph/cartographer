@@ -8,3 +8,7 @@
 
 - Use fictional metre coordinates in M2. One square must mean the same length along both axes. Mixing kilograms and centimetres would make physical route lengths misleading.
 - Keep the two case backups independent so existing exports remain valid. Display both metrics simultaneously, even when one is emphasised. The route calculation is deterministic and exploratory.
+
+- Use analytic 3D projection and SVG for the three-position flight. No WebGL context exists to lose. Exercise page restoration, redraw, projection and selection instead. Do not equate this with qualification of a future GPU renderer.
+- Extract shared playback and exercise bookkeeping from Case 002. Keep the two case-specific backup formats and data validation separate.
+- Keep the 2D experiment numerical. Omitting up changes the calculation. Switching a camera from orthographic to perspective changes only the drawing.

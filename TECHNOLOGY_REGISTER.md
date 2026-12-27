@@ -17,3 +17,9 @@ Consider NumPy for M4, Pandas for table selection, SciPy for reference distances
 ## M2 library comparison
 
 The Python standard library math.dist takes two equally long real coordinate sequences and returns their Euclidean separation as a float. Engineers use it for compact, tested straight-line comparisons. The arithmetic version exposes the signed differences, squares, sum and square root. Neither validates real-world units or path feasibility. Python abs maps each signed displacement to its length for the grid sum. CPython executes trusted examples during reference generation. Browser calculations use Math.sqrt and Math.abs over bounded integers. No package download is required.
+
+## M3 geometry and execution
+
+Python lists and tuples hold ordered values. range supplies indexes, list.append grows the result, and a running sum of squares gives the magnitude. JavaScript computes the matching sums and differences and uses Math.hypot for length. Ordinary Python makes each loop iteration visible. CPython sys.settrace provides trusted frame events for development verification only.
+
+SVG draws a grid and three displacements projected with sine, cosine and perspective division in camera.js. Native buttons share those projected positions. This permits small accessible interactive examples on mobile without a WebGL dependency. Per-frame SVG updates are unsuitable for thousands of points. Reconsider Three.js and batched rendering when the dataset justifies it.

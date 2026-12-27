@@ -1,3 +1,4 @@
+from vector_browser import verify_vectors, verify_pinch
 from distance_browser import verify_distance
 from playwright.sync_api import sync_playwright
 import json
@@ -118,6 +119,12 @@ def verify(engine):
     touch.goto(page.url.split("#")[0]+"distance.html")
     touch.tap("#grid")
     assert touch.locator("#grid").get_attribute("aria-pressed")=="true"
+    touch.goto(page.url.split("#")[0]+"vector.html")
+    touch.tap("#space")
+    touch.tap("#turn")
+    assert "[3, 1, 2]" in touch.locator("#position").inner_text()
+    if engine.name=="chromium":
+        verify_pinch(touch)
     touch.close()
     server.shutdown()
     server.server_close()
@@ -127,6 +134,7 @@ def verify(engine):
     click('#one')
     assert loc('#representation').inner_text()=='weight = 30'
     verify_distance(page,engine.name)
+    verify_vectors(page,engine.name)
     assert not errors,errors
     print(engine.name,'interaction and offline OK')
     browser.close()
