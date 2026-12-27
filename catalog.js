@@ -7,5 +7,6 @@ export const catalog = [
   "Scaling",
   "Nearest Neighbours",
   "Cluster Observatory",
-  "Density Explorer"
+  "Density Explorer",
+  "Dimension Explorer"
 ];
