@@ -1,6 +1,6 @@
 # Build 08 · Catalogue 19
 
-M0 and M1 merged in PR 1. M2 merged in PR 2. M3 merged in PR 3. M4 merged in PR 4. M5 Scaling Laboratory is the current change. M6–M15 remain planned. No deployment or model download.
+M0–M5 merged. See the field lab entries below for subsequent work. No public deployment. The optional language recording used temporary developer model files.
 
 ## Case 005 review
 
@@ -93,5 +93,11 @@ Checked reference examples, Node assertions and offline Chromium and WebKit emul
 ## M13 · Semantic Search
 
 Compare exact cosine ranking and a 12-bucket index with five labelled intents. Practice Python sorting and slicing. Compare recall and live timing. Single-run browser timings are noisy and queries are recorded.
+
+Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.
+
+## M14 · Personal Data Universe
+
+Import bounded CSV, JSON and text in page memory. Compare Python feature selection, scaling, PCA, clustering and ranking. Offline tests checked replacement errors, clearing, no requests and no marker in local storage. Exports include source data.
 
 Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.

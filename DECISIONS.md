@@ -36,3 +36,5 @@
 - M12 · Explore 202 recorded potion-base-2M texts in 3D. Step through pooling and unit length, compare full cosine rankings with PCA, inspect clusters and tokens. Static averaging loses order. All coordinates checked against recorded basis.
 
 - M13 · Compare exact cosine ranking and a 12-bucket index with five labelled intents. Practice Python sorting and slicing. Compare recall and live timing. Single-run browser timings are noisy and queries are recorded.
+
+- M14 · Import bounded CSV, JSON and text in page memory. Compare Python feature selection, scaling, PCA, clustering and ranking. Offline tests checked replacement errors, clearing, no requests and no marker in local storage. Exports include source data.

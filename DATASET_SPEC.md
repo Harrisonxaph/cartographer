@@ -35,3 +35,9 @@ Same way sets B to twice A when it fits, otherwise to A. Right angle rotates A b
 The robot Q stays at [0, 0]. Dock A starts at [1, 0] and B at [0, 2]. The first feature is east and the second north, both in metres. Only the two dock pairs are editable. Each entry must be an integer from 0 to 6 inclusive. The optional fixed observation O at [20, 0] is a distant reference used in fitting only. It never competes as a dock. Repeated positions are distinct rows with their own weight in statistics.
 
 Convert every east value, including any reference, by the same factor of 100 for the mixed panel. North stays in metres. Fit each column on Q, A, B and O when present. Method IDs 0, 1 and 2 mean raw, min-max and population standardisation. The east weight is 0 through 6 in half-unit steps. North weight stays 1. This is deterministic exploration. No split, model or random seed is used.
+
+## Local imports
+
+Use UTF-8 CSV with a header and double-quote escaping, a JSON array of flat objects with matching unique keys, or text with one nonempty observation per line. JSON follows standard browser parsing including last-key-wins behaviour. Optional string label first, then 2–12 numeric features. Rows keep their source order. Duplicate observations remain separate. Use 3–300 rows, at most 65,536 bytes, 300 characters per label and nonzero magnitudes from 1e-6 to 1e6. Use decimal notation within browser precision. At the cap a dense radius scan can hold 90,000 indices. This is a conservative input bound, not a browser heap guarantee.
+
+All calculations run locally in the page. File replacement clears the preceding experiment history. Cancel or remove invalidates pending reads and returns to the sample. Closed tables are emptied. Reloading discards imported rows. Progress retains settings and typed practice. Never enter private data in practice answers. Experiment JSON contains raw text and transformed values. Remove downloaded copies separately.

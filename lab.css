@@ -157,3 +157,35 @@ table {
     font-size: 14px;
   }
 }
+#extra input[type="file"] {
+  max-width: 100%;
+}
+#fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  min-width: 0;
+}
+#fields label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  overflow-wrap: anywhere;
+}
+#fields input {
+  width: 24px;
+  height: 24px;
+}
+#extra,
+#extension,
+figcaption,
+#info,
+#calculation,
+#result,
+#table td {
+  overflow-wrap: anywhere;
+}
+#select {
+  max-width: 100%;
+}

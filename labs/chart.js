@@ -90,7 +90,7 @@ export function displayPlots(parent, plots, selected, onPick, camera) {
         for (let j = 0; j < 2; j++) {
           const [a, b] = extent[j],
             step = plot.tick || 10 ** Math.floor(Math.log10((b - a || 1) / 2));
-          if ((b - a) / step > 30) continue;
+          if (Math.abs(a / step)>1e14 || (b - a) / step > 30) continue;
           for (let t = Math.ceil(a / step); t <= Math.floor(b / step); t++) {
             const v = t * step;
             const [x, y] = pos([v, v]);
