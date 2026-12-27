@@ -14,12 +14,18 @@ Future boundaries include an isolated trace provider, pure transformation stages
 
 distance.html uses the shared styles and service worker. routes.js owns the finite coordinate domain, pure measurement and trace functions and exercise grammar. distance.js maps inputs to a new four-number array, recomputes lengths, resets the conceptual trace on coordinate changes and renders SVG and a numeric table. It retains full precision until formatting. The immutable initial coordinates remain separate. Emphasis changes leave the two computed lengths intact.
 
-The cartographer-distance-v1 localStorage entry and export store ordered endpoints, emphasis, example and task indices, guided results, drafts, assistance, attempts and edit history. A separate schema prevents changing or overwriting Case 001 progress. The two small teaching pages share no learner state. Cases 002 and 003 share a playback controller. The shared service worker now precaches all three entry points with version 003-v1.
+The cartographer-distance-v1 localStorage entry and export store ordered endpoints, emphasis, example and task indices, guided results, drafts, assistance, attempts and edit history. A separate schema prevents changing or overwriting Case 001 progress. The two small teaching pages share no learner state. Cases 002 through 004 share a playback controller. The shared service worker now precaches all four entry points with version 004-v1.
 
 ## Vector page
 
 vector.js owns editing, selection and the cartographer-vector-v1 backup. It passes immutable experiment snapshots into vectors.js for validated component arithmetic and trace construction. Each history entry holds the operation and before and after moves with their dimension count. Camera state is ephemeral. Toggling dimensions retains hidden heights. Reset moves restores the flight data, while reset camera restores view parameters alone.
 
-workshop.js supplies both later cases with step history, playback, hint gates, attempts and completion evidence. Each page supplies its own trace, practice checker, state, save routine and frame drawing. Callbacks retain the same state object across imports. Case 001 keeps its own earlier trace format.
+workshop.js supplies Cases 002–004 with step history, playback, hint gates, attempts and completion evidence. Each page supplies its own trace, practice checker, state, save routine and frame drawing. Callbacks retain the same state object across imports. Case 001 keeps its own earlier trace format.
 
 camera.js projects world coordinates into one SVG and overlays three accessible buttons. Pointer updates are batched with requestAnimationFrame. Resize and page restoration rebuild the view from coordinates. No continuous animation, external textures, worker or GPU resource lifecycle is needed for this three-point experiment.
+
+## Similarity page
+
+cosine.js validates the experimental pair, calculates the comparison and supplies fixed trace frames and task checks. similarity.js binds numeric edits, presets and marker input to a fresh pair. It records both arrays before and after each change. View switching does not affect the measurements or restart a trace. The app redraws a small SVG on edits and resize, with native controls at the same projected coordinates. No animation loop runs when idle.
+
+case-store.js provides shared persistence and import validation for Cases 003 and 004. Each supplies its own schema check and restore callback. Existing vector backups retain their key and shape. cartographer-similarity-v1 stores the experiment, view, history, guided examples, task, help, answers and attempts. JSON restores validate both current and historical coordinates before replacing the case. Logs remain local. The numerical reference generator uses NumPy in development. Its small recording is cached. The exhaustive test data is generated in memory and never shipped.

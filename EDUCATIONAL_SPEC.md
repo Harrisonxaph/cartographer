@@ -20,3 +20,10 @@ Future cases should rotate among football statistics, robot sensors, physics, ga
 2. Contrast a list and a tuple. Predict the next index before each loop pass. Inspect the partial output list. Recover the second leg by subtraction.
 3. Return home and distinguish displacement from travel. Add height. Compare what the flat experiment omits against what an angled camera hides.
 4. Calculate a magnitude, fix the loop stop, write a fresh addition loop and transfer subtraction to a robot arm. Keep a separate log of assisted attempts.
+
+## Case 004 · Similarity Engine
+
+1. Spend three minutes comparing two passes. Predict which numbers change when only length changes. Identify what the coach wants to compare.
+2. Spend five minutes finding the two component products and their sum. Calculate lengths and normalise each direction. Relate the smaller angle to its cosine. Try a pass with no displacement.
+3. Spend five minutes stepping through plain Python then NumPy. Find the first instruction that differs when the first pass has no direction.
+4. Calculate, explain a missing direction, repair a multiplication, implement a dot product and transfer the rule to a spacecraft. Discuss why a high cosine does not measure success.

@@ -1,6 +1,6 @@
 # Acceptance gates
 
-M0 through M3 are implemented. Each later gate inherits the teaching, scientific and accessibility standards. Require a reproducible fixture, explicit execution mode, reversible experiment, Python comparison, independent task and mobile and offline checks before closing a case.
+M0 through M4 are implemented. Each later gate inherits the teaching, scientific and accessibility standards. Require a reproducible fixture, explicit execution mode, reversible experiment, Python comparison, independent task and mobile and offline checks before closing a case.
 
 ## M0 · Foundation
 

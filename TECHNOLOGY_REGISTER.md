@@ -12,7 +12,7 @@
 
 Evaluate typed modules and React as tool state grows. Vite would add a build step. Node assertions and a standalone Python runner currently avoid Vitest and Pytest dependencies. IndexedDB and workers suit larger asynchronous jobs. Three.js and WebGL suit batched depth rendering after M2. Avoid the GPU cost for five points.
 
-Consider NumPy for M4, Pandas for table selection, SciPy for reference distances and scikit-learn for scaling, neighbours, clustering and PCA. Consider Matplotlib or Plotly only for a concrete Python chart comparison. UMAP, Sentence Transformers, PyTorch and FAISS remain gated by the roadmap. Before adopting any tool, document purpose, function, input, output, mathematics, ordinary Python equivalent, limitations, cost and engineering use. No models are bundled.
+Consider Pandas for table selection, SciPy for reference distances and scikit-learn for scaling, neighbours, clustering and PCA. Consider Matplotlib or Plotly only for a concrete Python chart comparison. UMAP, Sentence Transformers, PyTorch and FAISS remain gated by the roadmap. Before adopting any tool, document purpose, function, input, output, mathematics, ordinary Python equivalent, limitations, cost and engineering use. No models are bundled.
 
 ## M2 library comparison
 
@@ -23,3 +23,9 @@ The Python standard library math.dist takes two equally long real coordinate seq
 Python lists and tuples hold ordered values. range supplies indexes, list.append grows the result, and a running sum of squares gives the magnitude. JavaScript computes the matching sums and differences and uses Math.hypot for length. Ordinary Python makes each loop iteration visible. CPython sys.settrace provides trusted frame events for development verification only.
 
 SVG draws a grid and three displacements projected with sine, cosine and perspective division in camera.js. Native buttons share those projected positions. This permits small accessible interactive examples on mobile without a WebGL dependency. Per-frame SVG updates are unsuitable for thousands of points. Reconsider Three.js and batched rendering when the dataset justifies it.
+
+## M4 · NumPy
+
+NumPy 2.3.5 runs in the reference generator and comparison tests. np.array turns each list into a one-dimensional array. For the matching shapes here, a * b produces the two component products, np.dot(a, b) sums them into one scalar, and np.linalg.norm(a) returns the Euclidean length. Plain Python reads indexes and multiplies, adds and takes the root explicitly. NumPy lets engineers express the same operations on larger arrays efficiently. Shape compatibility, dtype and correct feature order still matter. Arrays can broadcast in other settings. This case requires exact paired shapes.
+
+The browser uses JavaScript arithmetic and Math.acos. NumPy checks all experimental pairs independently using a matrix of unit-vector dot products and arctan2 of absolute determinant and dot product for angles. Undefined directions are excluded from angle comparisons and checked as missing. No runtime library download reaches the learner.

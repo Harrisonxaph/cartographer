@@ -23,3 +23,9 @@ The hypothetical flat survey uses [rover east, rover north, base east, base nort
 The two fictional moves are [3, 1, 2] and [−1, 3, 1] metres in east, north, up order. Each input must be an integer from −4 through 4. Both arrays retain three entries in storage. Computation selects the first two or all three consistently. Reject missing, nonfinite and unequal-length operands. The derived finish can exceed the editable bounds. Home, turn and finish keep distinct identities at coincident positions. There is no random sampling or learned representation.
 
 Return home replaces the active components of the second move with the negatives of the first. In 2D this cancels horizontal motion only. A retained vertical component can reappear when switching to 3D.
+
+## Football passes v1
+
+A and B are fictional straight-line displacements from one origin, originally [3, 0] and [3, 4]. Each pair holds east then north in integer metres from −6 through 6. Reject missing, unequal, fractional, nonfinite and out-of-range entries. No random seed, inferred metadata, terrain, athlete performance or model training applies.
+
+Same way sets B to twice A when it fits, otherwise to A. Right angle rotates A by 90 degrees. Opposite negates A. All three require nonzero A. Zero B remains available. Keep the immutable example, current metres, unit directions, score and screen positions distinct. If a length is zero, its unit vector, pair angle and cosine are undefined. Endpoint distance remains meaningful. Identical passes remain separately editable.

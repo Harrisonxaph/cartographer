@@ -1,6 +1,14 @@
 # Build 08 · Catalogue 19
 
-M0 and M1 merged in PR 1. M2 merged in PR 2. M3 Vector Workshop is the current change. M4–M15 remain planned. No deployment or model download.
+M0 and M1 merged in PR 1. M2 merged in PR 2. M3 merged in PR 3. M4 Similarity Engine is the current change. M5–M15 remain planned. No deployment or model download.
+
+## Case 004 review
+
+Compared all 28,561 ordered pairs in the allowed domain against NumPy 2.3.5. Eight CPython walkthroughs matched source, line order, intermediate values and types, plus printed values at display precision. The six exercises include a repair, an independent implementation and a spacecraft transfer. Regenerating all earlier recordings produced the same file hashes as merged main. Earlier numerical suites passed.
+
+Chromium and WebKit passed the updated four-case suite. Verified both views at seven widths, offline navigation, marker geometry, pointer and keyboard input, touch switching, zero guards, guided playback, hints, invalid backup rejection and resume. The browser test now steps through the final print in the seven-line normalisation example.
+
+Inspected [desktop](screenshots/passes.jpg) and [mobile](screenshots/passes-mobile.jpg) screenshots. Moved axis labels away from unit tips. Fixed negative zero in component products during reference testing. Close or identical tips can still overlap. Numeric inputs remain available. No live learner-code execution. The checker recognises the requested instruction forms only. The visual comparison uses a small integer domain and is exploratory. Physical iOS, VoiceOver, long histories and learner comprehension remain unverified. Next is M5 Scaling Laboratory.
 
 ## Case 003 review
 
@@ -8,7 +16,7 @@ The flight starts on a flat metre grid. The learner can add a third component an
 
 Chromium and WebKit passed the three-case browser regression, including offline navigation, 2D and 3D geometry at seven widths, selection after camera changes, assisted repair, restore and SVG redraw. Chromium also passed the two-contact pinch and pan test. The tests use browser emulation.
 
-Inspected [desktop](screenshots/flight.jpg) and [mobile](screenshots/flight-mobile.jpg) renders. Changed the initial orbit angle to separate the finish marker and north label. Arbitrary camera angles can still overlap markers. The point selector, table and camera reset remain available. No WebGL context is allocated. The renderer is intended for three points. Physical iOS, VoiceOver and long-session performance remain unverified. Practice accepts only the taught instruction forms. Further work starts with M4 Similarity Engine.
+Inspected [desktop](screenshots/flight.jpg) and [mobile](screenshots/flight-mobile.jpg) renders. Changed the initial orbit angle to separate the finish marker and north label. Arbitrary camera angles can still overlap markers. The point selector, table and camera reset remain available. No WebGL context is allocated. The renderer is intended for three points. Physical iOS, VoiceOver and long-session performance remain unverified. Practice accepts only the taught instruction forms.
 
 ## Case 002 review
 
