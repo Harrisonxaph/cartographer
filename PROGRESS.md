@@ -71,3 +71,9 @@ Checked reference examples, Node assertions and offline Chromium and WebKit emul
 Read nested sensor lists and vary dimensions from one to 100. Compare full and visible neighbours under seeded noise. This simulation illustrates distance contrast for a fixed sample.
 
 Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.
+
+## M10 · Compression Laboratory
+
+Rotate a crater projection, centre Python lists and inspect covariance, retained variance and squared residuals. Validate against scikit-learn and reconstruct with both axes. Constant inputs have undefined retained fractions.
+
+Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.

@@ -1,0 +1,148 @@
+{
+ "examples": [
+  {
+   "title": "Centre the widths",
+   "lines": [
+    "widths = [2, 6]",
+    "middle = sum(widths) / len(widths)",
+    "for x in widths:",
+    "    print(x - middle)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Start with measurements in metres.",
+     "values": "widths · list = [2, 6]",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Compute the mean once.",
+     "values": "widths · list = [2, 6]\nmiddle · float = 4.0",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Read each width in turn.",
+     "values": "widths · list = [2, 6]\nmiddle · float = 4.0\nx · int = 2",
+     "output": "",
+     "focus": "Line 3 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "The offsets balance around zero.",
+     "values": "widths · list = [2, 6]\nmiddle · float = 4.0\nx · int = 2",
+     "output": "-2.0",
+     "focus": "Line 4 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Read each width in turn.",
+     "values": "widths · list = [2, 6]\nmiddle · float = 4.0\nx · int = 6",
+     "output": "-2.0",
+     "focus": "Line 3 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "The offsets balance around zero.",
+     "values": "widths · list = [2, 6]\nmiddle · float = 4.0\nx · int = 6",
+     "output": "-2.0\n2.0",
+     "focus": "Line 4 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Read each width in turn.",
+     "values": "widths · list = [2, 6]\nmiddle · float = 4.0\nx · int = 6",
+     "output": "-2.0\n2.0",
+     "focus": "Line 3 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  },
+  {
+   "title": "Keep the horizontal axis",
+   "lines": [
+    "x = 3",
+    "y = 4",
+    "score = x * 1 + y * 0",
+    "loss = y ** 2",
+    "print(score, loss)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Already centred.",
+     "values": "x · int = 3",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Vertical offset.",
+     "values": "x · int = 3\ny · int = 4",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Multiply by the components of a horizontal unit arrow.",
+     "values": "x · int = 3\ny · int = 4\nscore · int = 3",
+     "output": "",
+     "focus": "Line 3 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "Only the vertical offset is lost here.",
+     "values": "x · int = 3\ny · int = 4\nscore · int = 3\nloss · int = 16",
+     "output": "",
+     "focus": "Line 4 · <module>"
+    },
+    {
+     "line": 4,
+     "comment": "Print retained coordinate and squared residual.",
+     "values": "x · int = 3\ny · int = 4\nscore · int = 3\nloss · int = 16",
+     "output": "3 16",
+     "focus": "Line 5 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  }
+ ],
+ "tasks": [
+  [
+   "Predict",
+   "Squared loss when a shadow misses by 3?",
+   "Square the gap.",
+   "Multiply 3 by 3.",
+   "9",
+   "Loss uses squared units."
+  ],
+  [
+   "Debug",
+   "Subtract the mean 4 to centre a width.",
+   "Use subtraction.",
+   "Keep x first.",
+   "x = 2\nprint(x - 4)",
+   "-2 · Below average gives a negative sign.",
+   "x = 2\nprint(x + 4)"
+  ],
+  [
+   "Independent Python",
+   "Store [-2, 2] as z. Print population variance using each squared entry and dividing their sum by 2.",
+   "Square each indexed value.",
+   "Use ** 2 and group the sum.",
+   "z = [-2, 2]\nprint((z[0] ** 2 + z[1] ** 2) / 2)",
+   "4.0 · These offsets already have mean zero."
+  ],
+  [
+   "Transfer",
+   "Does covariance prove training caused better football scores?",
+   "Consider other variables.",
+   "Answer yes or no.",
+   "no",
+   "Selection effects could influence both."
+  ]
+ ]
+}
