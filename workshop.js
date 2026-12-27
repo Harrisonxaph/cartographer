@@ -7,7 +7,9 @@ export function workshop({ state, tasks, check, save, trace, drawFrame }) {
       "summary",
       "Guided examples completed · " +
         state.guided.length +
-        " / 4\nTasks solved · " +
+        " / " +
+        $("example").options.length +
+        "\nTasks solved · " +
         new Set(solved.map((a) => a.task)).size +
         " / " +
         tasks.length +

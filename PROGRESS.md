@@ -47,3 +47,9 @@ The plot assumes a flat unobstructed domain. Close points can overlap and short 
 The first variable can be traced before introducing a second axis. The ordered pair and axis units survive reversal. The walkthrough separates Python output from browser rendering. Independent work is distinguished from assisted attempts without certifying competence. The practice grammar is narrow and can reject equivalent Python. There is no live Python execution or AI inference.
 
 Close and identical points can obscure each other. Select through labels, the inspector or table. Reduced motion and keyboard alternatives were checked. No physical Apple device or assistive technology session was available. Screen-reader fluency, long-session storage growth, hardware performance and learning effectiveness with beginners still need field evaluation. Keep the plot and trace contracts small until later milestone needs are demonstrated.
+
+## M6 · Nearest Neighbours
+
+Rank robot distances, vote on a role and average battery hours using Python dictionaries, loops and sorting. Compare K on four held-out checks. The nearest single estimate agrees with scikit-learn. Ties depend on row order.
+
+Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.

@@ -20,3 +20,5 @@
 - Use physical coordinates for the starting comparison. Changing just one axis to centimetres deliberately breaks physical distance. Converting back to shared units restores the intended physical question. Independently scaling both axes answers a different question.
 - Keep the two unit panels visible for every experiment. Give each panel a labelled local scale so small scores remain readable. Declare ties explicitly.
 - Keep the reference observation outside the candidate set. Log the full settings of each experiment so an outlier effect can be separated from a weight change. No K-nearest-neighbour model is introduced.
+
+- M6 · Rank robot distances, vote on a role and average battery hours using Python dictionaries, loops and sorting. Compare K on four held-out checks. The nearest single estimate agrees with scikit-learn. Ties depend on row order.

@@ -1,0 +1,253 @@
+{
+ "examples": [
+  {
+   "title": "Read a dictionary",
+   "lines": [
+    "robot = {\"role\": \"Scout\", \"hours\": 3}",
+    "role = robot[\"role\"]",
+    "print(role)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Curly brackets build a dictionary. A colon connects each text key to a value. A comma separates the entries.",
+     "values": "robot · dict = {'role': 'Scout', 'hours': 3}",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "Use a key inside square brackets to look up its value. Without quotes Python would look for a variable.",
+     "values": "robot · dict = {'role': 'Scout', 'hours': 3}\nrole · str = 'Scout'",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Display the role. Changing the key to hours retrieves an integer instead.",
+     "values": "robot · dict = {'role': 'Scout', 'hours': 3}\nrole · str = 'Scout'",
+     "output": "Scout",
+     "focus": "Line 3 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  },
+  {
+   "title": "Rank distances",
+   "lines": [
+    "def gap(x):",
+    "    return abs(x - 3)",
+    "scores = []",
+    "for x in [7, 2, 5]:",
+    "    scores.append(gap(x))",
+    "ranked = sorted(scores)",
+    "print(ranked)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Define a reusable function with a temporary input x. The indented line waits for a call.",
+     "values": "gap · function = gap",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Start an empty list once, outside the loop.",
+     "values": "gap · function = gap\nscores · list = []",
+     "output": "",
+     "focus": "Line 3 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "Take each position in order. The colon starts the repeated block.",
+     "values": "gap · function = gap\nscores · list = []\nx · int = 7",
+     "output": "",
+     "focus": "Line 4 · <module>"
+    },
+    {
+     "line": 4,
+     "comment": "Call gap first. When it returns, append stores that one distance.",
+     "values": "x · int = 7",
+     "output": "",
+     "focus": "Line 5 · gap"
+    },
+    {
+     "line": 1,
+     "comment": "Send the absolute distance from position 3 back to the caller.",
+     "values": "x · int = 7\nReturn · 4",
+     "output": "",
+     "focus": "Line 2 · gap"
+    },
+    {
+     "line": 4,
+     "comment": "Call gap first. When it returns, append stores that one distance.",
+     "values": "gap · function = gap\nscores · list = [4]\nx · int = 7",
+     "output": "",
+     "focus": "Line 5 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "Take each position in order. The colon starts the repeated block.",
+     "values": "gap · function = gap\nscores · list = [4]\nx · int = 2",
+     "output": "",
+     "focus": "Line 4 · <module>"
+    },
+    {
+     "line": 4,
+     "comment": "Call gap first. When it returns, append stores that one distance.",
+     "values": "x · int = 2",
+     "output": "",
+     "focus": "Line 5 · gap"
+    },
+    {
+     "line": 1,
+     "comment": "Send the absolute distance from position 3 back to the caller.",
+     "values": "x · int = 2\nReturn · 1",
+     "output": "",
+     "focus": "Line 2 · gap"
+    },
+    {
+     "line": 4,
+     "comment": "Call gap first. When it returns, append stores that one distance.",
+     "values": "gap · function = gap\nscores · list = [4, 1]\nx · int = 2",
+     "output": "",
+     "focus": "Line 5 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "Take each position in order. The colon starts the repeated block.",
+     "values": "gap · function = gap\nscores · list = [4, 1]\nx · int = 5",
+     "output": "",
+     "focus": "Line 4 · <module>"
+    },
+    {
+     "line": 4,
+     "comment": "Call gap first. When it returns, append stores that one distance.",
+     "values": "x · int = 5",
+     "output": "",
+     "focus": "Line 5 · gap"
+    },
+    {
+     "line": 1,
+     "comment": "Send the absolute distance from position 3 back to the caller.",
+     "values": "x · int = 5\nReturn · 2",
+     "output": "",
+     "focus": "Line 2 · gap"
+    },
+    {
+     "line": 4,
+     "comment": "Call gap first. When it returns, append stores that one distance.",
+     "values": "gap · function = gap\nscores · list = [4, 1, 2]\nx · int = 5",
+     "output": "",
+     "focus": "Line 5 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "Take each position in order. The colon starts the repeated block.",
+     "values": "gap · function = gap\nscores · list = [4, 1, 2]\nx · int = 5",
+     "output": "",
+     "focus": "Line 4 · <module>"
+    },
+    {
+     "line": 5,
+     "comment": "sorted returns a new list in increasing order. Skipping this would keep arrival order.",
+     "values": "gap · function = gap\nscores · list = [4, 1, 2]\nx · int = 5\nranked · list = [1, 2, 4]",
+     "output": "",
+     "focus": "Line 6 · <module>"
+    },
+    {
+     "line": 6,
+     "comment": "Display all three ranked distances.",
+     "values": "gap · function = gap\nscores · list = [4, 1, 2]\nx · int = 5\nranked · list = [1, 2, 4]",
+     "output": "[1, 2, 4]",
+     "focus": "Line 7 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  },
+  {
+   "title": "Vote and average",
+   "lines": [
+    "roles = [\"Scout\", \"Carrier\", \"Scout\"]",
+    "votes = roles.count(\"Scout\")",
+    "hours = [2, 5, 3]",
+    "estimate = sum(hours) / len(hours)",
+    "print(votes, estimate)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Keep the three nearest labels.",
+     "values": "roles · list = ['Scout', 'Carrier', 'Scout']",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "The count method counts exact matches. The other role has one vote.",
+     "values": "roles · list = ['Scout', 'Carrier', 'Scout']\nvotes · int = 2",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Keep the same rows in the same order.",
+     "values": "roles · list = ['Scout', 'Carrier', 'Scout']\nvotes · int = 2\nhours · list = [2, 5, 3]",
+     "output": "",
+     "focus": "Line 3 · <module>"
+    },
+    {
+     "line": 3,
+     "comment": "Divide the total by the number of neighbours. This predicts a number rather than a label.",
+     "values": "roles · list = ['Scout', 'Carrier', 'Scout']\nvotes · int = 2\nhours · list = [2, 5, 3]\nestimate · float = 3.3333333333333335",
+     "output": "",
+     "focus": "Line 4 · <module>"
+    },
+    {
+     "line": 4,
+     "comment": "A comma supplies two arguments to print.",
+     "values": "roles · list = ['Scout', 'Carrier', 'Scout']\nvotes · int = 2\nhours · list = [2, 5, 3]\nestimate · float = 3.3333333333333335",
+     "output": "2 3.3333333333333335",
+     "focus": "Line 5 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  }
+ ],
+ "tasks": [
+  [
+   "Vote",
+   "The three nearest roles are Scout, Scout and Carrier. Type the predicted role.",
+   "Count each role.",
+   "Which has two votes?",
+   "Scout",
+   "Two votes beat one."
+  ],
+  [
+   "Debug ranking",
+   "Repair the second line to sort the scores before selecting index zero.",
+   "Call sorted on scores.",
+   "Store its result in ranked.",
+   "scores = [4, 1, 2]\nranked = sorted(scores)\nprint(ranked[0])",
+   "1 · The smallest distance comes first.",
+   "scores = [4, 1, 2]\nranked = scores\nprint(ranked[0])"
+  ],
+  [
+   "Independent regression",
+   "Store [4, 6, 8] as hours. Assign sum divided by len of hours to estimate. Print estimate.",
+   "Use sum(hours) and len(hours).",
+   "Divide with a single slash.",
+   "hours = [4, 6, 8]\nestimate = sum(hours) / len(hours)\nprint(estimate)",
+   "6.0 · Mean battery life is six hours."
+  ],
+  [
+   "Transfer",
+   "Predicting the number of goals in a match from similar matches is classification or regression?",
+   "Is the target a numerical amount?",
+   "An average can be fractional.",
+   "regression",
+   "The target is a count."
+  ]
+ ]
+}

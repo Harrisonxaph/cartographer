@@ -14,7 +14,7 @@ From this directory run `python -m http.server 8000 --bind 127.0.0.1` and visit 
 
 Wait for the first successful service worker installation before disconnecting. Use the same origin and path. Private mode, storage limits and eviction can remove progress or the offline cache. Export JSON before clearing site data. Exports contain typed answers. Import replaces local work. No sync or telemetry.
 
-See [the roadmap](ROADMAP.md), [testing guide](TESTING.md) and [current status](PROGRESS.md). M0 through M5 are included.
+See [the roadmap](ROADMAP.md), [testing guide](TESTING.md) and [current status](PROGRESS.md). M0 through M6 are included.
 
 ## [Case 002 · Distance Laboratory](distance.html)
 
@@ -39,3 +39,9 @@ Work through matching products before opening NumPy examples. Trace the zero gua
 Allow 10–20 minutes. Compare the same two robot docks in metres and mixed units. Read each panel separately. The shorter bar wins within that panel. Try Min-max and Standardise. Explain the new tie before inspecting the arithmetic. Then add the distant reference, change the east weight and test a constant column.
 
 Step through four Python programs and use the six practice tasks to check your understanding. Export the Case 005 logbook to retain answers and before-and-after experiments. Python, NumPy and scikit-learn are used for development checks only. The cached lesson needs no computer connection or external runtime.
+
+## Field labs
+
+Use the case selector to revisit earlier work. Each lesson has a recorded Python workshop and separate local progress.
+
+- [Case 006 · Nearest Neighbours](lab.html?case=6)
