@@ -40,3 +40,7 @@
 - M14 · Import bounded CSV, JSON and text in page memory. Compare Python feature selection, scaling, PCA, clustering and ranking. Offline tests checked replacement errors, clearing, no requests and no marker in local storage. Exports include source data.
 
 - M15 · Capture an unfamiliar source and four controlled changes. Submit Python, distance arithmetic, debugging, projection loss and transfer evidence for human review across four tracks. Add numerical audits and 3D keyboard controls. Hold release for physical device and assistive checks.
+
+## M16
+
+Use native branch publishing with .nojekyll and relative assets. Avoid deployment workflows, third-party CDNs and required downloads. Retain CPython traces for repeatable instruction and offer optional MicroPython for experiments. Keep the two execution modes separate from assessment. Fail closed when an imported logbook lacks a case ID. Store sensitive report recovery data in sessionStorage only and reanalyse source rows before restoring snapshots.

@@ -1,3 +1,4 @@
+import { tokens } from "./practice.js";
 export const original = Object.freeze([
   Object.freeze([3, 1, 2]),
   Object.freeze([-1, 3, 1]),
@@ -314,7 +315,6 @@ export const tasks = [
 export function check(i, answer) {
   const goal = tasks[i][4].split("\n"),
     lines = answer.trimEnd().split("\n");
-  const tokens = (s) => (s.match(/[a-zA-Z_]+|[0-9]+|[^ \t]/g) || []).join(" ");
   if (i < 2 || i === 4)
     return tokens(answer.trim()) === tokens(goal[0]) ? "" : tasks[i][2];
   for (let j = 0; j < goal.length; j++) {

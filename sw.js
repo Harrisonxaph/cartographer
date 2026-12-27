@@ -1,8 +1,10 @@
-const cache = "cartographer-015-v2";
+const cache = "cartographer-016-v1";
 const files = [
   "./",
   "index.html",
   "app.js",
+  "practice.js",
+  "runner.js",
   "style.css",
   "lessons.js",
   "plot.js",

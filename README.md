@@ -6,7 +6,7 @@ AI Engineering Academy · Build 08 · Catalogue 19
 
 Where would Indie appear if you knew only her weight? Give yourself 10–20 minutes. Start with one number. Select two animals, add height, drag Indie or use the arrow keys on a point. Open Compare animals, reverse the values, explain the error and reset. In Python, predict each next line before revealing it. Finish with a fresh pair of planets.
 
-All measurements are illustrative. No model is trained. The browser illustrates fixed Python instructions and checks a small practice grammar. It never runs uploaded or typed code. The bundled reference was recorded with Python 3.12.
+All measurements are illustrative. No model is trained. The browser illustrates fixed Python instructions and checks a small practice grammar. Case 001 never executes submissions. The bundled reference was recorded with Python 3.12.
 
 ## Run locally
 
@@ -61,6 +61,17 @@ Use one case per 10–20 minute session. The last case can span several sessions
 
 Use the observation selector and table as alternatives to tapping dots. On a focused 3D canvas, arrows orbit, Shift and arrows pan, plus and minus zoom and Home resets. A flat mode is available in both spatial field labs.
 
-Case logbooks stay on this device. Download practice backups separately. Personal sources, report drafts and captured runs live in page memory only. Save a draft for reference before leaving or replacing a file. Draft JSON is a reading copy with no automatic restore. Experiment and investigation downloads contain original data.
+Case logbooks stay on this device. Download practice backups separately. Case 014 drops imports on reload. Case 015 saves the report, ratings, source and captured runs in this tab’s session storage. Download a draft before closing or changing sources. Restore it with Restore a downloaded draft. Removing data clears the tab copy. Downloads include original data. Experiment and investigation downloads contain original data.
 
 Cases 011–013 use recorded fits and embeddings. See TECHNOLOGY_REGISTER.md for optional reproduction. Search offers five fixed intents. No live model download, arbitrary Python interpreter or generated answers are required.
+
+
+## GitHub Pages
+
+The intended site is [Cartographer](https://harrisonxaph.github.io/cartographer/). In repository Settings → Pages, select Deploy from a branch, main, / (root) and Save. The empty .nojekyll file preserves the static tree. Once enabled, changes publish after merge. Check that the homepage and lab.html?case=15 both load before sharing. Close old tabs once after an update so the new offline cache can take over.
+
+## Practice and recovery
+
+In Cases 006–015, open **Run your own Python** under practice. Write an alternative from scratch, predict the result and choose Run locally. The first run loads about 550 KiB from this site. Try changing one token such as <= to < and predict which rows change. Recorded examples use CPython 3.12. The scratchpad uses MicroPython and has a smaller standard library. The template checker remains separate from execution and can reject equivalent solutions. No automatic competency promotion.
+
+Cases 003–015 now identify the originating case in logbook files. Existing local progress migrates on the same origin. If an older file has no case ID, export a fresh copy from the updated original case on that device. Old downloads alone cannot safely distinguish the two investigation cases. Report drafts use a separate importer. Private browsing, eviction and closing tabs can remove temporary work.

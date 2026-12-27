@@ -150,7 +150,7 @@
       <p>
         Recorded CPython 3.12 examples use fixed inputs so you can replay each
         line. Changing the live experiment does not rewrite these recordings.
-        The browser never runs your submissions.
+        Use the optional scratchpad below to run your own code separately.
       </p>
     </section>
     <section id="practice">
@@ -167,9 +167,9 @@
         spellcheck="false"
       ></textarea>
       <p>
-        Local checks cover these specific numbers and Python instructions. Other
-        correct approaches may fall outside the checker. No submitted code runs
-        or leaves this device.
+        Local template checks cover these specific numbers and Python
+        instructions. Other correct approaches may fall outside the checker.
+        Check answer never runs code. Your code stays on this device.
       </p>
       <div class="controls">
         <button class="primary" id="check">Check answer</button
@@ -178,6 +178,37 @@
       </div>
       <p id="feedback" role="status"></p>
       <pre id="help"></pre>
+      <details id="runtime">
+        <summary>Run your own Python · optional</summary>
+        <p>
+          Write your own solution or copy your attempt. Predict what will print,
+          then run it. Change one value and explain the first difference. A
+          syntax error means Python could not read an instruction. Start at the
+          reported line and check the line above it.
+        </p>
+        <p>
+          MicroPython 1.29 · first run caches about 550 KB on this device. Basic
+          Python only. Some CPython libraries and functions differ. Runs stop
+          after three seconds. Use your own code. This temporary editor is
+          separate from grading.
+        </p>
+        <label
+          >Python scratchpad<textarea
+            id="scratch"
+            rows="6"
+            maxlength="4000"
+            autocapitalize="off"
+            spellcheck="false"
+            placeholder="Write a short program here"
+          ></textarea>
+        </label>
+        <div class="controls">
+          <button id="copyAttempt">Copy my attempt</button
+          ><button id="execute">Run locally</button
+          ><button id="cancelRun" disabled>Stop</button>
+        </div>
+        <pre id="resultPython" role="status"></pre>
+      </details>
     </section>
     <section id="progress">
       <h2 id="bookTitle">Case logbook</h2>
@@ -202,5 +233,6 @@
     </section>
     <footer>THE AI VECTOR UNIVERSE · BUILD 08 · CATALOGUE 19</footer>
   </main>
+  <script type="module" src="runner.js"></script>
   <script type="module" src="lab.js"></script>
 </html>

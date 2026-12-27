@@ -2,7 +2,7 @@ import { parse, reduce } from "./import.js";
 import { mean, fmt, vec, rank } from "./math.js";
 import { kmeans } from "./7.js";
 import { density } from "./8.js";
-const sample = parse(
+export const sample = parse(
   "label,speed,lift,battery\nA,2,6,40\nB,4,8,39\nC,3,5,80\nD,8,1,92\nE,7,2,90\nF,6,3,77",
   "csv",
 );
@@ -152,7 +152,7 @@ export const lesson = {
   mount({ read, change, clearHistory, onSource }) {
     const host = document.getElementById("extra");
     host.innerHTML =
-      '<details><summary>Local file &amp; features</summary><p>UTF-8 · 64 KiB · 3–300 rows · 2–12 numeric columns. CSV header or JSON array of records with optional first label field. Or TXT with one observation per line. Labels up to 300 characters. Nonzero magnitudes 0.000001 to 1000000. Files stay in memory until replaced, removed or reloaded.</p><input type="file" id="file" aria-label="Local observations" accept=".csv,.json,.txt"><button id="remove">Cancel / remove data</button><p role="status" id="fileStatus"></p><fieldset id="fields"><legend>Choose at least two</legend></fieldset></details>';
+      '<details><summary>Local file &amp; features</summary><p>UTF-8 · 64 KiB · 3–300 rows · 2–12 numeric columns. CSV header or JSON array of records with optional first label field. Or TXT with one observation per line. Labels up to 300 characters. Nonzero magnitudes 0.000001 to 1000000. Case 014 drops files on reload. Case 015 also keeps a temporary tab copy for recovery. Remove data clears it.</p><input type="file" id="file" aria-label="Local observations" accept=".csv,.json,.txt"><button id="remove">Cancel / remove data</button><p role="status" id="fileStatus"></p><fieldset id="fields"><legend>Choose at least two</legend></fieldset></details>';
     const file = host.querySelector("input"),
       status = host.querySelector("#fileStatus"),
       fields = host.querySelector("#fields");
@@ -177,6 +177,7 @@ export const lesson = {
       });
     }
     function replace(D) {
+      generation++;
       data = D;
       clearHistory();
       onSource?.();
@@ -211,6 +212,7 @@ export const lesson = {
           status.textContent = e.message + " Previous data retained.";
       }
     };
+    return replace;
   },
   after(p) {
     document

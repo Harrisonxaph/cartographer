@@ -116,3 +116,9 @@ Ready for stacked code review. Hold public release pending physical device and a
 Capture an unfamiliar source and four controlled changes. Submit Python, distance arithmetic, debugging, projection loss and transfer evidence for human review across four tracks. Add numerical audits and 3D keyboard controls. Hold release for physical device and assistive checks.
 
 Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.
+
+## M16 · Quality fixes and Pages preparation
+
+Resolved the four reproduced defects. Split operators no longer earn credit. Shared logbooks identify their case. Small nonzero values retain significant digits. Investigation drafts support tab recovery and file restore. Added optional local MicroPython practice with interruption and offline replay.
+
+Node suites and the independent Python audit passed. Cases 001–005 passed browser regression checks. Cases 008, 014 and 015 passed the seven-width offline harness. Chromium and WebKit passed the project-subpath release suite with the server stopped after setup. Inspected phone-width screenshots of code execution and draft recovery. Physical Apple devices and assistive technologies remain unverified. Enabling Pages requires repository settings access. No automatic merge.
