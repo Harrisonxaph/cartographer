@@ -1,0 +1,103 @@
+{
+ "examples": [
+  {
+   "title": "Keep the highest scores",
+   "lines": [
+    "scores = [0.2, 0.9, 0.6]",
+    "ranked = sorted(scores, reverse=True)",
+    "print(ranked[:2])"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Illustrative cosines, not probabilities.",
+     "values": "scores · list = [0.2, 0.9, 0.6]",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "A named argument switches to descending order.",
+     "values": "scores · list = [0.2, 0.9, 0.6]\nranked · list = [0.9, 0.6, 0.2]",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "A slice starts at zero and stops before index two.",
+     "values": "scores · list = [0.2, 0.9, 0.6]\nranked · list = [0.9, 0.6, 0.2]",
+     "output": "[0.9, 0.6]",
+     "focus": "Line 3 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  },
+  {
+   "title": "Measure recall",
+   "lines": [
+    "found = 2",
+    "relevant = 5",
+    "print(found / relevant)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "comment": "Count matches to the target list.",
+     "values": "found · int = 2",
+     "output": "",
+     "focus": "Line 1 · <module>"
+    },
+    {
+     "line": 1,
+     "comment": "This is the total number of labelled targets.",
+     "values": "found · int = 2\nrelevant · int = 5",
+     "output": "",
+     "focus": "Line 2 · <module>"
+    },
+    {
+     "line": 2,
+     "comment": "Recall asks how many targets were recovered.",
+     "values": "found · int = 2\nrelevant · int = 5",
+     "output": "0.4",
+     "focus": "Line 3 · <module>"
+    }
+   ],
+   "intro": "Trace this fixed example first. Predict the next value before choosing Next."
+  }
+ ],
+ "tasks": [
+  [
+   "Predict",
+   "What is recall for three out of four?",
+   "Hits divided by targets.",
+   "3 / 4.",
+   "0.75",
+   "A quarter went missing."
+  ],
+  [
+   "Debug",
+   "Sort from highest cosine down with reverse=True.",
+   "Change the named argument.",
+   "Use True.",
+   "s = [2, 1]\nprint(sorted(s, reverse=True))",
+   "[2, 1] · Largest first.",
+   "s = [2, 1]\nprint(sorted(s, reverse=False))"
+  ],
+  [
+   "Independent Python",
+   "Store [7, 3, 5] as ranked. Print the first two IDs using a slice without a start.",
+   "Keep the colon.",
+   "Stop before index two.",
+   "ranked = [7, 3, 5]\nprint(ranked[:2])",
+   "[7, 3] · IDs preserve rank order."
+  ],
+  [
+   "Transfer",
+   "Is a retrieved CV proof that someone is qualified?",
+   "Retrieval finds related text.",
+   "Answer yes or no.",
+   "no",
+   "Verify each claim."
+  ]
+ ]
+}

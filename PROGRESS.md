@@ -89,3 +89,9 @@ Checked reference examples, Node assertions and offline Chromium and WebKit emul
 Explore 202 recorded potion-base-2M texts in 3D. Step through pooling and unit length, compare full cosine rankings with PCA, inspect clusters and tokens. Static averaging loses order. All coordinates checked against recorded basis.
 
 Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.
+
+## M13 · Semantic Search
+
+Compare exact cosine ranking and a 12-bucket index with five labelled intents. Practice Python sorting and slicing. Compare recall and live timing. Single-run browser timings are noisy and queries are recorded.
+
+Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.
