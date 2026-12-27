@@ -1,3 +1,4 @@
+import { caseStore } from "./case-store.js";
 import { cameraView } from "./camera.js";
 import { workshop } from "./workshop.js";
 import {
@@ -11,7 +12,7 @@ import {
 } from "./vectors.js";
 const $ = (id) => document.getElementById(id),
   put = (id, v) => ($(id).textContent = v);
-const key = "cartographer-vector-v1";
+
 const initial = { moves: original, dimensions: 2 };
 const state = {
   version: 1,
@@ -25,49 +26,21 @@ const state = {
   help: tasks.map(() => 0),
   guided: [],
 };
-const index = (x, n) => Number.isInteger(x) && x >= 0 && x < n;
-function restore(s) {
-  const each = (arr, test) =>
-    Array.isArray(arr) && arr.length === tasks.length && arr.every(test);
-  if (
-    s?.version !== 1 ||
-    !index(s.point, 3) ||
-    !index(s.example, 4) ||
-    !index(s.task, tasks.length) ||
-    !each(s.answers, (x) => typeof x === "string" && x.length <= 1500) ||
-    !each(s.help, (x) => index(x, 4)) ||
-    !Array.isArray(s.guided) ||
-    !s.guided.every((i) => index(i, 4)) ||
-    !Array.isArray(s.attempts) ||
-    !s.attempts.every(
-      (a) =>
-        index(a.task, tasks.length) &&
-        typeof a.answer === "string" &&
-        typeof a.assisted === "boolean" &&
-        a.ok === !check(a.task, a.answer),
-    ) ||
-    !Array.isArray(s.history)
-  )
-    throw Error();
-  flight(s.p);
-  for (const h of s.history) {
-    if (typeof h.label !== "string") throw Error();
-    flight(h.before);
-    flight(h.after);
-  }
-  for (const k of Object.keys(state)) state[k] = s[k];
-}
-try {
-  restore(JSON.parse(localStorage.getItem(key)));
-} catch {}
-function save() {
-  try {
-    localStorage.setItem(key, JSON.stringify(state));
-    put("status", "Saved on this device.");
-  } catch {
-    put("status", "Storage unavailable. Export to keep your work.");
-  }
-}
+const save = caseStore({
+  name: "vector",
+  number: "003",
+  state,
+  tasks,
+  check,
+  validate: flight,
+  validSelection: (s) =>
+    Number.isInteger(s.point) && s.point >= 0 && s.point < 3,
+  refresh() {
+    render();
+    practice();
+    logbook();
+  },
+});
 const { pause, show, practice, logbook } = workshop({
   state,
   tasks,
@@ -266,27 +239,6 @@ function render() {
   select(state.point);
   if ($("changes").parentElement.open) history();
 }
-$("save").onclick = () => {
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(
-    new Blob([JSON.stringify(state)], { type: "application/json" }),
-  );
-  a.download = "vector-v1.json";
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
-};
-$("load").onchange = async (e) => {
-  try {
-    restore(JSON.parse(await e.target.files[0].text()));
-    render();
-    practice();
-    logbook();
-    put("message", "Case 003 restored.");
-  } catch {
-    put("message", "Invalid Case 003 file. No changes made.");
-  }
-  e.target.value = "";
-};
 render();
 practice();
 logbook();

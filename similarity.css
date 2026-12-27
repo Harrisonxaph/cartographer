@@ -1,0 +1,142 @@
+.lab {
+  grid-template-columns: minmax(0, 1.8fr) minmax(358px, 1fr);
+}
+#field {
+  position: relative;
+  min-height: 385px;
+  flex: 1;
+  background: radial-gradient(ellipse, #16385388, transparent 74%);
+}
+#pitch {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+#pitch text {
+  font: 12px monospace;
+  fill: #bdd0ea;
+  text-anchor: middle;
+  paint-order: stroke;
+  stroke: #0b1528;
+  stroke-width: 3px;
+}
+.tip {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: transparent !important;
+  width: 44px;
+  height: 44px;
+  touch-action: none;
+  border: none;
+  color: #071124;
+  font-weight: bold;
+  cursor: grab;
+  --tint: var(--cyan);
+}
+.tip:before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  z-index: -1;
+  background: var(--tint);
+  box-shadow: 0 0 16px color-mix(in srgb, var(--tint) 48%, transparent);
+  border-radius: 50%;
+}
+#b {
+  --tint: var(--gold);
+}
+.tip:focus {
+  z-index: 2;
+}
+.tip:disabled {
+  opacity: 1;
+  cursor: default;
+  touch-action: auto;
+}
+#scores {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: #b6c6df;
+}
+#scores strong {
+  display: block;
+  color: var(--cyan);
+  font: 600 clamp(15px, 2vw, 22px) monospace;
+}
+#score {
+  color: var(--gold) !important;
+}
+caption {
+  padding: 14px 0;
+  text-align: left;
+  color: #c1cee1;
+}
+table {
+  table-layout: fixed;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+#passes input {
+  padding: 6px;
+  font-size: 16px;
+}
+#passes th {
+  font-size: 17px;
+}
+#passes tr:first-child th {
+  color: var(--cyan);
+}
+#passes tr:last-child th {
+  color: var(--gold);
+}
+#presets {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+#meaning {
+  min-height: 76px;
+}
+a.primary {
+  display: inline-block;
+  padding: 10px 12px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+#task,
+#example {
+  margin: 12px 0;
+}
+#code {
+  font-size: clamp(12px, 3.55vw, 16px);
+  padding: 10px;
+}
+#mini {
+  color: var(--gold);
+}
+@media (max-width: 850px) {
+  .lab {
+    grid-template-columns: 100%;
+  }
+  #field {
+    min-height: clamp(305px, 78vw, 420px);
+  }
+}
+@media (max-width: 500px) {
+  .switch button {
+    padding: 6px;
+    font-size: 14px;
+  }
+  #scores {
+    font-size: 13px;
+  }
+}
+#overlap:empty {
+  display: none;
+}
+#overlap {
+  color: var(--gold);
+}

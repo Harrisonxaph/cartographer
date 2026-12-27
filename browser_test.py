@@ -1,3 +1,4 @@
+from similarity_browser import verify_similarity
 from vector_browser import verify_vectors, verify_pinch
 from distance_browser import verify_distance
 from playwright.sync_api import sync_playwright
@@ -125,6 +126,9 @@ def verify(engine):
     assert "[3, 1, 2]" in touch.locator("#position").inner_text()
     if engine.name=="chromium":
         verify_pinch(touch)
+    touch.goto(page.url.split("#")[0]+"similarity.html")
+    touch.tap("#unit")
+    assert touch.locator("#unit").get_attribute("aria-pressed")=="true"
     touch.close()
     server.shutdown()
     server.server_close()
@@ -135,6 +139,7 @@ def verify(engine):
     assert loc('#representation').inner_text()=='weight = 30'
     verify_distance(page,engine.name)
     verify_vectors(page,engine.name)
+    verify_similarity(page,engine.name)
     assert not errors,errors
     print(engine.name,'interaction and offline OK')
     browser.close()

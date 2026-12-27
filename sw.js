@@ -1,4 +1,4 @@
-const cache = "cartographer-003-v1";
+const cache = "cartographer-004-v1";
 const files = [
   "./",
   "index.html",
@@ -19,6 +19,12 @@ const files = [
   "vectors.js",
   "camera.js",
   "vector_reference.json",
+  "case-store.js",
+  "similarity.html",
+  "similarity.css",
+  "similarity.js",
+  "cosine.js",
+  "similarity_reference.json",
 ];
 self.oninstall = (e) =>
   e.waitUntil(caches.open(cache).then((c) => c.addAll(files)));

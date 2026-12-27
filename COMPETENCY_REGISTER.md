@@ -24,3 +24,7 @@ The logbook separates guided playback, sign prediction, direct calculation, debu
 ## Case 003
 
 Collect separate evidence for predicting a signed tuple entry, calculating magnitude, diagnosing a skipped axis, implementing a list-building loop and transferring target subtraction to robot motion. Count guided playback independently from attempts. The small token checker verifies the requested form only. A correct command by itself does not establish that the learner can explain reference frames or independently write robot software.
+
+## Case 004
+
+Record the sign and direction prediction, integer dot calculation, missing-direction response, array repair, independent ordinary Python implementation and spacecraft heading transfer separately. The first three provide prediction and mathematical evidence. The repair and implementation provide distinct programming evidence. Choosing a heading supplies limited engineering and interpretation evidence. Require further independent explanation before awarding transfer mastery. Neither a score nor the number of completed examples certifies competence.

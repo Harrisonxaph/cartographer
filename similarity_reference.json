@@ -1,0 +1,1768 @@
+{
+  "numpy": "2.3.5",
+  "original": [
+    {
+      "lines": [
+        "a = [3, 0]",
+        "b = [3, 4]",
+        "east = a[0] * b[0]",
+        "north = a[1] * b[1]",
+        "dot = east + north",
+        "print(dot)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "a": [
+              "list",
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "a": [
+              "list",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "list",
+              [
+                3,
+                4
+              ]
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "a": [
+              "list",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "list",
+              [
+                3,
+                4
+              ]
+            ],
+            "east": [
+              "int",
+              9
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "a": [
+              "list",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "list",
+              [
+                3,
+                4
+              ]
+            ],
+            "east": [
+              "int",
+              9
+            ],
+            "north": [
+              "int",
+              0
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "a": [
+              "list",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "list",
+              [
+                3,
+                4
+              ]
+            ],
+            "east": [
+              "int",
+              9
+            ],
+            "north": [
+              "int",
+              0
+            ],
+            "dot": [
+              "int",
+              9
+            ]
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "a": [
+              "list",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "list",
+              [
+                3,
+                4
+              ]
+            ],
+            "east": [
+              "int",
+              9
+            ],
+            "north": [
+              "int",
+              0
+            ],
+            "dot": [
+              "int",
+              9
+            ]
+          }
+        }
+      ],
+      "output": "9"
+    },
+    {
+      "lines": [
+        "a = [3, 0]",
+        "total = a[0] ** 2 + a[1] ** 2",
+        "size = total ** 0.5",
+        "unit = None",
+        "if size > 0:",
+        "    unit = [a[0]/size, a[1]/size]",
+        "print(unit)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "a": [
+              "list",
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "a": [
+              "list",
+              [
+                3,
+                0
+              ]
+            ],
+            "total": [
+              "int",
+              9
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "a": [
+              "list",
+              [
+                3,
+                0
+              ]
+            ],
+            "total": [
+              "int",
+              9
+            ],
+            "size": [
+              "float",
+              3.0
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "a": [
+              "list",
+              [
+                3,
+                0
+              ]
+            ],
+            "total": [
+              "int",
+              9
+            ],
+            "size": [
+              "float",
+              3.0
+            ],
+            "unit": [
+              "NoneType",
+              null
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "a": [
+              "list",
+              [
+                3,
+                0
+              ]
+            ],
+            "total": [
+              "int",
+              9
+            ],
+            "size": [
+              "float",
+              3.0
+            ],
+            "unit": [
+              "NoneType",
+              null
+            ]
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "a": [
+              "list",
+              [
+                3,
+                0
+              ]
+            ],
+            "total": [
+              "int",
+              9
+            ],
+            "size": [
+              "float",
+              3.0
+            ],
+            "unit": [
+              "list",
+              [
+                1.0,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "line": 6,
+          "values": {
+            "a": [
+              "list",
+              [
+                3,
+                0
+              ]
+            ],
+            "total": [
+              "int",
+              9
+            ],
+            "size": [
+              "float",
+              3.0
+            ],
+            "unit": [
+              "list",
+              [
+                1.0,
+                0.0
+              ]
+            ]
+          }
+        }
+      ],
+      "output": "[1.0, 0.0]"
+    },
+    {
+      "lines": [
+        "import numpy as np",
+        "a = np.array([3, 0])",
+        "b = np.array([3, 4])",
+        "parts = a * b",
+        "dot = np.dot(a, b)",
+        "print(dot)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ]
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "parts": [
+              "ndarray",
+              [
+                9,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "parts": [
+              "ndarray",
+              [
+                9,
+                0
+              ]
+            ],
+            "dot": [
+              "int64",
+              9
+            ]
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "parts": [
+              "ndarray",
+              [
+                9,
+                0
+              ]
+            ],
+            "dot": [
+              "int64",
+              9
+            ]
+          }
+        }
+      ],
+      "output": "9"
+    },
+    {
+      "lines": [
+        "import numpy as np",
+        "a = np.array([3, 0])",
+        "b = np.array([3, 4])",
+        "len_a = np.linalg.norm(a)",
+        "len_b = np.linalg.norm(b)",
+        "scale = len_a * len_b",
+        "score = None",
+        "if scale > 0:",
+        "    score = np.dot(a, b) / scale",
+        "print(score)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ]
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "len_a": [
+              "float64",
+              3.0
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "len_a": [
+              "float64",
+              3.0
+            ],
+            "len_b": [
+              "float64",
+              5.0
+            ]
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "len_a": [
+              "float64",
+              3.0
+            ],
+            "len_b": [
+              "float64",
+              5.0
+            ],
+            "scale": [
+              "float64",
+              15.0
+            ]
+          }
+        },
+        {
+          "line": 6,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "len_a": [
+              "float64",
+              3.0
+            ],
+            "len_b": [
+              "float64",
+              5.0
+            ],
+            "scale": [
+              "float64",
+              15.0
+            ],
+            "score": [
+              "NoneType",
+              null
+            ]
+          }
+        },
+        {
+          "line": 7,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "len_a": [
+              "float64",
+              3.0
+            ],
+            "len_b": [
+              "float64",
+              5.0
+            ],
+            "scale": [
+              "float64",
+              15.0
+            ],
+            "score": [
+              "NoneType",
+              null
+            ]
+          }
+        },
+        {
+          "line": 8,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "len_a": [
+              "float64",
+              3.0
+            ],
+            "len_b": [
+              "float64",
+              5.0
+            ],
+            "scale": [
+              "float64",
+              15.0
+            ],
+            "score": [
+              "float64",
+              0.6
+            ]
+          }
+        },
+        {
+          "line": 9,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "len_a": [
+              "float64",
+              3.0
+            ],
+            "len_b": [
+              "float64",
+              5.0
+            ],
+            "scale": [
+              "float64",
+              15.0
+            ],
+            "score": [
+              "float64",
+              0.6
+            ]
+          }
+        }
+      ],
+      "output": "0.6"
+    }
+  ],
+  "zero": [
+    {
+      "lines": [
+        "a = [0, 0]",
+        "b = [3, 4]",
+        "east = a[0] * b[0]",
+        "north = a[1] * b[1]",
+        "dot = east + north",
+        "print(dot)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "a": [
+              "list",
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "a": [
+              "list",
+              [
+                0,
+                0
+              ]
+            ],
+            "b": [
+              "list",
+              [
+                3,
+                4
+              ]
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "a": [
+              "list",
+              [
+                0,
+                0
+              ]
+            ],
+            "b": [
+              "list",
+              [
+                3,
+                4
+              ]
+            ],
+            "east": [
+              "int",
+              0
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "a": [
+              "list",
+              [
+                0,
+                0
+              ]
+            ],
+            "b": [
+              "list",
+              [
+                3,
+                4
+              ]
+            ],
+            "east": [
+              "int",
+              0
+            ],
+            "north": [
+              "int",
+              0
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "a": [
+              "list",
+              [
+                0,
+                0
+              ]
+            ],
+            "b": [
+              "list",
+              [
+                3,
+                4
+              ]
+            ],
+            "east": [
+              "int",
+              0
+            ],
+            "north": [
+              "int",
+              0
+            ],
+            "dot": [
+              "int",
+              0
+            ]
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "a": [
+              "list",
+              [
+                0,
+                0
+              ]
+            ],
+            "b": [
+              "list",
+              [
+                3,
+                4
+              ]
+            ],
+            "east": [
+              "int",
+              0
+            ],
+            "north": [
+              "int",
+              0
+            ],
+            "dot": [
+              "int",
+              0
+            ]
+          }
+        }
+      ],
+      "output": "0"
+    },
+    {
+      "lines": [
+        "a = [0, 0]",
+        "total = a[0] ** 2 + a[1] ** 2",
+        "size = total ** 0.5",
+        "unit = None",
+        "if size > 0:",
+        "    unit = [a[0]/size, a[1]/size]",
+        "print(unit)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "a": [
+              "list",
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "a": [
+              "list",
+              [
+                0,
+                0
+              ]
+            ],
+            "total": [
+              "int",
+              0
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "a": [
+              "list",
+              [
+                0,
+                0
+              ]
+            ],
+            "total": [
+              "int",
+              0
+            ],
+            "size": [
+              "float",
+              0.0
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "a": [
+              "list",
+              [
+                0,
+                0
+              ]
+            ],
+            "total": [
+              "int",
+              0
+            ],
+            "size": [
+              "float",
+              0.0
+            ],
+            "unit": [
+              "NoneType",
+              null
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "a": [
+              "list",
+              [
+                0,
+                0
+              ]
+            ],
+            "total": [
+              "int",
+              0
+            ],
+            "size": [
+              "float",
+              0.0
+            ],
+            "unit": [
+              "NoneType",
+              null
+            ]
+          }
+        },
+        {
+          "line": 6,
+          "values": {
+            "a": [
+              "list",
+              [
+                0,
+                0
+              ]
+            ],
+            "total": [
+              "int",
+              0
+            ],
+            "size": [
+              "float",
+              0.0
+            ],
+            "unit": [
+              "NoneType",
+              null
+            ]
+          }
+        }
+      ],
+      "output": "None"
+    },
+    {
+      "lines": [
+        "import numpy as np",
+        "a = np.array([0, 0])",
+        "b = np.array([3, 4])",
+        "parts = a * b",
+        "dot = np.dot(a, b)",
+        "print(dot)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ]
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                0,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                0,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "parts": [
+              "ndarray",
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                0,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "parts": [
+              "ndarray",
+              [
+                0,
+                0
+              ]
+            ],
+            "dot": [
+              "int64",
+              0
+            ]
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                0,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "parts": [
+              "ndarray",
+              [
+                0,
+                0
+              ]
+            ],
+            "dot": [
+              "int64",
+              0
+            ]
+          }
+        }
+      ],
+      "output": "0"
+    },
+    {
+      "lines": [
+        "import numpy as np",
+        "a = np.array([0, 0])",
+        "b = np.array([3, 4])",
+        "len_a = np.linalg.norm(a)",
+        "len_b = np.linalg.norm(b)",
+        "scale = len_a * len_b",
+        "score = None",
+        "if scale > 0:",
+        "    score = np.dot(a, b) / scale",
+        "print(score)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ]
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                0,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                0,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "len_a": [
+              "float64",
+              0.0
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                0,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "len_a": [
+              "float64",
+              0.0
+            ],
+            "len_b": [
+              "float64",
+              5.0
+            ]
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                0,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "len_a": [
+              "float64",
+              0.0
+            ],
+            "len_b": [
+              "float64",
+              5.0
+            ],
+            "scale": [
+              "float64",
+              0.0
+            ]
+          }
+        },
+        {
+          "line": 6,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                0,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "len_a": [
+              "float64",
+              0.0
+            ],
+            "len_b": [
+              "float64",
+              5.0
+            ],
+            "scale": [
+              "float64",
+              0.0
+            ],
+            "score": [
+              "NoneType",
+              null
+            ]
+          }
+        },
+        {
+          "line": 7,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                0,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "len_a": [
+              "float64",
+              0.0
+            ],
+            "len_b": [
+              "float64",
+              5.0
+            ],
+            "scale": [
+              "float64",
+              0.0
+            ],
+            "score": [
+              "NoneType",
+              null
+            ]
+          }
+        },
+        {
+          "line": 9,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                0,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "len_a": [
+              "float64",
+              0.0
+            ],
+            "len_b": [
+              "float64",
+              5.0
+            ],
+            "scale": [
+              "float64",
+              0.0
+            ],
+            "score": [
+              "NoneType",
+              null
+            ]
+          }
+        }
+      ],
+      "output": "None"
+    }
+  ],
+  "practice": [
+    {
+      "lines": [
+        "import numpy as np",
+        "a = np.array([3, 0])",
+        "b = np.array([3, 4])",
+        "dot = np.dot(a, b)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ]
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "np": [
+              "module",
+              "numpy"
+            ],
+            "a": [
+              "ndarray",
+              [
+                3,
+                0
+              ]
+            ],
+            "b": [
+              "ndarray",
+              [
+                3,
+                4
+              ]
+            ],
+            "dot": [
+              "int64",
+              9
+            ]
+          }
+        }
+      ],
+      "output": ""
+    },
+    {
+      "lines": [
+        "a = [2, 3]",
+        "b = [4, -1]",
+        "east = a[0] * b[0]",
+        "north = a[1] * b[1]",
+        "dot = east + north",
+        "print(dot)"
+      ],
+      "steps": [
+        {
+          "line": 0,
+          "values": {
+            "a": [
+              "list",
+              [
+                2,
+                3
+              ]
+            ]
+          }
+        },
+        {
+          "line": 1,
+          "values": {
+            "a": [
+              "list",
+              [
+                2,
+                3
+              ]
+            ],
+            "b": [
+              "list",
+              [
+                4,
+                -1
+              ]
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "values": {
+            "a": [
+              "list",
+              [
+                2,
+                3
+              ]
+            ],
+            "b": [
+              "list",
+              [
+                4,
+                -1
+              ]
+            ],
+            "east": [
+              "int",
+              8
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "values": {
+            "a": [
+              "list",
+              [
+                2,
+                3
+              ]
+            ],
+            "b": [
+              "list",
+              [
+                4,
+                -1
+              ]
+            ],
+            "east": [
+              "int",
+              8
+            ],
+            "north": [
+              "int",
+              -3
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "values": {
+            "a": [
+              "list",
+              [
+                2,
+                3
+              ]
+            ],
+            "b": [
+              "list",
+              [
+                4,
+                -1
+              ]
+            ],
+            "east": [
+              "int",
+              8
+            ],
+            "north": [
+              "int",
+              -3
+            ],
+            "dot": [
+              "int",
+              5
+            ]
+          }
+        },
+        {
+          "line": 5,
+          "values": {
+            "a": [
+              "list",
+              [
+                2,
+                3
+              ]
+            ],
+            "b": [
+              "list",
+              [
+                4,
+                -1
+              ]
+            ],
+            "east": [
+              "int",
+              8
+            ],
+            "north": [
+              "int",
+              -3
+            ],
+            "dot": [
+              "int",
+              5
+            ]
+          }
+        }
+      ],
+      "output": "5"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><meta name="theme-color" content="#080f20" />
+  <title>Similarity Engine · Cartographer</title
+  ><link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="similarity.css" />
+  <header>
+    <div class="wrap bar">
+      <div class="brand">
+        <svg
+          width="43"
+          height="43"
+          viewBox="-24 -24 48 48"
+          fill="none"
+          stroke="#62e7ff"
+          stroke-width="1.6"
+        >
+          <circle r="16" />
+          <ellipse rx="23" ry="8" transform="rotate(-36)" />
+          <ellipse rx="7" ry="16" transform="rotate(32)" />
+          <circle cx="17" cy="-13" r="3" fill="#70ecff" />
+        </svg>
+        <div>Cartographer<small>AI ENGINEERING ACADEMY</small></div>
+      </div>
+      <nav>
+        <a href="vector.html">Case 003</a><a href="#python">Python</a
+        ><a href="#practice">Practice</a><a href="#progress">Logbook</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="eyebrow">CASE 004 <span> / </span> SIMILARITY ENGINE</div>
+    <h1>Are these passes alike?</h1>
+    <p>
+      Two players kick from the same spot. One coach cares where the ball stops.
+      Another cares which way it travels. Try making a pass longer without
+      turning it.
+    </p>
+    <div class="lab">
+      <section class="plot">
+        <div class="row">
+          <h2>Passing angles</h2>
+          <div class="switch">
+            <button id="raw">Metres</button
+            ><button id="unit">Unit length</button>
+          </div>
+        </div>
+        <div id="field">
+          <svg id="pitch" aria-hidden="true"></svg
+          ><button class="tip" id="a">A</button
+          ><button class="tip" id="b">B</button>
+        </div>
+        <div id="scores" aria-live="polite">
+          <div>Angle<strong id="angle"></strong></div>
+          <div>Cosine<strong id="score"></strong></div>
+          <div>End gap<strong id="gap"></strong></div>
+        </div>
+      </section>
+      <section class="inspect">
+        <div class="eyebrow">PASS CONTROLS</div>
+        <table>
+          <caption>
+            Fictional passes · whole metres from −6 to 6
+          </caption>
+          <thead>
+            <tr>
+              <th>Pass</th>
+              <th>East</th>
+              <th>North</th>
+              <th>Length</th>
+            </tr>
+          </thead>
+          <tbody id="passes"></tbody>
+        </table>
+        <p id="error" role="alert"></p>
+        <div class="controls" id="presets">
+          <button>Same way</button><button>Right angle</button
+          ><button>Opposite</button><button>Zero B</button>
+        </div>
+        <p id="meaning"></p>
+        <button id="reset">↺ Reset passes</button>
+        <a href="#math" class="primary">Work it out ↓</a>
+      </section>
+    </div>
+    <p id="overlap" role="status"></p>
+    <p id="guide"></p>
+    <details>
+      <summary>Read the diagram and inspect the numbers</summary>
+      <p>
+        Start at the centre [0, 0]. Right means east and up means north.
+        Negative numbers point west or south. Dashed grey connects the original
+        tips. The arc marks the smaller angle. If the tips overlap, use the
+        inputs to separate them.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Pass</th>
+            <th>Original example (m)</th>
+            <th>Experiment (m)</th>
+            <th>Unit vector</th>
+          </tr>
+        </thead>
+        <tbody id="comparison"></tbody>
+      </table>
+      <p>
+        The original example stays fixed. Presets replace B relative to A. If A
+        is zero, enter a direction first. The end gap always uses the
+        experimental passes in metres, even in the unit view. Values marked ≈
+        are rounded. Calculations keep full precision.
+      </p>
+    </details>
+    <section id="math">
+      <div class="eyebrow">01 / WORKED EXAMPLE</div>
+      <h2>Which question are you asking?</h2>
+      <p>
+        For a receiver trying to reach the ball, compare the endpoints. Subtract
+        matching coordinates and find the length of that difference, just as in
+        <a href="distance.html#math">Case 002</a>. A smaller Euclidean distance
+        means a smaller gap.
+      </p>
+      <pre id="separation"></pre>
+      <h3>1 · Multiply matching components</h3>
+      <p>
+        For direction, start by pairing east with east and north with north.
+        Multiply within each pair. A positive product means those components
+        agree in sign. A negative product means they oppose. A zero component
+        contributes nothing.
+      </p>
+      <pre id="products"></pre>
+      <p>
+        Add the two products to get one number, the
+        <strong>dot product</strong>. The dot in A · B names that operation. The
+        × sign means ordinary multiplication. Try doubling a nonzero pass. Its
+        dot product doubles too, so the dot alone cannot isolate direction.
+      </p>
+      <h3>2 · Remove length</h3>
+      <p>
+        Recall that ‖A‖ means the length of A. Square each component, add, then
+        take the nonnegative square root √. Divide each component by that same
+        length to make a unit vector. This is called normalisation. The arrow
+        now measures one, with no units, and still points the same way.
+      </p>
+      <pre id="normal"></pre>
+      <p>
+        Switch to <strong>Unit length</strong> above to place the tips on the
+        unit circle. A zero vector has no direction. Dividing by its length
+        would divide by zero, so we leave its unit vector undefined.
+      </p>
+      <h3>3 · Compare directions</h3>
+      <p>
+        The angle θ (theta) is the turn between the arrows in degrees. Its
+        cosine is a number that runs from 1 at 0° through 0 at 90° to −1 at
+        180°. To find it, divide the dot product by the product of both lengths.
+        This cancels the effect of length. Equivalently, take the dot product of
+        the two unit vectors.
+      </p>
+      <pre id="formula"></pre>
+      <p>
+        Check using the two unit vectors. Their displayed components are rounded
+        to three decimal places. The calculation uses the unrounded values.
+      </p>
+      <pre id="unitDot"></pre>
+      <p>
+        For nonzero vectors, a positive score means a turn under 90°. A negative
+        score means a turn over 90°. A zero score means a right angle. An
+        undefined score means we lack a direction. The diagram recovers the
+        angle from the score with inverse cosine.
+      </p>
+      <h3>Why engineers care</h3>
+      <p>
+        A coaching app could find passes with similar headings using cosine. It
+        could use endpoint distance to find passes reaching the same teammate.
+        Normalisation discards length, so it hides information that matters for
+        that second question. A cosine of 0.6 does not mean a 60% chance of
+        success. Neither calculation measures obstacles, player ability or
+        intent. No model is trained here.
+      </p>
+    </section>
+    <details>
+      <summary>Python refresher · reading the next examples</summary>
+      <p>
+        Read top to bottom. = stores the value on its right under the name on
+        its left. Lists keep east at [0] and north at [1]. A single *
+        multiplies, ** raises to a power and / divides. Parentheses group
+        arithmetic or enclose inputs to a function. print shows a result.
+      </p>
+      <p>
+        Use if to decide whether to run a block. The comparison &gt; 0 asks
+        whether a length is positive. The colon starts the block. Indent its
+        instructions four spaces. When the test is false, Python skips them.
+        None is Python’s special value for no result. This lets us keep a
+        missing direction distinct from a score of zero.
+      </p>
+    </details>
+    <section id="python">
+      <div class="eyebrow">02 / PYTHON WORKSHOP</div>
+      <h2>Follow the calculation</h2>
+      <label
+        >Example
+        <select id="example">
+          <option>1 · Multiply and add</option>
+          <option>2 · Make a unit vector</option>
+          <option>3 · NumPy arrays</option>
+          <option>4 · Cosine with NumPy</option>
+        </select></label
+      >
+      <p id="intro"></p>
+      <div class="split">
+        <div>
+          <pre id="code"></pre>
+          <div class="controls">
+            <button id="restart">Restart</button><button id="back">Back</button
+            ><button id="play">Play</button><button id="next">Next</button
+            ><select id="speed" aria-label="Playback speed">
+              <option value="2400">1×</option>
+              <option value="1200">2×</option>
+              <option value="400">6×</option>
+            </select>
+          </div>
+        </div>
+        <div aria-live="polite">
+          <strong id="step"></strong>
+          <p id="comment"></p>
+          <pre id="mini"></pre>
+          <pre id="memory"></pre>
+        </div>
+      </div>
+      <details>
+        <summary>Previous values &amp; execution history</summary>
+        <pre id="history"></pre>
+      </details>
+      <p>
+        This JavaScript illustration follows fixed examples with your
+        coordinates. Values use at most three decimal places. Python may show
+        more digits or trailing zeros. ndarray means a NumPy array. int64 and
+        float64 are NumPy integer and decimal number types on the reference
+        machine. Changing either pass restarts playback. See
+        <a href="similarity_reference.json">recorded CPython results</a> for the
+        original passes.
+      </p>
+    </section>
+    <section id="practice">
+      <div class="eyebrow">03 / INDEPENDENT PRACTICE</div>
+      <h2>Your turn</h2>
+      <select id="task" aria-label="Choose task"></select>
+      <p id="prompt"></p>
+      <textarea
+        id="answer"
+        aria-label="Your answer"
+        maxlength="1500"
+        rows="4"
+        autocapitalize="off"
+        spellcheck="false"
+      ></textarea>
+      <p>
+        Local checks cover these specific numbers and Python instructions. Other
+        correct approaches may fall outside the checker. No submitted code runs
+        or leaves this device.
+      </p>
+      <div class="controls">
+        <button class="primary" id="check">Check answer</button
+        ><button id="hint">Hint</button
+        ><button id="solution">Show solution</button>
+      </div>
+      <p id="feedback" role="status"></p>
+      <pre id="help"></pre>
+    </section>
+    <section id="progress">
+      <h2>Case 004 logbook</h2>
+      <p id="status"></p>
+      <pre id="summary"></pre>
+      <details>
+        <summary>Before and after · vector history</summary>
+        <pre id="changes"></pre>
+      </details>
+      <details>
+        <summary>Practice attempts</summary>
+        <pre id="attempts"></pre>
+      </details>
+      <p>
+        Backups contain this case only, including typed answers. Import replaces
+        its current progress. <a href="./#progress">Case 001 progress</a> stays
+        separate.
+      </p>
+      <button id="save">Export JSON</button
+      ><label>Import JSON <input type="file" id="load" accept=".json" /></label>
+      <p role="status" id="message"></p>
+    </section>
+    <footer>THE AI VECTOR UNIVERSE · BUILD 08 · CATALOGUE 19</footer>
+  </main>
+  <script type="module" src="similarity.js"></script>
+</html>
