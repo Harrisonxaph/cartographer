@@ -8,6 +8,7 @@ export function caseStore({
   check,
   validate,
   validSelection,
+  examples = 4,
   refresh,
 }) {
   const key = "cartographer-" + name + "-v1";
@@ -18,12 +19,12 @@ export function caseStore({
     if (
       s?.version !== 1 ||
       !validSelection(s) ||
-      !index(s.example, 4) ||
+      !index(s.example, examples) ||
       !index(s.task, tasks.length) ||
       !each(s.answers, (x) => typeof x === "string" && x.length <= 1500) ||
       !each(s.help, (x) => index(x, 4)) ||
       !Array.isArray(s.guided) ||
-      !s.guided.every((i) => index(i, 4)) ||
+      !s.guided.every((i) => index(i, examples)) ||
       !Array.isArray(s.attempts) ||
       !s.attempts.every(
         (a) =>

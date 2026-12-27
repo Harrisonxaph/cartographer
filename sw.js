@@ -1,4 +1,4 @@
-const cache = "cartographer-005-v1";
+const cache = "cartographer-006-v1";
 const files = [
   "./",
   "index.html",
@@ -30,6 +30,14 @@ const files = [
   "scaling.js",
   "scalers.js",
   "scaling_reference.json",
+  "catalog.js",
+  "lab.html",
+  "lab.css",
+  "lab.js",
+  "labs/math.js",
+  "labs/chart.js",
+  "labs/6.js",
+  "labs/6.json",
 ];
 self.oninstall = (e) =>
   e.waitUntil(caches.open(cache).then((c) => c.addAll(files)));
@@ -38,6 +46,6 @@ self.onfetch = (e) => {
     e.respondWith(
       caches
         .open(cache)
-        .then(async (c) => (await c.match(e.request)) || fetch(e.request)),
+        .then(async (c) => (await c.match(e.request, {ignoreSearch: new URL(e.request.url).pathname.endsWith("/lab.html")})) || fetch(e.request)),
     );
 };

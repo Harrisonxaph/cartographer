@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><meta name="theme-color" content="#080f20" />
+  <title>Field labs · Cartographer</title
+  ><link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="lab.css" />
+  <header>
+    <div class="wrap bar">
+      <div class="brand">
+        <svg
+          width="43"
+          height="43"
+          viewBox="-24 -24 48 48"
+          fill="none"
+          stroke="#62e7ff"
+          stroke-width="1.6"
+        >
+          <circle r="16" />
+          <ellipse rx="23" ry="8" transform="rotate(-36)" />
+          <ellipse rx="7" ry="16" transform="rotate(32)" />
+          <circle cx="17" cy="-13" r="3" fill="#70ecff" />
+        </svg>
+        <div>Cartographer<small>AI ENGINEERING ACADEMY</small></div>
+      </div>
+      <nav>
+        <a href="./">Start</a><a href="#python">Python</a
+        ><a href="#practice">Practice</a><a href="#progress">Logbook</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="row heading">
+      <div class="eyebrow" id="case"></div>
+      <select id="cases" aria-label="All cases"></select>
+    </div>
+    <h1 id="question"></h1>
+    <p id="lead"></p>
+    <div id="extra"></div>
+    <div class="lab">
+      <section class="plot">
+        <div class="row">
+          <h2 id="chartTitle"></h2>
+          <button id="reset">↺ Reset</button>
+        </div>
+        <div id="charts"></div>
+        <div class="controls" id="camera" hidden>
+          <button id="left">Orbit left</button
+          ><button id="right">Orbit right</button
+          ><button id="zoom">Zoom +</button><button id="out">Zoom −</button
+          ><button id="home">Reset view</button>
+        </div>
+        <div id="legend"></div>
+      </section>
+      <section class="inspect">
+        <div class="eyebrow">EXPERIMENT</div>
+        <div id="inputs"></div>
+        <div class="controls" id="timeline" hidden>
+          <button id="prev">Back</button><button id="run">Play</button
+          ><button id="forward">Next</button
+          ><select id="rate" aria-label="Iteration speed">
+            <option value="1400">1×</option>
+            <option value="350">4×</option>
+            <option value="100">14×</option>
+          </select>
+        </div>
+        <pre id="result" aria-live="polite"></pre>
+        <button id="export">Export experiment</button>
+      </section>
+    </div>
+    <p class="note" id="note"></p>
+    <section>
+      <div class="eyebrow">POINT INSPECTOR</div>
+      <label
+        >Observation
+        <select id="select"></select
+      ></label>
+      <pre id="info"></pre>
+      <details>
+        <summary>Accessible data table</summary>
+        <div id="table"></div>
+      </details>
+    </section>
+    <section id="math">
+      <div class="eyebrow">01 / WORK IT OUT</div>
+      <h2 id="topic"></h2>
+      <p id="concept"></p>
+      <pre id="calculation"></pre>
+      <p id="try"></p>
+      <h3>Engineering judgement</h3>
+      <p id="limits"></p>
+      <details>
+        <summary>Python foundations</summary>
+        <p>
+          Read downwards. = assigns the right side to a name. Quotes mark text.
+          Square brackets build a list or select an entry starting at index 0. A
+          comma separates items. Parentheses after a name pass inputs to a
+          function. A dot selects a tool on a value. Removing print hides output
+          but leaves assigned values.
+        </p>
+        <p>
+          A colon introduces a block. Indent its instructions four spaces. A for
+          loop repeats a block for each item. An if block runs only when its
+          test is true. == compares for equality. &lt; means less than. &lt;=
+          includes equality. Review earlier cases in the case menu at any time.
+        </p>
+      </details>
+    </section>
+    <div id="extension"></div>
+    <section id="python">
+      <div class="eyebrow">02 / PYTHON WORKSHOP</div>
+      <h2>Follow the calculation</h2>
+      <label
+        >Example
+        <select id="example"></select
+      ></label>
+      <p id="intro"></p>
+      <div class="split">
+        <div>
+          <pre id="code"></pre>
+          <div class="controls">
+            <button id="restart">Restart</button><button id="back">Back</button
+            ><button id="play">Play</button><button id="next">Next</button
+            ><select id="speed" aria-label="Playback speed">
+              <option value="2400">1×</option>
+              <option value="1200">2×</option>
+              <option value="400">6×</option>
+            </select>
+          </div>
+        </div>
+        <div aria-live="polite">
+          <strong id="step"></strong>
+          <p id="comment"></p>
+          <pre id="mini"></pre>
+          <pre id="memory"></pre>
+        </div>
+      </div>
+      <details>
+        <summary>Previous values &amp; execution history</summary>
+        <pre id="history"></pre>
+      </details>
+      <p>
+        Recorded CPython 3.12 examples use fixed inputs so you can replay each
+        line. Changing the live experiment does not rewrite these recordings.
+        The browser never runs your submissions.
+      </p>
+    </section>
+    <section id="practice">
+      <div class="eyebrow">03 / INDEPENDENT PRACTICE</div>
+      <h2>Your turn</h2>
+      <select id="task" aria-label="Choose task"></select>
+      <p id="prompt"></p>
+      <textarea
+        id="answer"
+        aria-label="Your answer"
+        maxlength="1500"
+        rows="4"
+        autocapitalize="off"
+        spellcheck="false"
+      ></textarea>
+      <p>
+        Local checks cover these specific numbers and Python instructions. Other
+        correct approaches may fall outside the checker. No submitted code runs
+        or leaves this device.
+      </p>
+      <div class="controls">
+        <button class="primary" id="check">Check answer</button
+        ><button id="hint">Hint</button
+        ><button id="solution">Show solution</button>
+      </div>
+      <p id="feedback" role="status"></p>
+      <pre id="help"></pre>
+    </section>
+    <section id="progress">
+      <h2 id="bookTitle">Case logbook</h2>
+      <p id="status"></p>
+      <pre id="summary"></pre>
+      <details>
+        <summary>Before and after · experiment history</summary>
+        <pre id="changes"></pre>
+      </details>
+      <details>
+        <summary>Practice attempts</summary>
+        <pre id="attempts"></pre>
+      </details>
+      <p>
+        Backups contain this case only, including typed answers. Import replaces
+        its current progress. <a href="./#progress">Case 001 progress</a> stays
+        separate.
+      </p>
+      <button id="save">Export JSON</button
+      ><label>Import JSON <input type="file" id="load" accept=".json" /></label>
+      <p role="status" id="message"></p>
+    </section>
+    <footer>THE AI VECTOR UNIVERSE · BUILD 08 · CATALOGUE 19</footer>
+  </main>
+  <script type="module" src="lab.js"></script>
+</html>
