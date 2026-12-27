@@ -9,5 +9,6 @@ export const catalog = [
   "Cluster Observatory",
   "Density Explorer",
   "Dimension Explorer",
-  "Compression Laboratory"
+  "Compression Laboratory",
+  "Projection Observatory"
 ];
