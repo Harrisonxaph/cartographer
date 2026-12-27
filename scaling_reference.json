@@ -1,0 +1,3351 @@
+{
+ "library": [
+  1.0,
+  1.4142135623730947
+ ],
+ "numpy": "2.3.5",
+ "sklearn": "1.8.0",
+ "original": [
+  {
+   "lines": [
+    "east = 1",
+    "north = 0",
+    "cm = east * 100",
+    "total = cm ** 2 + north ** 2",
+    "score = total ** 0.5",
+    "print(score)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "values": {
+      "east": [
+       "int",
+       1
+      ]
+     }
+    },
+    {
+     "line": 1,
+     "values": {
+      "east": [
+       "int",
+       1
+      ],
+      "north": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 2,
+     "values": {
+      "east": [
+       "int",
+       1
+      ],
+      "north": [
+       "int",
+       0
+      ],
+      "cm": [
+       "int",
+       100
+      ]
+     }
+    },
+    {
+     "line": 3,
+     "values": {
+      "east": [
+       "int",
+       1
+      ],
+      "north": [
+       "int",
+       0
+      ],
+      "cm": [
+       "int",
+       100
+      ],
+      "total": [
+       "int",
+       10000
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "int",
+       1
+      ],
+      "north": [
+       "int",
+       0
+      ],
+      "cm": [
+       "int",
+       100
+      ],
+      "total": [
+       "int",
+       10000
+      ],
+      "score": [
+       "float",
+       100.0
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "east": [
+       "int",
+       1
+      ],
+      "north": [
+       "int",
+       0
+      ],
+      "cm": [
+       "int",
+       100
+      ],
+      "total": [
+       "int",
+       10000
+      ],
+      "score": [
+       "float",
+       100.0
+      ]
+     }
+    }
+   ],
+   "output": "100.0"
+  },
+  {
+   "lines": [
+    "east = [0, 100, 0]",
+    "low = min(east)",
+    "high = max(east)",
+    "span = high - low",
+    "scaled = 0",
+    "if span > 0:",
+    "    scaled = (east[1] - low) / span",
+    "print(scaled)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "line": 1,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 2,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       100
+      ]
+     }
+    },
+    {
+     "line": 3,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       100
+      ],
+      "span": [
+       "int",
+       100
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       100
+      ],
+      "span": [
+       "int",
+       100
+      ],
+      "scaled": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       100
+      ],
+      "span": [
+       "int",
+       100
+      ],
+      "scaled": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 6,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       100
+      ],
+      "span": [
+       "int",
+       100
+      ],
+      "scaled": [
+       "float",
+       1.0
+      ]
+     }
+    },
+    {
+     "line": 7,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       100
+      ],
+      "span": [
+       "int",
+       100
+      ],
+      "scaled": [
+       "float",
+       1.0
+      ]
+     }
+    }
+   ],
+   "output": "1.0"
+  },
+  {
+   "lines": [
+    "east = [0, 100, 0]",
+    "count = len(east)",
+    "mean = sum(east) / count",
+    "total = 0",
+    "for x in east:",
+    "    gap = x - mean",
+    "    total = total + gap ** 2",
+    "variance = total / count",
+    "sd = variance ** 0.5",
+    "print(sd)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "line": 1,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ]
+     }
+    },
+    {
+     "line": 2,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       33.333333333333336
+      ]
+     }
+    },
+    {
+     "line": 3,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       33.333333333333336
+      ],
+      "total": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       33.333333333333336
+      ],
+      "total": [
+       "int",
+       0
+      ],
+      "x": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       33.333333333333336
+      ],
+      "total": [
+       "int",
+       0
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       -33.333333333333336
+      ]
+     }
+    },
+    {
+     "line": 6,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       33.333333333333336
+      ],
+      "total": [
+       "float",
+       1111.1111111111113
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       -33.333333333333336
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       33.333333333333336
+      ],
+      "total": [
+       "float",
+       1111.1111111111113
+      ],
+      "x": [
+       "int",
+       100
+      ],
+      "gap": [
+       "float",
+       -33.333333333333336
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       33.333333333333336
+      ],
+      "total": [
+       "float",
+       1111.1111111111113
+      ],
+      "x": [
+       "int",
+       100
+      ],
+      "gap": [
+       "float",
+       66.66666666666666
+      ]
+     }
+    },
+    {
+     "line": 6,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       33.333333333333336
+      ],
+      "total": [
+       "float",
+       5555.555555555555
+      ],
+      "x": [
+       "int",
+       100
+      ],
+      "gap": [
+       "float",
+       66.66666666666666
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       33.333333333333336
+      ],
+      "total": [
+       "float",
+       5555.555555555555
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       66.66666666666666
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       33.333333333333336
+      ],
+      "total": [
+       "float",
+       5555.555555555555
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       -33.333333333333336
+      ]
+     }
+    },
+    {
+     "line": 6,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       33.333333333333336
+      ],
+      "total": [
+       "float",
+       6666.666666666666
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       -33.333333333333336
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       33.333333333333336
+      ],
+      "total": [
+       "float",
+       6666.666666666666
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       -33.333333333333336
+      ]
+     }
+    },
+    {
+     "line": 7,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       33.333333333333336
+      ],
+      "total": [
+       "float",
+       6666.666666666666
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       -33.333333333333336
+      ],
+      "variance": [
+       "float",
+       2222.222222222222
+      ]
+     }
+    },
+    {
+     "line": 8,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       33.333333333333336
+      ],
+      "total": [
+       "float",
+       6666.666666666666
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       -33.333333333333336
+      ],
+      "variance": [
+       "float",
+       2222.222222222222
+      ],
+      "sd": [
+       "float",
+       47.14045207910317
+      ]
+     }
+    },
+    {
+     "line": 9,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        100,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       33.333333333333336
+      ],
+      "total": [
+       "float",
+       6666.666666666666
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       -33.333333333333336
+      ],
+      "variance": [
+       "float",
+       2222.222222222222
+      ],
+      "sd": [
+       "float",
+       47.14045207910317
+      ]
+     }
+    }
+   ],
+   "output": "47.14045207910317"
+  },
+  {
+   "lines": [
+    "dx = 1",
+    "dy = 0",
+    "weight = 1.0",
+    "part = weight * dx ** 2",
+    "score = (part + dy ** 2) ** 0.5",
+    "print(score)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "values": {
+      "dx": [
+       "int",
+       1
+      ]
+     }
+    },
+    {
+     "line": 1,
+     "values": {
+      "dx": [
+       "int",
+       1
+      ],
+      "dy": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 2,
+     "values": {
+      "dx": [
+       "int",
+       1
+      ],
+      "dy": [
+       "int",
+       0
+      ],
+      "weight": [
+       "float",
+       1.0
+      ]
+     }
+    },
+    {
+     "line": 3,
+     "values": {
+      "dx": [
+       "int",
+       1
+      ],
+      "dy": [
+       "int",
+       0
+      ],
+      "weight": [
+       "float",
+       1.0
+      ],
+      "part": [
+       "float",
+       1.0
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "dx": [
+       "int",
+       1
+      ],
+      "dy": [
+       "int",
+       0
+      ],
+      "weight": [
+       "float",
+       1.0
+      ],
+      "part": [
+       "float",
+       1.0
+      ],
+      "score": [
+       "float",
+       1.0
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "dx": [
+       "int",
+       1
+      ],
+      "dy": [
+       "int",
+       0
+      ],
+      "weight": [
+       "float",
+       1.0
+      ],
+      "part": [
+       "float",
+       1.0
+      ],
+      "score": [
+       "float",
+       1.0
+      ]
+     }
+    }
+   ],
+   "output": "1.0"
+  }
+ ],
+ "constant": [
+  {
+   "lines": [
+    "east = 0",
+    "north = 2",
+    "cm = east * 100",
+    "total = cm ** 2 + north ** 2",
+    "score = total ** 0.5",
+    "print(score)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "values": {
+      "east": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 1,
+     "values": {
+      "east": [
+       "int",
+       0
+      ],
+      "north": [
+       "int",
+       2
+      ]
+     }
+    },
+    {
+     "line": 2,
+     "values": {
+      "east": [
+       "int",
+       0
+      ],
+      "north": [
+       "int",
+       2
+      ],
+      "cm": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 3,
+     "values": {
+      "east": [
+       "int",
+       0
+      ],
+      "north": [
+       "int",
+       2
+      ],
+      "cm": [
+       "int",
+       0
+      ],
+      "total": [
+       "int",
+       4
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "int",
+       0
+      ],
+      "north": [
+       "int",
+       2
+      ],
+      "cm": [
+       "int",
+       0
+      ],
+      "total": [
+       "int",
+       4
+      ],
+      "score": [
+       "float",
+       2.0
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "east": [
+       "int",
+       0
+      ],
+      "north": [
+       "int",
+       2
+      ],
+      "cm": [
+       "int",
+       0
+      ],
+      "total": [
+       "int",
+       4
+      ],
+      "score": [
+       "float",
+       2.0
+      ]
+     }
+    }
+   ],
+   "output": "2.0"
+  },
+  {
+   "lines": [
+    "east = [0, 0, 0]",
+    "low = min(east)",
+    "high = max(east)",
+    "span = high - low",
+    "scaled = 0",
+    "if span > 0:",
+    "    scaled = (east[1] - low) / span",
+    "print(scaled)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "line": 1,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 2,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 3,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       0
+      ],
+      "span": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       0
+      ],
+      "span": [
+       "int",
+       0
+      ],
+      "scaled": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       0
+      ],
+      "span": [
+       "int",
+       0
+      ],
+      "scaled": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 7,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       0
+      ],
+      "span": [
+       "int",
+       0
+      ],
+      "scaled": [
+       "int",
+       0
+      ]
+     }
+    }
+   ],
+   "output": "0"
+  },
+  {
+   "lines": [
+    "east = [0, 0, 0]",
+    "count = len(east)",
+    "mean = sum(east) / count",
+    "total = 0",
+    "for x in east:",
+    "    gap = x - mean",
+    "    total = total + gap ** 2",
+    "variance = total / count",
+    "sd = variance ** 0.5",
+    "print(sd)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "line": 1,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ]
+     }
+    },
+    {
+     "line": 2,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       0.0
+      ]
+     }
+    },
+    {
+     "line": 3,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       0.0
+      ],
+      "total": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       0.0
+      ],
+      "total": [
+       "int",
+       0
+      ],
+      "x": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       0.0
+      ],
+      "total": [
+       "int",
+       0
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       0.0
+      ]
+     }
+    },
+    {
+     "line": 6,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       0.0
+      ],
+      "total": [
+       "float",
+       0.0
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       0.0
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       0.0
+      ],
+      "total": [
+       "float",
+       0.0
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       0.0
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       0.0
+      ],
+      "total": [
+       "float",
+       0.0
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       0.0
+      ]
+     }
+    },
+    {
+     "line": 6,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       0.0
+      ],
+      "total": [
+       "float",
+       0.0
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       0.0
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       0.0
+      ],
+      "total": [
+       "float",
+       0.0
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       0.0
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       0.0
+      ],
+      "total": [
+       "float",
+       0.0
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       0.0
+      ]
+     }
+    },
+    {
+     "line": 6,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       0.0
+      ],
+      "total": [
+       "float",
+       0.0
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       0.0
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       0.0
+      ],
+      "total": [
+       "float",
+       0.0
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       0.0
+      ]
+     }
+    },
+    {
+     "line": 7,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       0.0
+      ],
+      "total": [
+       "float",
+       0.0
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       0.0
+      ],
+      "variance": [
+       "float",
+       0.0
+      ]
+     }
+    },
+    {
+     "line": 8,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       0.0
+      ],
+      "total": [
+       "float",
+       0.0
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       0.0
+      ],
+      "variance": [
+       "float",
+       0.0
+      ],
+      "sd": [
+       "float",
+       0.0
+      ]
+     }
+    },
+    {
+     "line": 9,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "count": [
+       "int",
+       3
+      ],
+      "mean": [
+       "float",
+       0.0
+      ],
+      "total": [
+       "float",
+       0.0
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       0.0
+      ],
+      "variance": [
+       "float",
+       0.0
+      ],
+      "sd": [
+       "float",
+       0.0
+      ]
+     }
+    }
+   ],
+   "output": "0.0"
+  },
+  {
+   "lines": [
+    "dx = 0",
+    "dy = 2",
+    "weight = 0.0",
+    "part = weight * dx ** 2",
+    "score = (part + dy ** 2) ** 0.5",
+    "print(score)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "values": {
+      "dx": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 1,
+     "values": {
+      "dx": [
+       "int",
+       0
+      ],
+      "dy": [
+       "int",
+       2
+      ]
+     }
+    },
+    {
+     "line": 2,
+     "values": {
+      "dx": [
+       "int",
+       0
+      ],
+      "dy": [
+       "int",
+       2
+      ],
+      "weight": [
+       "float",
+       0.0
+      ]
+     }
+    },
+    {
+     "line": 3,
+     "values": {
+      "dx": [
+       "int",
+       0
+      ],
+      "dy": [
+       "int",
+       2
+      ],
+      "weight": [
+       "float",
+       0.0
+      ],
+      "part": [
+       "float",
+       0.0
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "dx": [
+       "int",
+       0
+      ],
+      "dy": [
+       "int",
+       2
+      ],
+      "weight": [
+       "float",
+       0.0
+      ],
+      "part": [
+       "float",
+       0.0
+      ],
+      "score": [
+       "float",
+       2.0
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "dx": [
+       "int",
+       0
+      ],
+      "dy": [
+       "int",
+       2
+      ],
+      "weight": [
+       "float",
+       0.0
+      ],
+      "part": [
+       "float",
+       0.0
+      ],
+      "score": [
+       "float",
+       2.0
+      ]
+     }
+    }
+   ],
+   "output": "2.0"
+  }
+ ],
+ "outlier": [
+  {
+   "lines": [
+    "east = 3",
+    "north = 4",
+    "cm = east * 100",
+    "total = cm ** 2 + north ** 2",
+    "score = total ** 0.5",
+    "print(score)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "values": {
+      "east": [
+       "int",
+       3
+      ]
+     }
+    },
+    {
+     "line": 1,
+     "values": {
+      "east": [
+       "int",
+       3
+      ],
+      "north": [
+       "int",
+       4
+      ]
+     }
+    },
+    {
+     "line": 2,
+     "values": {
+      "east": [
+       "int",
+       3
+      ],
+      "north": [
+       "int",
+       4
+      ],
+      "cm": [
+       "int",
+       300
+      ]
+     }
+    },
+    {
+     "line": 3,
+     "values": {
+      "east": [
+       "int",
+       3
+      ],
+      "north": [
+       "int",
+       4
+      ],
+      "cm": [
+       "int",
+       300
+      ],
+      "total": [
+       "int",
+       90016
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "int",
+       3
+      ],
+      "north": [
+       "int",
+       4
+      ],
+      "cm": [
+       "int",
+       300
+      ],
+      "total": [
+       "int",
+       90016
+      ],
+      "score": [
+       "float",
+       300.0266654815868
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "east": [
+       "int",
+       3
+      ],
+      "north": [
+       "int",
+       4
+      ],
+      "cm": [
+       "int",
+       300
+      ],
+      "total": [
+       "int",
+       90016
+      ],
+      "score": [
+       "float",
+       300.0266654815868
+      ]
+     }
+    }
+   ],
+   "output": "300.0266654815868"
+  },
+  {
+   "lines": [
+    "east = [0, 300, 200, 2000]",
+    "low = min(east)",
+    "high = max(east)",
+    "span = high - low",
+    "scaled = 0",
+    "if span > 0:",
+    "    scaled = (east[1] - low) / span",
+    "print(scaled)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ]
+     }
+    },
+    {
+     "line": 1,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 2,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       2000
+      ]
+     }
+    },
+    {
+     "line": 3,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       2000
+      ],
+      "span": [
+       "int",
+       2000
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       2000
+      ],
+      "span": [
+       "int",
+       2000
+      ],
+      "scaled": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       2000
+      ],
+      "span": [
+       "int",
+       2000
+      ],
+      "scaled": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 6,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       2000
+      ],
+      "span": [
+       "int",
+       2000
+      ],
+      "scaled": [
+       "float",
+       0.15
+      ]
+     }
+    },
+    {
+     "line": 7,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "low": [
+       "int",
+       0
+      ],
+      "high": [
+       "int",
+       2000
+      ],
+      "span": [
+       "int",
+       2000
+      ],
+      "scaled": [
+       "float",
+       0.15
+      ]
+     }
+    }
+   ],
+   "output": "0.15"
+  },
+  {
+   "lines": [
+    "east = [0, 300, 200, 2000]",
+    "count = len(east)",
+    "mean = sum(east) / count",
+    "total = 0",
+    "for x in east:",
+    "    gap = x - mean",
+    "    total = total + gap ** 2",
+    "variance = total / count",
+    "sd = variance ** 0.5",
+    "print(sd)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ]
+     }
+    },
+    {
+     "line": 1,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ]
+     }
+    },
+    {
+     "line": 2,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ]
+     }
+    },
+    {
+     "line": 3,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "int",
+       0
+      ],
+      "x": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "int",
+       0
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       -625.0
+      ]
+     }
+    },
+    {
+     "line": 6,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "float",
+       390625.0
+      ],
+      "x": [
+       "int",
+       0
+      ],
+      "gap": [
+       "float",
+       -625.0
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "float",
+       390625.0
+      ],
+      "x": [
+       "int",
+       300
+      ],
+      "gap": [
+       "float",
+       -625.0
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "float",
+       390625.0
+      ],
+      "x": [
+       "int",
+       300
+      ],
+      "gap": [
+       "float",
+       -325.0
+      ]
+     }
+    },
+    {
+     "line": 6,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "float",
+       496250.0
+      ],
+      "x": [
+       "int",
+       300
+      ],
+      "gap": [
+       "float",
+       -325.0
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "float",
+       496250.0
+      ],
+      "x": [
+       "int",
+       200
+      ],
+      "gap": [
+       "float",
+       -325.0
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "float",
+       496250.0
+      ],
+      "x": [
+       "int",
+       200
+      ],
+      "gap": [
+       "float",
+       -425.0
+      ]
+     }
+    },
+    {
+     "line": 6,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "float",
+       676875.0
+      ],
+      "x": [
+       "int",
+       200
+      ],
+      "gap": [
+       "float",
+       -425.0
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "float",
+       676875.0
+      ],
+      "x": [
+       "int",
+       2000
+      ],
+      "gap": [
+       "float",
+       -425.0
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "float",
+       676875.0
+      ],
+      "x": [
+       "int",
+       2000
+      ],
+      "gap": [
+       "float",
+       1375.0
+      ]
+     }
+    },
+    {
+     "line": 6,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "float",
+       2567500.0
+      ],
+      "x": [
+       "int",
+       2000
+      ],
+      "gap": [
+       "float",
+       1375.0
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "float",
+       2567500.0
+      ],
+      "x": [
+       "int",
+       2000
+      ],
+      "gap": [
+       "float",
+       1375.0
+      ]
+     }
+    },
+    {
+     "line": 7,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "float",
+       2567500.0
+      ],
+      "x": [
+       "int",
+       2000
+      ],
+      "gap": [
+       "float",
+       1375.0
+      ],
+      "variance": [
+       "float",
+       641875.0
+      ]
+     }
+    },
+    {
+     "line": 8,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "float",
+       2567500.0
+      ],
+      "x": [
+       "int",
+       2000
+      ],
+      "gap": [
+       "float",
+       1375.0
+      ],
+      "variance": [
+       "float",
+       641875.0
+      ],
+      "sd": [
+       "float",
+       801.1710179481032
+      ]
+     }
+    },
+    {
+     "line": 9,
+     "values": {
+      "east": [
+       "list",
+       [
+        0,
+        300,
+        200,
+        2000
+       ]
+      ],
+      "count": [
+       "int",
+       4
+      ],
+      "mean": [
+       "float",
+       625.0
+      ],
+      "total": [
+       "float",
+       2567500.0
+      ],
+      "x": [
+       "int",
+       2000
+      ],
+      "gap": [
+       "float",
+       1375.0
+      ],
+      "variance": [
+       "float",
+       641875.0
+      ],
+      "sd": [
+       "float",
+       801.1710179481032
+      ]
+     }
+    }
+   ],
+   "output": "801.1710179481032"
+  },
+  {
+   "lines": [
+    "dx = 3",
+    "dy = 4",
+    "weight = 2.5",
+    "part = weight * dx ** 2",
+    "score = (part + dy ** 2) ** 0.5",
+    "print(score)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "values": {
+      "dx": [
+       "int",
+       3
+      ]
+     }
+    },
+    {
+     "line": 1,
+     "values": {
+      "dx": [
+       "int",
+       3
+      ],
+      "dy": [
+       "int",
+       4
+      ]
+     }
+    },
+    {
+     "line": 2,
+     "values": {
+      "dx": [
+       "int",
+       3
+      ],
+      "dy": [
+       "int",
+       4
+      ],
+      "weight": [
+       "float",
+       2.5
+      ]
+     }
+    },
+    {
+     "line": 3,
+     "values": {
+      "dx": [
+       "int",
+       3
+      ],
+      "dy": [
+       "int",
+       4
+      ],
+      "weight": [
+       "float",
+       2.5
+      ],
+      "part": [
+       "float",
+       22.5
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "dx": [
+       "int",
+       3
+      ],
+      "dy": [
+       "int",
+       4
+      ],
+      "weight": [
+       "float",
+       2.5
+      ],
+      "part": [
+       "float",
+       22.5
+      ],
+      "score": [
+       "float",
+       6.2048368229954285
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "dx": [
+       "int",
+       3
+      ],
+      "dy": [
+       "int",
+       4
+      ],
+      "weight": [
+       "float",
+       2.5
+      ],
+      "part": [
+       "float",
+       22.5
+      ],
+      "score": [
+       "float",
+       6.2048368229954285
+      ]
+     }
+    }
+   ],
+   "output": "6.2048368229954285"
+  }
+ ],
+ "practice": [
+  {
+   "lines": [
+    "data = [2, 5, 8]",
+    "span = max(data) - min(data)",
+    "print(span)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "values": {
+      "data": [
+       "list",
+       [
+        2,
+        5,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "line": 1,
+     "values": {
+      "data": [
+       "list",
+       [
+        2,
+        5,
+        8
+       ]
+      ],
+      "span": [
+       "int",
+       6
+      ]
+     }
+    },
+    {
+     "line": 2,
+     "values": {
+      "data": [
+       "list",
+       [
+        2,
+        5,
+        8
+       ]
+      ],
+      "span": [
+       "int",
+       6
+      ]
+     }
+    }
+   ],
+   "output": "6"
+  },
+  {
+   "lines": [
+    "data = [2, 5, 8]",
+    "low = min(data)",
+    "high = max(data)",
+    "span = high - low",
+    "scaled = 0",
+    "if span > 0:",
+    "    scaled = (data[1] - low) / span",
+    "print(scaled)"
+   ],
+   "steps": [
+    {
+     "line": 0,
+     "values": {
+      "data": [
+       "list",
+       [
+        2,
+        5,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "line": 1,
+     "values": {
+      "data": [
+       "list",
+       [
+        2,
+        5,
+        8
+       ]
+      ],
+      "low": [
+       "int",
+       2
+      ]
+     }
+    },
+    {
+     "line": 2,
+     "values": {
+      "data": [
+       "list",
+       [
+        2,
+        5,
+        8
+       ]
+      ],
+      "low": [
+       "int",
+       2
+      ],
+      "high": [
+       "int",
+       8
+      ]
+     }
+    },
+    {
+     "line": 3,
+     "values": {
+      "data": [
+       "list",
+       [
+        2,
+        5,
+        8
+       ]
+      ],
+      "low": [
+       "int",
+       2
+      ],
+      "high": [
+       "int",
+       8
+      ],
+      "span": [
+       "int",
+       6
+      ]
+     }
+    },
+    {
+     "line": 4,
+     "values": {
+      "data": [
+       "list",
+       [
+        2,
+        5,
+        8
+       ]
+      ],
+      "low": [
+       "int",
+       2
+      ],
+      "high": [
+       "int",
+       8
+      ],
+      "span": [
+       "int",
+       6
+      ],
+      "scaled": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 5,
+     "values": {
+      "data": [
+       "list",
+       [
+        2,
+        5,
+        8
+       ]
+      ],
+      "low": [
+       "int",
+       2
+      ],
+      "high": [
+       "int",
+       8
+      ],
+      "span": [
+       "int",
+       6
+      ],
+      "scaled": [
+       "int",
+       0
+      ]
+     }
+    },
+    {
+     "line": 6,
+     "values": {
+      "data": [
+       "list",
+       [
+        2,
+        5,
+        8
+       ]
+      ],
+      "low": [
+       "int",
+       2
+      ],
+      "high": [
+       "int",
+       8
+      ],
+      "span": [
+       "int",
+       6
+      ],
+      "scaled": [
+       "float",
+       0.5
+      ]
+     }
+    },
+    {
+     "line": 7,
+     "values": {
+      "data": [
+       "list",
+       [
+        2,
+        5,
+        8
+       ]
+      ],
+      "low": [
+       "int",
+       2
+      ],
+      "high": [
+       "int",
+       8
+      ],
+      "span": [
+       "int",
+       6
+      ],
+      "scaled": [
+       "float",
+       0.5
+      ]
+     }
+    }
+   ],
+   "output": "0.5"
+  }
+ ]
+}

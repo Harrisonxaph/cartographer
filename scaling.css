@@ -1,0 +1,185 @@
+.lab {
+  grid-template-columns: minmax(0, 1.8fr) minmax(345px, 1fr);
+}
+.row {
+  padding-bottom: 3px;
+}
+#methods {
+  padding: 6px 22px 10px;
+}
+#methods [aria-pressed="true"] {
+  color: var(--cyan);
+  background: #163649;
+  border-color: #34738a;
+}
+#charts {
+  flex: 1;
+  display: grid;
+  align-content: space-evenly;
+  gap: 14px;
+  padding: 8px 22px;
+}
+.panel {
+  padding: 15px 18px;
+  background: linear-gradient(110deg, #142440, #0d182d);
+  border-radius: 12px;
+  border: 1px solid #293d5d;
+}
+.panel h3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 16px;
+  margin: 0 0 10px;
+  gap: 6px;
+}
+.panel strong {
+  font: 600 14px monospace;
+  color: var(--gold);
+}
+.barline {
+  display: grid;
+  grid-template-columns: 16px 1fr 105px;
+  align-items: center;
+  gap: 10px;
+  font: 16px/2 monospace;
+}
+.barline output {
+  text-align: right;
+}
+.track {
+  height: 13px;
+  border-radius: 4px;
+  background: repeating-linear-gradient(
+    90deg,
+    #081427 0 calc(25% - 1px),
+    #304461 calc(25% - 1px) 25%
+  );
+}
+.track i {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #2985ac, var(--cyan));
+  transition: width 0.25s;
+}
+.barline:last-child .track i {
+  background: linear-gradient(90deg, #775acb, var(--purple));
+}
+.barline:nth-child(2),
+#docks tr:first-child th {
+  color: var(--cyan);
+}
+.barline:last-child,
+#docks tr:last-child th {
+  color: var(--purple);
+}
+#verdict {
+  margin: 8px 22px 18px;
+  color: #c7d8f3;
+}
+#map {
+  display: block;
+  max-height: 210px;
+  width: 100%;
+  margin: 12px auto;
+}
+#map text {
+  font: 12px monospace;
+  fill: #bdd0ea;
+  text-anchor: middle;
+  paint-order: stroke;
+  stroke: #101b30;
+  stroke-width: 3px;
+}
+table {
+  width: 100%;
+  table-layout: fixed;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+th,
+td {
+  padding: 5px 2px;
+}
+#docks input {
+  padding: 6px;
+  font-size: 16px;
+}
+#weight {
+  width: 100%;
+  display: block;
+  accent-color: var(--cyan);
+}
+#weightValue,
+#mini {
+  color: var(--gold);
+}
+#task,
+#example {
+  margin: 12px 0;
+}
+#code {
+  font-size: clamp(12px, 3.55vw, 16px);
+  padding: 10px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .track i {
+    transition: none;
+  }
+}
+@media (max-width: 850px) {
+  .lab {
+    grid-template-columns: 100%;
+  }
+}
+@media (max-width: 560px) {
+  #charts {
+    padding: 4px 10px;
+    gap: 9px;
+  }
+  .panel {
+    padding: 10px;
+  }
+  .panel h3 {
+    font-size: 14px;
+    margin-bottom: 4px;
+  }
+  .panel strong {
+    font-size: 12px;
+  }
+  .barline {
+    grid-template-columns: 12px 1fr 85px;
+    gap: 6px;
+    font-size: 14px;
+  }
+  #methods {
+    padding: 4px 10px 9px;
+  }
+  #methods button {
+    font-size: 14px;
+  }
+  #verdict {
+    margin: 8px 12px 13px;
+  }
+}
+#settings {
+  padding: 0 22px 4px;
+  font: 13px monospace;
+  color: #b5c8e5;
+}
+caption,
+#overlap {
+  color: #c3d6ec;
+  font-size: 14px;
+  text-align: left;
+}
+#overlap {
+  color: var(--gold);
+}
+@media (max-width: 560px) {
+  #settings {
+    padding: 3px 12px;
+    font-size: 12px;
+  }
+}

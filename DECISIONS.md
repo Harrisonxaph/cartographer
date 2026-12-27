@@ -16,3 +16,7 @@
 - Use passes with a shared origin to separate endpoint proximity from directional agreement. Keep the metre gap visible in both views. The unit view never overwrites experimental measurements.
 - Represent undefined directions with null in live calculations and None in teaching examples. Verify zero and nonzero branches with real CPython and NumPy. Use a developer-only exhaustive comparison rather than caching a large lookup table.
 - Share storage code for Cases 003 and 004 without migrating or combining existing case backups.
+
+- Use physical coordinates for the starting comparison. Changing just one axis to centimetres deliberately breaks physical distance. Converting back to shared units restores the intended physical question. Independently scaling both axes answers a different question.
+- Keep the two unit panels visible for every experiment. Give each panel a labelled local scale so small scores remain readable. Declare ties explicitly.
+- Keep the reference observation outside the candidate set. Log the full settings of each experiment so an outlier effect can be separated from a weight change. No K-nearest-neighbour model is introduced.

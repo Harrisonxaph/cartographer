@@ -14,7 +14,7 @@ Future boundaries include an isolated trace provider, pure transformation stages
 
 distance.html uses the shared styles and service worker. routes.js owns the finite coordinate domain, pure measurement and trace functions and exercise grammar. distance.js maps inputs to a new four-number array, recomputes lengths, resets the conceptual trace on coordinate changes and renders SVG and a numeric table. It retains full precision until formatting. The immutable initial coordinates remain separate. Emphasis changes leave the two computed lengths intact.
 
-The cartographer-distance-v1 localStorage entry and export store ordered endpoints, emphasis, example and task indices, guided results, drafts, assistance, attempts and edit history. A separate schema prevents changing or overwriting Case 001 progress. The two small teaching pages share no learner state. Cases 002 through 004 share a playback controller. The shared service worker now precaches all four entry points with version 004-v1.
+The cartographer-distance-v1 localStorage entry and export store ordered endpoints, emphasis, example and task indices, guided results, drafts, assistance, attempts and edit history. A separate schema prevents changing or overwriting Case 001 progress. The two small teaching pages share no learner state. Cases 002 through 005 share a playback controller. The shared service worker now precaches all five entry points with version 005-v1.
 
 ## Vector page
 
@@ -28,4 +28,10 @@ camera.js projects world coordinates into one SVG and overlays three accessible 
 
 cosine.js validates the experimental pair, calculates the comparison and supplies fixed trace frames and task checks. similarity.js binds numeric edits, presets and marker input to a fresh pair. It records both arrays before and after each change. View switching does not affect the measurements or restart a trace. The app redraws a small SVG on edits and resize, with native controls at the same projected coordinates. No animation loop runs when idle.
 
-case-store.js provides shared persistence and import validation for Cases 003 and 004. Each supplies its own schema check and restore callback. Existing vector backups retain their key and shape. cartographer-similarity-v1 stores the experiment, view, history, guided examples, task, help, answers and attempts. JSON restores validate both current and historical coordinates before replacing the case. Logs remain local. The numerical reference generator uses NumPy in development. Its small recording is cached. The exhaustive test data is generated in memory and never shipped.
+case-store.js provides shared persistence and import validation for Cases 003 through 005. Each supplies its own schema check and restore callback. Existing vector backups retain their key and shape. cartographer-similarity-v1 stores the experiment, view, history, guided examples, task, help, answers and attempts. JSON restores validate both current and historical coordinates before replacing the case. Logs remain local. The numerical reference generator uses NumPy in development. Its small recording is cached. The exhaustive test data is generated in memory and never shipped.
+
+## Scaling page
+
+scalers.js validates a frozen reference configuration or experiment copy, constructs both unit representations, computes per-column statistics independently and returns transformed rows, gaps, weighted scores and ties. scaling.js binds the map, charts, row tables and walkthroughs to the same snapshot. The map always consumes physical dock positions. A method, weight or reference edit cannot move a dock. Reset restores the original configuration while retaining the attempt and experiment logs.
+
+Case 005 uses workshop.js and case-store.js. The cartographer-scaling-v1 export includes method index, weight, reference flag, experimental docks, guided examples, tasks, attempts and full before-and-after settings. On import, inputs are validated before recomputing derived scores. Recorded Python line results are cached with the lesson. The separate scaler_cases.json file is a development fixture excluded from the offline shell.

@@ -1,6 +1,16 @@
 # Build 08 · Catalogue 19
 
-M0 and M1 merged in PR 1. M2 merged in PR 2. M3 merged in PR 3. M4 Similarity Engine is the current change. M5–M15 remain planned. No deployment or model download.
+M0 and M1 merged in PR 1. M2 merged in PR 2. M3 merged in PR 3. M4 merged in PR 4. M5 Scaling Laboratory is the current change. M6–M15 remain planned. No deployment or model download.
+
+## Case 005 review
+
+The physical map stays fixed while the starting raw scores flip the nearest dock from A to B after a single unit conversion. Both independent scalers remove the unit effect and turn that example into a tie. A weight of four changes the physical panel to a tie before scaling. A distant reference demonstrates outlier sensitivity without adding a candidate.
+
+Checked 374,556 panel configurations against NumPy and scikit-learn column fixtures. Verified twelve CPython traces and six practice contracts. Earlier numerical suites passed and the four regenerated reference recordings matched merged main byte for byte.
+
+Chromium and WebKit passed the updated five-case suite. Verified bar lengths at seven widths, raw and scaled rankings, overlapping coordinates, outlier and weight effects, constant columns, trace playback, assisted repair, invalid import rejection, resume and offline navigation. Touch switching used emulated mobile viewports.
+
+Inspected [desktop](screenshots/docks.jpg) and [mobile](screenshots/docks-mobile.jpg) screenshots. The charts have independent maxima, so compare lengths within one panel only. The bounded exercise checker can reject equivalent Python. Physical Apple devices, assistive technology, long-session storage growth and beginner learning outcomes remain unverified. Next is M6 Nearest Neighbours.
 
 ## Case 004 review
 
@@ -8,7 +18,7 @@ Compared all 28,561 ordered pairs in the allowed domain against NumPy 2.3.5. Eig
 
 Chromium and WebKit passed the updated four-case suite. Verified both views at seven widths, offline navigation, marker geometry, pointer and keyboard input, touch switching, zero guards, guided playback, hints, invalid backup rejection and resume. The browser test now steps through the final print in the seven-line normalisation example.
 
-Inspected [desktop](screenshots/passes.jpg) and [mobile](screenshots/passes-mobile.jpg) screenshots. Moved axis labels away from unit tips. Fixed negative zero in component products during reference testing. Close or identical tips can still overlap. Numeric inputs remain available. No live learner-code execution. The checker recognises the requested instruction forms only. The visual comparison uses a small integer domain and is exploratory. Physical iOS, VoiceOver, long histories and learner comprehension remain unverified. Next is M5 Scaling Laboratory.
+Inspected [desktop](screenshots/passes.jpg) and [mobile](screenshots/passes-mobile.jpg) screenshots. Moved axis labels away from unit tips. Fixed negative zero in component products during reference testing. Close or identical tips can still overlap. Numeric inputs remain available. No live learner-code execution. The checker recognises the requested instruction forms only. The visual comparison uses a small integer domain and is exploratory. Physical iOS, VoiceOver, long histories and learner comprehension remain unverified.
 
 ## Case 003 review
 

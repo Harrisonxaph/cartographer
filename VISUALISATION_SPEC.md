@@ -21,3 +21,9 @@ Only the 3D surface captures camera gestures. One contact orbits. Two contacts p
 Map the origin to the centre, east right and north up. Use one scale for both axes. The raw grid spans −6 to 6 m per axis, with a dashed 2 m reference circle. Dragging a tip uses pointer displacement divided by pixels per metre, snapped to integers and clamped. Arrow keys move one metre. A dashed segment connects the two raw endpoints. Draw the smaller angle only when defined.
 
 In the unit view a radius represents one unitless length. Hide each undefined direction and show its status in text. Keep raw edits in the table so dragging a unit vector never silently changes magnitude. Show the original endpoint gap in metres for comparison. Overlapping markers remain accessible via the inputs. No perspective or dimensionality reduction is involved.
+
+## Scaling comparison
+
+Use equal map spacing for physical east and north in metres. Render map coordinates as (74 + 26x, 172 − 26y) within a 310 × 208 SVG view box. Never move a physical marker when changing numerical units. The optional distant reference lies outside the map. A shared-position note identifies coincident rows, with all coordinates retained in the table.
+
+Each chart independently maps zero to the left edge and its maximum score to the right edge. When both scores vanish, draw two zero-width bars. Compare lengths within one chart only. Print every score and mark the nearest or a tie in text. Raw metre scores carry m only at equal weights. Respect reduced motion. Provide input, transformed value and statistic tables for nonvisual inspection.
