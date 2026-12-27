@@ -101,3 +101,18 @@ Checked reference examples, Node assertions and offline Chromium and WebKit emul
 Import bounded CSV, JSON and text in page memory. Compare Python feature selection, scaling, PCA, clustering and ranking. Offline tests checked replacement errors, clearing, no requests and no marker in local storage. Exports include source data.
 
 Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.
+
+## Integration and release decision
+
+Ready for stacked code review. Hold public release pending physical device and accessibility qualification. No merge or deployment performed.
+
+- Cases 006–015 add 20 trusted CPython walkthroughs and 40 practice tasks. Regeneration matched each committed recording. Fixed-form checks can reject equivalent Python and cannot prove independent implementation.
+- All ten case Node suites passed. Python comparisons included KNN regression, K-means inertia, DBSCAN membership, distance contrast, PCA loss and coordinates up to sign, and exact cosine retrieval. A 300-row synthetic density calculation took about 35–58 ms in observed Node runs. These are development host timings.
+- Browser checks ran per case during the stack in Chromium and WebKit with reduced motion, seven emulated widths, offline origin shutdown, trace stepping, assistance boundaries, export, restore and resume. Reviewed mobile and desktop captures. The original cases also passed the full legacy browser suite. No physical iOS, VoiceOver, sustained memory pressure, device frame-time or learner-outcome verification.
+- Recorded model and projection outputs limit the scope of experiments. No live text encoder, arbitrary code execution or automatic competency award. Source removal clears the displayed experiment and report. Downloaded files remain the learner’s responsibility.
+
+## M15 · Independent AI Engineering
+
+Capture an unfamiliar source and four controlled changes. Submit Python, distance arithmetic, debugging, projection loss and transfer evidence for human review across four tracks. Add numerical audits and 3D keyboard controls. Hold release for physical device and assistive checks.
+
+Checked reference examples, Node assertions and offline Chromium and WebKit emulation across seven widths. Physical iOS remains unverified.

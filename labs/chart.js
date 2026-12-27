@@ -24,7 +24,40 @@ export function displayPlots(parent, plots, selected, onPick, camera) {
       "aria-label",
       plot.caption + ". Use the point inspector below for values.",
     );
-    if (plot.space) c.className = "space";
+    if (plot.space) {
+      c.className = "space";
+      c.tabIndex = 0;
+      c.setAttribute(
+        "aria-label",
+        plot.caption +
+          ". Arrow keys orbit. Shift and arrows pan. Plus and minus zoom. Home resets.",
+      );
+      c.onkeydown = (e) => {
+        const x =
+            Number(e.key === "ArrowRight") - Number(e.key === "ArrowLeft"),
+          y = Number(e.key === "ArrowDown") - Number(e.key === "ArrowUp");
+        if (x || y) {
+          if (e.shiftKey) {
+            camera.x += x * 16;
+            camera.y += y * 16;
+          } else {
+            camera.yaw += x * 0.2;
+            camera.pitch = Math.max(
+              -1.5,
+              Math.min(1.5, camera.pitch - y * 0.2),
+            );
+          }
+          queue();
+        } else if (["+", "=", "-", "Home"].includes(e.key))
+          document
+            .getElementById(
+              e.key === "Home" ? "home" : e.key === "-" ? "out" : "zoom",
+            )
+            .click();
+        else return;
+        e.preventDefault();
+      };
+    }
     let pixels = [],
       moved = false;
     function draw() {
@@ -90,7 +123,7 @@ export function displayPlots(parent, plots, selected, onPick, camera) {
         for (let j = 0; j < 2; j++) {
           const [a, b] = extent[j],
             step = plot.tick || 10 ** Math.floor(Math.log10((b - a || 1) / 2));
-          if (Math.abs(a / step)>1e14 || (b - a) / step > 30) continue;
+          if (Math.abs(a / step) > 1e14 || (b - a) / step > 30) continue;
           for (let t = Math.ceil(a / step); t <= Math.floor(b / step); t++) {
             const v = t * step;
             const [x, y] = pos([v, v]);

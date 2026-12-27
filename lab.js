@@ -5,7 +5,7 @@ import { catalog } from "./catalog.js";
 const $ = (id) => document.getElementById(id),
   put = (id, v) => ($(id).textContent = v);
 const n = Number(new URLSearchParams(location.search).get("case")) || 6;
-if (!catalog[n]) throw Error("Unknown case");
+if (!Number.isInteger(n) || n < 6 || !catalog[n]) location.replace("./");
 const number = String(n).padStart(3, "0");
 const { lesson } = await import("./labs/" + n + ".js");
 const { examples, tasks } = await (await fetch("./labs/" + n + ".json")).json();

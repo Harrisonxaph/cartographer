@@ -37,3 +37,9 @@ scalers.js validates a frozen reference configuration or experiment copy, constr
 Case 005 uses workshop.js and case-store.js. The cartographer-scaling-v1 export includes method index, weight, reference flag, experimental docks, guided examples, tasks, attempts and full before-and-after settings. On import, inputs are validated before recomputing derived scores. Recorded Python line results are cached with the lesson. The separate scaler_cases.json file is a development fixture excluded from the offline shell.
 
 Case 006 onwards uses lab.html?case=N. The catalog drives module loading. Each module returns plot instructions, a selection explanation, numerical rows and an exportable result. Only the HTML cache key ignores query parameters. Canvas renders points together with equal axis scale and a separate DOM table. Python capture runs trusted, small repository examples only. Keep functions single-level in traces. Fixed-form practice cannot establish unaided mastery.
+
+## Investigation lifecycle
+
+M14 and M15 share the same in-memory source and analysis module within their own page. Only numerical settings enter the experiment history. The data importer uses plain DOM text nodes for untrusted strings. All clustering uses the selected, transformed matrix before projection. A symmetric Jacobi eigensolver on at most 12 columns finds the two principal directions. Loss is the fraction of total centred sum of squares discarded by the map. A zero denominator has no fraction. Rank ties preserve row order.
+
+Capture stores settings, original selected row, feature names, ranked neighbours, assignments, axes and loss. A comparison qualifies only when every other setting including selected row matches the baseline. Reports include one source copy. Human evaluation is separate. No private source is sent to a service.

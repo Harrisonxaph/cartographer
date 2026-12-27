@@ -14,7 +14,7 @@ From this directory run `python -m http.server 8000 --bind 127.0.0.1` and visit 
 
 Wait for the first successful service worker installation before disconnecting. Use the same origin and path. Private mode, storage limits and eviction can remove progress or the offline cache. Export JSON before clearing site data. Exports contain typed answers. Import replaces local work. No sync or telemetry.
 
-See [the roadmap](ROADMAP.md), [testing guide](TESTING.md) and [current status](PROGRESS.md). M0 through M14 are included.
+See [the roadmap](ROADMAP.md), [testing guide](TESTING.md) and [current status](PROGRESS.md). M0 through M15 are included.
 
 ## [Case 002 · Distance Laboratory](distance.html)
 
@@ -53,3 +53,14 @@ Use the case selector to revisit earlier work. Each lesson has a recorded Python
 - [Case 012 · Language Universe](lab.html?case=12)
 - [Case 013 · Semantic Search](lab.html?case=13)
 - [Case 014 · Personal Data Universe](lab.html?case=14)
+- [Case 015 · Independent AI Engineering](lab.html?case=15)
+
+## Complete an investigation
+
+Use one case per 10–20 minute session. The last case can span several sessions if you keep notes. In Case 015, open **Local file & features**. Bring unfamiliar observations, choose columns, select a row and capture a baseline in the report below the graph. Restore that baseline between experiments. Compare the ranking metric, scaling, projection and cluster setting one at a time. Explain the distances, lost information and any debugging help. Export the report for a human reviewer.
+
+Use the observation selector and table as alternatives to tapping dots. On a focused 3D canvas, arrows orbit, Shift and arrows pan, plus and minus zoom and Home resets. A flat mode is available in both spatial field labs.
+
+Case logbooks stay on this device. Download practice backups separately. Personal sources, report drafts and captured runs live in page memory only. Save a draft for reference before leaving or replacing a file. Draft JSON is a reading copy with no automatic restore. Experiment and investigation downloads contain original data.
+
+Cases 011–013 use recorded fits and embeddings. See TECHNOLOGY_REGISTER.md for optional reproduction. Search offers five fixed intents. No live model download, arbitrary Python interpreter or generated answers are required.
