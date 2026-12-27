@@ -1,3 +1,4 @@
+import { tokens } from "./practice.js";
 export const original = Object.freeze({
   docks: Object.freeze([Object.freeze([1, 0]), Object.freeze([0, 2])]),
   method: 0,
@@ -370,7 +371,6 @@ export function check(i, answer) {
     return answer.trim().toLowerCase() === goal.toLowerCase()
       ? ""
       : tasks[i][2];
-  const tokens = (s) => (s.match(/[a-zA-Z_]+|[0-9]+|[^ \t]/g) || []).join(" ");
   const lines = answer.trimEnd().split("\n"),
     target = goal.split("\n");
   for (let j = 0; j < target.length; j++) {

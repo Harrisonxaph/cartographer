@@ -63,3 +63,7 @@ python -B labs/verify.py 6 7 8 9 10 11 12 13 14 15
 The cross-check uses scikit-learn and NumPy as independent references. M12 tests reconstruct all recorded map coordinates, allowing sign conventions in independent PCA checks. M14 and M15 exercise a valid import, failed replacement, absence of outbound requests, deletion and local-storage marker checks. The final case requires a five-run controlled report before export. Synthetic form values exercise controls only.
 
 Performance targets for release review are a sub-250 ms calculation for a 300-row density scan and a sub-100 ms response for a typical camera gesture on target devices. Check memory pressure with a full-width table and the maximum permitted file. The Node timing measures calculation only. Check both phones and tablets with screen readers, large type, external keyboard, reduced motion, pinch, interrupted touches, stale caches and browser back/forward navigation. Record results before distribution.
+
+## M16 release regressions
+
+Run python -B labs/release.py from the repository root. It serves only /cartographer/, primes the optional interpreter, shuts the origin down and checks both browser engines. It tests split comparison operators, real runtime errors, interruption, recovery, small distances, cross-case rejection, session recovery, downloaded draft replay and deletion. Inspect /tmp/chromium-python.png and /tmp/webkit-report.png. The local route test cannot verify the GitHub account’s publication settings. Check the remote URL independently once Pages is enabled.

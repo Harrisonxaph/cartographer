@@ -1,3 +1,4 @@
+import { tokens } from "./practice.js";
 import { workshop } from "./workshop.js";
 import { caseStore } from "./case-store.js";
 import { displayPlots, colors } from "./labs/chart.js";
@@ -47,8 +48,6 @@ function check(i, answer) {
     return answer.trim().toLowerCase() === goal.toLowerCase()
       ? ""
       : tasks[i][2];
-  const tokens = (s) =>
-    (s.match(/"[^"]*"|'[^']*'|\w+|[^ \t]/g) || []).join(" ");
   const lines = answer.trimEnd().split("\n"),
     target = goal.split("\n");
   for (let j = 0; j < target.length; j++) {
@@ -57,6 +56,14 @@ function check(i, answer) {
     if (line.match(/^\s*/)[0] !== target[j].match(/^\s*/)[0])
       return (
         msg + "Check the indentation. Use four spaces for each block level."
+      );
+    if (
+      tokens(line) !== tokens(target[j]) &&
+      /(?:[<>=!]\s+=|\*\s+\*|\/\s+\/)/.test(line)
+    )
+      return (
+        msg +
+        "Keep both parts of a Python operator together, for example <= or **."
       );
     if (tokens(line) !== tokens(target[j]))
       return (
@@ -312,6 +319,7 @@ $("export").onclick = () =>
   );
 window.addEventListener("pageshow", () => graph?.draw());
 lesson.mount?.({
+  validate,
   clearHistory: () => {
     state.history = [];
     put("changes", "");

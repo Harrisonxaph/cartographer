@@ -1,3 +1,4 @@
+import { tokens } from "./practice.js";
 export const start = Object.freeze([2, 3, 5, 7]);
 export const validPoint = (p) =>
   Array.isArray(p) &&
@@ -212,8 +213,6 @@ export function check(i, answer) {
     return answer.trim().toUpperCase() === expected ? "" : tasks[i][2];
   const lines = answer.trimEnd().split("\n"),
     goal = expected.split("\n");
-  const tokens = (line) =>
-    (line.match(/[a-zA-Z_]+|[0-9]+|[^ \t]/g) || []).join(" ");
   for (let j = 0; j < goal.length; j++) {
     const prefix = "Line " + (j + 1) + " · ";
     const line = lines[j] || "";

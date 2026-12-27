@@ -1,5 +1,9 @@
 export const fmt = (x) =>
-  Number.isFinite(x) ? String(+x.toFixed(4)) : "undefined";
+  !Number.isFinite(x)
+    ? "undefined"
+    : x !== 0 && Math.abs(x) < 0.001
+      ? String(+x.toPrecision(6))
+      : String(+x.toFixed(4));
 export const vec = (v) => "[" + v.map(fmt).join(", ") + "]";
 export function matrix(X) {
   if (

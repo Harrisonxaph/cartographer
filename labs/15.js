@@ -1,4 +1,5 @@
-import { lesson as personal, isSample } from "./14.js";
+import { parse } from "./import.js";
+import { lesson as personal, isSample, sample, analyse } from "./14.js";
 import { fmt, vec } from "./math.js";
 const tracks = [
   "Python programming",
@@ -78,7 +79,7 @@ export const lesson = {
   mount(api) {
     const host = document.getElementById("extension");
     host.innerHTML =
-      '<section><div class="eyebrow">FIELD REPORT</div><h2>Independent investigation</h2><p>Load a new file via Local file &amp; features. Capture your starting configuration, then return to it between trials. Keep the same row selected. Changing source clears your report. Drafts are local JSON downloads for reference.</p><div class="controls"><button id="capture">Capture run</button><button id="baseline">Restore baseline</button><button id="undo">Undo last run</button></div><p id="needs" role="status"></p><pre id="runs"></pre><form id="report"></form></section>';
+      '<section><div class="eyebrow">FIELD REPORT</div><h2>Independent investigation</h2><p>Load a new file via Local file &amp; features. Capture your starting configuration, then return to it between trials. Keep the same row selected. Changing source clears your report. This tab temporarily saves your report and source for reloads. Download a draft before closing the tab. Remove data clears the tab copy.</p><label>Restore a downloaded draft<input id="restoreDraft" type="file" accept=".json"></label><p id="draftStatus" role="status"></p><div class="controls"><button id="capture">Capture run</button><button id="baseline">Restore baseline</button><button id="undo">Undo last run</button></div><p id="needs" role="status"></p><pre id="runs"></pre><form id="report"></form></section>';
     const form = host.querySelector("form"),
       get = (id) => host.querySelector("#" + id);
     const inputs = {};
@@ -160,14 +161,48 @@ export const lesson = {
     }
     get("capture").onclick = () => {
       records.push(snapshot(...api.read()));
+      remember();
       update();
     };
     get("undo").onclick = () => {
       records.pop();
+      remember();
       update();
     };
     get("baseline").onclick = () =>
       api.change(records[0].settings, "Restore baseline");
+    const storageKey = "cartographer-report-015-v1";
+    const status = get("draftStatus");
+    function documentData(draft) {
+      const [current, r] = api.read();
+      return {
+        version: 1,
+        caseId: 15,
+        draft,
+        sample: isSample(),
+        source: r.source,
+        records,
+        current,
+        levels,
+        answers: Object.fromEntries(
+          Object.entries(inputs).map(([key, box]) => [key, box.value]),
+        ),
+        selfReview: Object.fromEntries(
+          tracks.map((t, i) => [t, ratings[i].value]),
+        ),
+        review: "Pending independent review. Python was not executed.",
+      };
+    }
+    function remember() {
+      try {
+        sessionStorage.setItem(storageKey, JSON.stringify(documentData(true)));
+        status.textContent = "Draft saved in this tab.";
+      } catch {
+        status.textContent =
+          "Tab storage unavailable. Download a draft before leaving.";
+      }
+    }
+    form.addEventListener("input", remember);
     function save(draft) {
       const [p, r] = api.read();
       const answers = Object.fromEntries(
@@ -184,19 +219,7 @@ export const lesson = {
         return;
       }
       api.download(
-        {
-          version: 1,
-          draft,
-          source: r.source,
-          records,
-          answers,
-          current: p,
-          selfReview: Object.fromEntries(
-            tracks.map((t, i) => [t, ratings[i].value]),
-          ),
-          levels,
-          review: "Pending independent review. Python was not executed.",
-        },
+        documentData(draft),
         draft ? "field-draft" : "investigation",
       );
       get("review").textContent =
@@ -207,14 +230,90 @@ export const lesson = {
       e.preventDefault();
       save(false);
     };
-    personal.mount({
+    const replace = personal.mount({
       ...api,
       onSource: () => {
         records = [];
         form.reset();
+        status.textContent = "";
+        try {
+          sessionStorage.removeItem(storageKey);
+        } catch {
+          status.textContent = "Cannot access tab storage.";
+        }
         get("review").textContent = "";
         update();
       },
+    });
+    function restore(d) {
+      if (
+        d.version !== 1 ||
+        d.draft !== true ||
+        (d.caseId !== undefined && d.caseId !== 15) ||
+        typeof d.source?.raw !== "string" ||
+        !Array.isArray(d.records) ||
+        d.records.length > 16
+      )
+        throw Error();
+      const source =
+        d.sample === true ? sample : parse(d.source.raw, d.source.format);
+      if (source === sample && d.records.length) throw Error();
+      for (const key of Object.keys(inputs))
+        if (typeof d.answers[key] !== "string" || d.answers[key].length > 5000)
+          throw Error();
+      for (const t of tracks)
+        if (!["", ...levels.map((_, i) => String(i))].includes(d.selfReview[t]))
+          throw Error();
+      function validate(p) {
+        api.validate(p);
+        if (
+          !source.X[p.id] ||
+          source.names.filter((_, i) => p.mask & (1 << i)).length < 2
+        )
+          throw Error();
+      }
+      validate(d.current);
+      // Recompute from the original rows instead of trusting imported results.
+      const recovered = d.records.map(({ settings }) => {
+        validate(settings);
+        return snapshot(settings, analyse(source, settings));
+      });
+      replace(source);
+      api.change(d.current);
+      records = recovered;
+      for (const [key, box] of Object.entries(inputs))
+        box.value = d.answers[key];
+      ratings.forEach((box, i) => (box.value = d.selfReview[tracks[i]]));
+      update();
+      remember();
+      status.textContent = "Draft restored.";
+    }
+    get("restoreDraft").onchange = async (e) => {
+      const file = e.target.files[0];
+      e.target.value = "";
+      if (!file) return;
+      try {
+        if (file.size > 2000000) throw Error();
+        restore(JSON.parse(await file.text()));
+      } catch {
+        status.textContent =
+          "Invalid investigation draft. Check the file and case.";
+      }
+    };
+    try {
+      const saved = sessionStorage.getItem(storageKey);
+      if (saved) restore(JSON.parse(saved));
+    } catch {
+      status.textContent =
+        "Could not recover this tab. Restore your downloaded draft.";
+    }
+    window.addEventListener("pagehide", () => {
+      if (
+        !isSample() ||
+        Object.values(inputs).some((b) => b.value) ||
+        ratings.some((b) => b.value)
+      )
+        remember();
     });
     update();
   },

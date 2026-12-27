@@ -13,7 +13,11 @@ export function caseStore({
 }) {
   const key = "cartographer-" + name + "-v1";
   const index = (x, n) => Number.isInteger(x) && x >= 0 && x < n;
-  function restore(s) {
+  function restore(s, local = false) {
+    // Legacy local records already live under a case-specific key.
+    // Unidentified files cannot distinguish the two investigation labs.
+    if (s?.caseId !== name && !(local && s?.caseId === undefined))
+      throw Error();
     const each = (arr, test) =>
       Array.isArray(arr) && arr.length === tasks.length && arr.every(test);
     if (
@@ -31,11 +35,16 @@ export function caseStore({
           index(a.task, tasks.length) &&
           typeof a.answer === "string" &&
           typeof a.assisted === "boolean" &&
-          a.ok === !check(a.task, a.answer),
+          typeof a.ok === "boolean",
       ) ||
       !Array.isArray(s.history)
     )
       throw Error();
+    // Retain attempts under revised grading rules, without stale credit.
+    s.attempts = s.attempts.map((a) => ({
+      ...a,
+      ok: !check(a.task, a.answer),
+    }));
     validate(s.p);
     for (const h of s.history) {
       if (typeof h.label !== "string") throw Error();
@@ -45,11 +54,11 @@ export function caseStore({
     for (const k of Object.keys(state)) state[k] = s[k];
   }
   try {
-    restore(JSON.parse(localStorage.getItem(key)));
+    restore(JSON.parse(localStorage.getItem(key)), true);
   } catch {}
   function save() {
     try {
-      localStorage.setItem(key, JSON.stringify(state));
+      localStorage.setItem(key, JSON.stringify({ ...state, caseId: name }));
       put("status", "Saved on this device.");
     } catch {
       put("status", "Storage unavailable. Export to keep your work.");
@@ -58,7 +67,9 @@ export function caseStore({
   $("save").onclick = () => {
     const a = document.createElement("a");
     a.href = URL.createObjectURL(
-      new Blob([JSON.stringify(state)], { type: "application/json" }),
+      new Blob([JSON.stringify({ ...state, caseId: name })], {
+        type: "application/json",
+      }),
     );
     a.download = `${name}-v1.json`;
     a.click();
@@ -70,7 +81,10 @@ export function caseStore({
       refresh();
       put("message", `Case ${number} restored.`);
     } catch {
-      put("message", `Invalid Case ${number} file. No changes made.`);
+      put(
+        "message",
+        `Invalid Case ${number} file. No changes made. Choose a backup exported from this case with its case ID.`,
+      );
     }
     e.target.value = "";
   };
