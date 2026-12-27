@@ -32,3 +32,5 @@
 - M10 · Rotate a crater projection, centre Python lists and inspect covariance, retained variance and squared residuals. Validate against scikit-learn and reconstruct with both axes. Constant inputs have undefined retained fractions.
 
 - M11 · Compare four linked orbital maps from recorded PCA, t-SNE and UMAP fits. Use Python membership and loops to audit local recall. Nonlinear geometry depends on settings and seed.
+
+- M12 · Explore 202 recorded potion-base-2M texts in 3D. Step through pooling and unit length, compare full cosine rankings with PCA, inspect clusters and tokens. Static averaging loses order. All coordinates checked against recorded basis.

@@ -10,5 +10,6 @@ export const catalog = [
   "Density Explorer",
   "Dimension Explorer",
   "Compression Laboratory",
-  "Projection Observatory"
+  "Projection Observatory",
+  "Language Universe"
 ];
